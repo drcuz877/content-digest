@@ -1,5 +1,571 @@
 [
  {
+  "id": "drop-013",
+  "title": "Drop #13: May 10 to 16, 2026",
+  "start": "2026-05-10",
+  "end": "2026-05-16",
+  "intro": "One week, boiled down. AI chips go wild, Claude passes ChatGPT at work, Altman and Nadella testify, Cerebras soars, Warsh takes the Fed, Harvard rations A's, and graduation speakers can't stop talking about AI.",
+  "spotlight": {
+   "icon": "🤖",
+   "value": "34.4%",
+   "label": "Businesses paying for Anthropic",
+   "detail": "Per Ramp expense data, vs. 32.3% for OpenAI."
+  },
+  "note": "Seven issues in this drop, plus a full podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-013-podcast.mp3",
+   "podcast_seconds": 1563
+  },
+  "issues": [
+   {
+    "id": "2026-05-10",
+    "label": "Issue of May 10",
+    "weekday": "Sun",
+    "top": "Where people park their cash",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Sunday theme issue: follow the money. Finance is outside the top categories, so it gets the bite-size treatment."
+       }
+      ]
+     },
+     {
+      "icon": "💸",
+      "name": "Sunday Theme: Follow the Money",
+      "bullets": [
+       {
+        "h": "Retail investors grow up",
+        "t": "The retail favorites basket gained 30.5% last year vs. 16.4% for the S&P 500, a third straight win. 33% of 25 year olds moved money into investing accounts in 2024, up from 6% in 2015."
+       },
+       {
+        "h": "The SpaceX SPV maze",
+        "t": "At least 170 SPVs tied to SpaceX have popped up since 2020, so some investors are several steps removed from the real shares. Buffett: one-day options are not investing."
+       },
+       {
+        "h": "Pikachu beats Rembrandt",
+        "t": "A Pikachu Illustrator card sold for $16.5 million and three dinosaur fossils topped $30 million each, while the art market grew just 4%."
+       },
+       {
+        "h": "Family offices and an ETF for aliens",
+        "t": "Family offices could manage $5.4 trillion by 2030, passing hedge funds. And yes, a UFO Disclosure ETF exists, mostly defense and aerospace stocks."
+       }
+      ]
+     },
+     {
+      "icon": "🏀",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Women's sports go billionaire",
+        "t": "Women's sports grew 4.5 times faster than men's from 2022 to 2024. The Golden State Valkyries hit a $1 billion valuation after a $50 million purchase in 2023."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-11",
+    "label": "Issue of May 11",
+    "weekday": "Mon",
+    "top": "The AI chip frenzy rolls on",
+    "sections": [
+     {
+      "icon": "🔌",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Chips, chips, chips",
+        "t": "Intel is up 239% this year, Sandisk 558%, and Samsung passed a $1 trillion market cap. Bubble talk is back, but unlike the dot-com days, these companies have huge profits: Samsung's Q1 operating profit jumped 8x."
+       }
+      ]
+     },
+     {
+      "icon": "🔋",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "A safer button battery",
+        "t": "Energizer's new Ultimate Child Shield coin battery uses a titanium alloy to prevent burns, tastes bitter, and turns mouths blue so caregivers know. More than 3,500 people swallow these batteries each year in the US."
+       }
+      ]
+     },
+     {
+      "icon": "🥤",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "India's Diet Coke drought",
+        "t": "Diet Coke is sold only in cans in India, and the Hormuz closure squeezed aluminum. Result: Diet Coke themed parties with cover charges and can raffles."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Peace plan rejected",
+        "t": "Trump called Iran's response to the US peace plan totally unacceptable. Hantavirus cruise passengers began heading home from Tenerife."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Cannes kicks off",
+        "t": "22 films compete for the Palme d'Or, and The Fast and the Furious gets a 25th anniversary screening."
+       }
+      ]
+     },
+     {
+      "icon": "🏀",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Knicks roll on",
+        "t": "The Knicks crushed the 76ers 144 to 114 to reach the Eastern Conference Finals."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "eerie",
+        "t": "Chillingly strange or unexpected."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-12",
+    "label": "Issue of May 12",
+    "weekday": "Tue",
+    "top": "Spring, but nobody is buying houses",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Kids in the UK say they beat age verification software by drawing on a fake mustache."
+       }
+      ]
+     },
+     {
+      "icon": "🏠",
+      "name": "Real Estate",
+      "bullets": [
+       {
+        "h": "Open houses, closed wallets",
+        "t": "Existing home sales rose just 0.2% in April vs. a 3% forecast. The median price hit a record $417,700 and mortgage rates sit near 6.37%."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Nadella takes the stand",
+        "t": "Microsoft's CEO told the jury its OpenAI billions were investments, not donations. His line: we have each other's phone numbers."
+       },
+       {
+        "h": "AI quick hits",
+        "t": "A new lawsuit says ChatGPT helped plan the 2025 FSU shooting; OpenAI says it gave public facts. Cerebras upsized its IPO to $4.8 billion."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Short seller on trial",
+        "t": "Andrew Left is accused of making $16 million by manipulating stocks with his posts. A guilty verdict could mean up to 25 years."
+       }
+      ]
+     },
+     {
+      "icon": "🎮",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Wordle hits TV",
+        "t": "NBC is making a half hour Wordle game show hosted by Savannah Guthrie and co-produced by Jimmy Fallon."
+       }
+      ]
+     },
+     {
+      "icon": "💼",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Young and pessimistic",
+        "t": "Only 43% of Americans 15 to 34 think it's a good time to find a job, vs. 64% of those 55 and up. That's down 27 points in two years."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Gas tax holiday?",
+        "t": "Trump backs suspending the federal gas tax as gas is up 50% since the war began. He says the ceasefire is on massive life support."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "despondent",
+        "t": "Feeling extreme discouragement."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-13",
+    "label": "Issue of May 13",
+    "weekday": "Wed",
+    "top": "Inflation passes paychecks",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Lego revealed an 8,278 piece Minas Tirith set, one of its biggest ever."
+       }
+      ]
+     },
+     {
+      "icon": "📊",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "Prices beat paychecks",
+        "t": "Inflation hit 3.8% in April while wages grew 3.6%, the first time since 2023 prices outran pay. Energy is up about 18% and tomatoes jumped 15% for a second month."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Altman testifies",
+        "t": "Sam Altman said Musk wanted total control of the for-profit arm and to pass it to his children, and called Musk's exit a morale boost."
+       }
+      ]
+     },
+     {
+      "icon": "🎓",
+      "name": "Big News",
+      "bullets": [
+       {
+        "h": "Harvard rations A's",
+        "t": "Faculty are voting to cap A's at a fifth of each class plus four. A's were 60% of grades last year vs. 25% in 2005, and 55 students tied for the top GPA award."
+       }
+      ]
+     },
+     {
+      "icon": "🎧",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Spotify's lifetime Wrapped",
+        "t": "For its 20th birthday, Spotify shows your top 120 songs since day one and your first song ever. It got so popular the app briefly went down."
+       },
+       {
+        "h": "Googlebook",
+        "t": "Google unveiled a new laptop class built around Gemini."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Betting against Intel",
+        "t": "Short sellers think Intel's near tripling this year will fade. It trades at 100 times projected earnings vs. Nvidia's 24."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "eBay says no",
+        "t": "eBay called GameStop's $56 billion bid neither credible nor attractive. Nelson Peltz may try to take Wendy's private."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "austerity",
+        "t": "Living without unnecessary things and without comfort."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-14",
+    "label": "Issue of May 14",
+    "weekday": "Thu",
+    "top": "Trump and CEOs head to Beijing",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Neanderthals used stone drills on cavities 59,000 years ago, the earliest known dentistry."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Boeing, beef and beans",
+        "t": "Trump brought Musk and Jensen Huang on Air Force One for a summit with Xi. The US wants farm and Boeing sales; Xi warned about Taiwan arms sales."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Claude passes ChatGPT at work",
+        "t": "Ramp data shows 34.4% of businesses paying for Anthropic vs. 32.3% for OpenAI. Investors are offering Anthropic a $900 billion valuation."
+       },
+       {
+        "h": "Utah pushes back",
+        "t": "A 40,000 acre, $100 billion AI data center called Stratos was approved despite about 4,000 complaints. It needs 9 gigawatts, more than all of Utah uses now."
+       },
+       {
+        "h": "Silicon Valley's checkbook",
+        "t": "Andreessen Horowitz and its founders have put $115.5 million into the midterms, more than any single billionaire."
+       }
+      ]
+     },
+     {
+      "icon": "⚾",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "Bring your own spaghetti",
+        "t": "Milwaukee baseball fans ate a full pasta dinner from home in a clear bag. Fans then checked every MLB park's spaghetti policy. Most will let it slide."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Warsh confirmed",
+        "t": "The Senate confirmed Kevin Warsh as Fed chair, 54 to 45. Powell stays on as a governor."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "LinkedIn trims",
+        "t": "LinkedIn is laying off 5% of staff."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "scion",
+        "t": "A descendant of a wealthy, aristocratic or influential family."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-15",
+    "label": "Issue of May 15",
+    "weekday": "Fri",
+    "top": "Warsh takes over the Fed",
+    "sections": [
+     {
+      "icon": "⛳",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Late to the tee",
+        "t": "Garrick Higgo got a two stroke penalty for showing up late at the PGA Championship, then still shot one under."
+       }
+      ]
+     },
+     {
+      "icon": "🏦",
+      "name": "Big News",
+      "bullets": [
+       {
+        "h": "Goodbye, JPow",
+        "t": "Powell leaves after eight wild years with inflation at 3.8%. Warsh, like Greenspan in the PC era, thinks AI productivity can allow rate cuts without inflation."
+       }
+      ]
+     },
+     {
+      "icon": "🔌",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Cerebras soars",
+        "t": "The AI chipmaker opened at $350 after pricing at $185, raising $5.5 billion at a $100 billion valuation. SpaceX, OpenAI and Anthropic may follow this year."
+       },
+       {
+        "h": "Martha Stewart's AI",
+        "t": "Her new startup Hint is an AI home manager that tracks flood risk, bills and roof advice. It raised $10 million and launches this summer."
+       },
+       {
+        "h": "Tech quick hits",
+        "t": "Instagram launched disappearing Instants. Netflix appears to be building an AI animated shorts studio."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Honda's first loss",
+        "t": "A $10 billion EV hit gave Honda its first annual loss since 1957. It dropped its EV goals for 15 hybrids by 2030; motorcycles make half its profit."
+       }
+      ]
+     },
+     {
+      "icon": "🏟️",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "McDonald's names a stadium",
+        "t": "The Chicago Fire's $750 million stadium opening in 2028 will carry the McDonald's name, its first US pro naming deal, with a permanent restaurant inside."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Summit day two",
+        "t": "Trump and Xi agreed Hormuz must stay open and Iran can never have a nuclear weapon."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "clematis",
+        "t": "A genus of popular vines or shrubs in the buttercup family."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-16",
+    "label": "Issue of May 16",
+    "weekday": "Sat",
+    "top": "Commencement season goes all in on AI",
+    "sections": [
+     {
+      "icon": "🎓",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Graduation's favorite topic",
+        "t": "Jensen Huang told Carnegie Mellon grads to run toward AI. A speaker at UCF was booed for calling AI the next industrial revolution, while Delta's CEO won applause for scrapping his AI draft. Eric Church's six strings speech at UNC Chapel Hill skipped AI entirely."
+       }
+      ]
+     },
+     {
+      "icon": "⌚",
+      "name": "Retail",
+      "bullets": [
+       {
+        "h": "Lines for a pocket watch",
+        "t": "Swatch and Audemars Piguet's $400 Royal Pop pocket watch drew long lines, fueled partly by fake AI photos. Resale could reach $2,500."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Summit wraps",
+        "t": "No major deals were announced beyond 200 Boeing planes. Someone paid $9 million to lunch with Buffett and Steph and Ayesha Curry for charity."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Hackable mowers",
+        "t": "Yarbo robot lawn mowers can be hacked to override safety features."
+       },
+       {
+        "h": "A well traveled eel",
+        "t": "An American eel turned up in the Chicago River, possibly after a 3,000 mile trip."
+       },
+       {
+        "h": "Senior band camp",
+        "t": "Summer band camps are adding programs for older adults."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "spelunking",
+        "t": "The hobby or practice of exploring caves."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-012",
   "title": "Drop #12: May 3 to 9, 2026",
   "start": "2026-05-03",
