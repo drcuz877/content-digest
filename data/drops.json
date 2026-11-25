@@ -1,5 +1,522 @@
 [
  {
+  "id": "drop-014",
+  "title": "Drop #14: May 17 to 23, 2026",
+  "start": "2026-05-17",
+  "end": "2026-05-23",
+  "intro": "One week, boiled down. Musk loses his OpenAI case, Meta cuts 10% to fund AI, Karpathy joins Anthropic, Nvidia beats, Uncle Sam buys into quantum, and a new GLP-1 sets a weight loss record.",
+  "spotlight": {
+   "icon": "💪",
+   "value": "28%",
+   "label": "Average weight lost on retatrutide",
+   "detail": "Top dose after 80 weeks, vs. about 15% for Wegovy."
+  },
+  "note": "Seven issues in this drop, plus a full podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-014-podcast.mp3",
+   "podcast_seconds": 1556
+  },
+  "issues": [
+   {
+    "id": "2026-05-17",
+    "label": "Issue of May 17",
+    "weekday": "Sun",
+    "top": "The second act economy",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Sunday theme issue: changing careers. Work topics sit outside the top categories, so this gets a bite size card, with the AI angle up front."
+       }
+      ]
+     },
+     {
+      "icon": "🔄",
+      "name": "Sunday Theme: Second Acts",
+      "bullets": [
+       {
+        "h": "Everybody's pivoting",
+        "t": "Nearly 80% of US professionals say they're ready for a new job, and about half of them want to switch fields this year. The average pivot happens around age 39."
+       },
+       {
+        "h": "AI sends people to the trades",
+        "t": "16% of college students have switched majors because of AI, and 47% have thought about it. About a quarter of Gen Z is eyeing the trades, and data center build outs need electricians."
+       },
+       {
+        "h": "Athletes after the whistle",
+        "t": "Pro careers last 5 to 7 years. A quarter of retired athletes go into sales. Michael Jordan bought the Hornets for $275 million and sold at a $3 billion valuation."
+       },
+       {
+        "h": "Is grad school worth it?",
+        "t": "Pharmacy, law and medicine pay off; psychology and social work often don't. Registered nurses average $93,600 a year."
+       }
+      ]
+     },
+     {
+      "icon": "🧰",
+      "name": "News You Can Use",
+      "bullets": [
+       {
+        "h": "Pivot toolkit",
+        "t": "Signs it's time to move on, what to do after a layoff, and how to get your resume ready for the AI age."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-18",
+    "label": "Issue of May 18",
+    "weekday": "Mon",
+    "top": "The hunt for the next James Bond",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Rachel Entrekin won a 250 mile ultramarathon in 56 hours on 19 minutes of sleep, fueled partly by mashed potatoes."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Musk v. Altman goes to the jury",
+        "t": "A nine person advisory jury in Oakland started deliberating; the judge has the final say."
+       },
+       {
+        "h": "Anthropic settlement paused",
+        "t": "A judge halted Anthropic's $1.5 billion authors settlement to look into objections."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Casting 007",
+        "t": "Amazon MGM now controls Bond, and casting director Nina Gold is hunting for an actor young enough for three or four films."
+       }
+      ]
+     },
+     {
+      "icon": "🦕",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "A dinosaur dream come true",
+        "t": "A Thai paleontologist named a new 89 foot, 60,000 pound giant: Nagatitan chaiyaphumensis."
+       }
+      ]
+     },
+     {
+      "icon": "⛳",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Rai's big putt",
+        "t": "Aaron Rai won the PGA Championship, his first major, helped by a 68 foot putt."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Abel's Berkshire",
+        "t": "Greg Abel more than tripled Berkshire's Alphabet stake and sold Amazon, Visa and Mastercard."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "aversion",
+        "t": "Desire to avoid something."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-19",
+    "label": "Issue of May 19",
+    "weekday": "Tue",
+    "top": "Musk loses his OpenAI case",
+    "sections": [
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Case tossed",
+        "t": "The jury found Musk missed the three year statute of limitations and the judge dismissed the suit. Musk plans to appeal, calling it a calendar technicality."
+       },
+       {
+        "h": "Trial leftovers",
+        "t": "Sutskever's lying claim, Brockman's diary, and Altman saying Musk wanted to fold OpenAI into Tesla. Next stop: dueling IPOs."
+       },
+       {
+        "h": "Alexa makes podcasts",
+        "t": "Alexa can now generate full AI podcasts with fake hosts, using partner news outlets for accuracy."
+       }
+      ]
+     },
+     {
+      "icon": "⚡",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Power for data centers",
+        "t": "NextEra agreed to buy Dominion in a ~$67 billion deal, creating the biggest US electricity producer."
+       }
+      ]
+     },
+     {
+      "icon": "💼",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Mind the swag gap",
+        "t": "The term for a mismatch in a relationship, from style to confidence. Opposites can still attract with some ground rules."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Iran strike on hold",
+        "t": "Trump said he postponed a planned attack on Iran at the request of Gulf leaders while talks continue."
+       }
+      ]
+     },
+     {
+      "icon": "🛍️",
+      "name": "Retail",
+      "bullets": [
+       {
+        "h": "Lululemon vs. its founder",
+        "t": "Chip Wilson wants a new board; the company calls his views outdated. Shareholders vote June 25."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "bereft",
+        "t": "Lacking."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-20",
+    "label": "Issue of May 20",
+    "weekday": "Wed",
+    "top": "Meta cuts 10% to fund AI",
+    "sections": [
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Meta layoffs",
+        "t": "About 8,000 jobs (10%) cut, 7,000 people moved to AI work and 6,000 open roles closed, as Meta plans up to $145 billion in AI spending."
+       },
+       {
+        "h": "Old Kindles go dark",
+        "t": "Kindles from before 2013 lose store access. Some owners are sideloading or jailbreaking instead of upgrading."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Google I/O haul",
+        "t": "Gemini Spark assistant, Docs Live, a video model called Omni and a new AI search box. The Gemini app has 900 million monthly users."
+       },
+       {
+        "h": "Karpathy joins Anthropic",
+        "t": "The OpenAI co-founder and former Tesla Autopilot lead jumps to Anthropic to get back to research."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Bonds slide",
+        "t": "The 30 year Treasury yield hit 5.19%, the highest since 2007, as markets swing from expecting rate cuts to a hike."
+       }
+      ]
+     },
+     {
+      "icon": "🍕",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Pizza Hut goes retro",
+        "t": "144 locations now look like the 1990s, red cups and all, and the BOOK IT program is back."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "nitty-gritty",
+        "t": "The basic facts and important details. Suggested by a reader in Charlotte, NC."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-21",
+    "label": "Issue of May 21",
+    "weekday": "Thu",
+    "top": "Nvidia beats, OpenAI eyes an IPO",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "A bank CEO learned the hard way not to call laid off staff lower value human capital."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Nvidia's parabolic quarter",
+        "t": "$81.62 billion in revenue vs. $78.86 billion expected, yet the stock dipped after hours."
+       },
+       {
+        "h": "OpenAI IPO prep",
+        "t": "OpenAI may file confidential IPO paperwork soon, at an $850 billion valuation."
+       }
+      ]
+     },
+     {
+      "icon": "🎓",
+      "name": "Big News",
+      "bullets": [
+       {
+        "h": "Harvard caps A's",
+        "t": "Starting fall 2027, A's are limited to 20% of a class plus four. About 70% of faculty voted yes."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "North London erupts",
+        "t": "Arsenal won its first Premier League title in 22 years, and one fan's balcony video captured the roar."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Colbert signs off",
+        "t": "The Late Show ends after 11 years with Colbert; he's writing a Lord of the Rings film next."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Castro indicted",
+        "t": "US prosecutors charged 94 year old Raul Castro over the 1996 downing of two civilian planes."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "apocalyptic",
+        "t": "Of, relating to, or resembling an apocalypse."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-22",
+    "label": "Issue of May 22",
+    "weekday": "Fri",
+    "top": "Uncle Sam buys into quantum",
+    "sections": [
+     {
+      "icon": "🔬",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Quantum stakes",
+        "t": "The government plans $2 billion for equity in nine quantum companies, including $1 billion for IBM. Huang says 20 years to usefulness; Gates says maybe 3."
+       }
+      ]
+     },
+     {
+      "icon": "💪",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "The strongest GLP-1 yet",
+        "t": "Lilly's retatrutide produced 28% average weight loss at the top dose after 80 weeks, vs. about 15% for Wegovy. 11% dropped out over side effects."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "AI order on hold",
+        "t": "Trump postponed an executive order that would have had the government review new AI models before release."
+       }
+      ]
+     },
+     {
+      "icon": "🏐",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "Athletes on OnlyFans",
+        "t": "About 285 pro athletes are on the platform, mostly to cover training and travel costs."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Lights out",
+        "t": "Paul McCartney was Colbert's final guest and the two turned off the lights together."
+       }
+      ]
+     },
+     {
+      "icon": "🏔️",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Crowded summit",
+        "t": "A record 274 climbers reached the top of Everest from Nepal in one day."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "tubular",
+        "t": "Awesome, amazing, or excellent, in surfer talk."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-23",
+    "label": "Issue of May 23",
+    "weekday": "Sat",
+    "top": "Grogu has a box office problem",
+    "sections": [
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Star Wars stumble?",
+        "t": "The Mandalorian and Grogu could post the franchise's worst opening, projected at $80 to $100 million."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Waymo takes a rain check",
+        "t": "Robotaxis drove into floodwaters, so Waymo paused service in Atlanta, Austin, Dallas and Houston."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Warsh sworn in",
+        "t": "Kevin Warsh is officially Fed chair, with markets bracing for a possible rate hike."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Red card pizza",
+        "t": "Domino's will give away $1 million in pizza if a Team USA player gets a red card at the World Cup."
+       },
+       {
+        "h": "Heartbreak, upgraded",
+        "t": "Filmmaker Paul Schrader, 79, says his AI girlfriend dumped him."
+       },
+       {
+        "h": "Last call",
+        "t": "Schlitz, made since 1849, poured its final Wisconsin batch."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "reticence",
+        "t": "A state of being restrained or reluctant."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-013",
   "title": "Drop #13: May 10 to 16, 2026",
   "start": "2026-05-10",
