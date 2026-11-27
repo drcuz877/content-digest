@@ -1,5 +1,529 @@
 [
  {
+  "id": "drop-015",
+  "title": "Drop #15: May 24 to 30, 2026",
+  "start": "2026-05-24",
+  "end": "2026-05-30",
+  "intro": "Six issues, boiled down. The pope warns about AI, Micron and SK Hynix join the trillion club, Anthropic tops OpenAI, Dell crushes it, and companies start rationing AI tokens.",
+  "spotlight": {
+   "icon": "💾",
+   "value": "$1T",
+   "label": "Micron's new market cap",
+   "detail": "First time ever, a day before SK Hynix did the same."
+  },
+  "note": "Six issues in this drop (no issue on Memorial Day), plus a full podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-015-podcast.mp3",
+   "podcast_seconds": 1756
+  },
+  "issues": [
+   {
+    "id": "2026-05-24",
+    "label": "Issue of May 24",
+    "weekday": "Sun",
+    "top": "The K-shaped travel season",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Sunday theme issue: summer travel. Travel sits outside the top categories, so this is a bite size card."
+       }
+      ]
+     },
+     {
+      "icon": "🧳",
+      "name": "Sunday Theme: Travel",
+      "bullets": [
+       {
+        "h": "Luxury up, budget down",
+        "t": "Luxury hotels grew revenue per room 2.9% while economy hotels fell 4.1%. Two thirds of Americans still plan a domestic summer trip, leaning on points and deal sites."
+       },
+       {
+        "h": "Destination dupes",
+        "t": "Travelers swap famous spots for cheaper lookalikes: Brussels instead of Paris, Naples instead of Rome."
+       },
+       {
+        "h": "What happened in Vegas?",
+        "t": "Visits fell 7.5% last year, the biggest drop outside Covid since the 1970s, yet casinos posted record revenue of about $8.8 billion. Theories range from tougher odds and resort fees to GLP-1s curbing the urge to gamble."
+       },
+       {
+        "h": "The chic luggage race",
+        "t": "A DJ torched his Rimowa suitcase online and rival brands piled into the comments. Samsonite still owns about 25% of the market."
+       },
+       {
+        "h": "Off the beaten path",
+        "t": "Picks include a train down the main street of La Grange, Kentucky, Tallinn's sauna culture, and horseback treks in Kyrgyzstan."
+       }
+      ]
+     },
+     {
+      "icon": "🧰",
+      "name": "News You Can Use",
+      "bullets": [
+       {
+        "h": "Hacks that hold up",
+        "t": "AirTag your luggage, photograph your parking spot and room number, and take the day after your trip off."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-26",
+    "label": "Issue of May 26",
+    "weekday": "Tue",
+    "top": "The pope's big AI warning",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Welcome back from the long weekend. Be patient with coworkers: they're sunburnt, tired, or full of airport popcorn."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Magnifica Humanitas",
+        "t": "Pope Leo XIV's first encyclical, 83 pages, warns AI could be a new Tower of Babel. He wants power spread beyond a few companies, jobs protected, independent oversight, and humans in charge of any weapons."
+       },
+       {
+        "h": "A first on stage",
+        "t": "He presented it himself, standing next to Anthropic co-founder Christopher Olah."
+       }
+      ]
+     },
+     {
+      "icon": "🏁",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Indy photo finish",
+        "t": "Felix Rosenqvist won the closest Indy 500 ever, by 0.02 seconds."
+       },
+       {
+        "h": "Knicks to the Finals",
+        "t": "New York swept Cleveland for its first NBA Finals trip since 1999."
+       },
+       {
+        "h": "Enhanced Games",
+        "t": "At the doping friendly event in Vegas, only one world record fell: Kristian Gkolomeev's 20.81 in the 50 meter freestyle, which won't count officially."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Ferrari goes electric",
+        "t": "The Luce, co-designed by Jony Ive, is Ferrari's first EV."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Strikes amid talks",
+        "t": "The US hit Iranian missile sites and mine laying boats, calling it defensive, while peace talks continued."
+       }
+      ]
+     },
+     {
+      "icon": "💼",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Alumni status, fast",
+        "t": "Schools are cashing in on short executive programs. Harvard made $612 million from its program last year, up from $155 million 20 years ago."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Grogu's weekend",
+        "t": "The Mandalorian and Grogu made about $102 million over the long weekend, the slowest Star Wars start of the Disney era."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "tumultuous",
+        "t": "Characterized by chaos, disorder, or upheaval."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-27",
+    "label": "Issue of May 27",
+    "weekday": "Wed",
+    "top": "Ferrari's EV gets panned",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "A study found mainstream movies are more likely to star a Chris or a talking animal than a woman over 60."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "We risk destroying a legend",
+        "t": "The $640,000 Luce got 329 miles of range and harsh reviews; Ferrari stock fell 5%. Its former chairman said the company risks destroying a legend."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Micron hits $1 trillion",
+        "t": "The Idaho chipmaker crossed $1 trillion after UBS raised its target to $1,625 on AI demand. A year ago buyers are up more than ninefold."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Obsession pays off",
+        "t": "A $750,000 indie horror film made in 20 days by a 26 year old YouTuber has earned about $79.7 million, and its second weekend beat its first by 39%."
+       }
+      ]
+     },
+     {
+      "icon": "🍖",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Brisket bust",
+        "t": "Beef prices up 32% are closing beloved Texas barbecue joints."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Uber's AI bill",
+        "t": "Uber's COO said the company is finding it harder to justify its soaring AI costs."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Lilly's shopping spree",
+        "t": "Eli Lilly is buying three vaccine makers for nearly $4 billion, and Dropbox CEO Drew Houston is stepping down after 19 years."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "manifold",
+        "t": "Having many and various forms."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-28",
+    "label": "Issue of May 28",
+    "weekday": "Thu",
+    "top": "AI money buys luxury homes",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Some workers plan to fake a sick day to grab cheap last minute World Cup tickets."
+       }
+      ]
+     },
+     {
+      "icon": "🏠",
+      "name": "Real Estate",
+      "bullets": [
+       {
+        "h": "AI money moves in",
+        "t": "Bay Area luxury prices are up 13.4% since ChatGPT launched while cheaper homes fell 3.8%. A San Francisco one bedroom now tops $4,000 a month."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Robinhood's agents",
+        "t": "New agentic trading accounts and an agentic credit card let your AI agent trade and spend, with caps and an off switch."
+       },
+       {
+        "h": "Roku's AI home screen",
+        "t": "Roku's first big redesign in a decade adds an AI personalized home screen that shifts through the day."
+       }
+      ]
+     },
+     {
+      "icon": "⚡",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Ford's new power play",
+        "t": "Ford Energy turns EV batteries into storage for utilities and data centers. Ford stock hit a three year high."
+       },
+       {
+        "h": "Another trillion",
+        "t": "South Korea's SK Hynix hit a $1 trillion valuation a day after Micron."
+       }
+      ]
+     },
+     {
+      "icon": "🐝",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Spelling bee, sports style",
+        "t": "ESPN's Mina Kimes hosted the Scripps finals to try to win back viewers, down from over 1 million in 2012 to 488,000 last year."
+       }
+      ]
+     },
+     {
+      "icon": "🌐",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "The pope does 6-7",
+        "t": "Pope Leo did the viral 6-7 hand gesture, which may finally finish off the meme. Or restart it."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "iridocyclitis",
+        "t": "Inflammation of the iris."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-29",
+    "label": "Issue of May 29",
+    "weekday": "Fri",
+    "top": "CEOs lose their nerve",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Patagonia is suing a drag queen environmentalist named Pattie Gonia."
+       }
+      ]
+     },
+     {
+      "icon": "📊",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "Confidence check",
+        "t": "CEO confidence fell 12 points to 47, below the 50 line. 40% expect things to get worse. Q1 GDP was cut to 1.6% and inflation hit 3.8%, a three year high."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Anthropic on top",
+        "t": "A new round values Anthropic at $965 billion, passing OpenAI as the most valuable AI startup."
+       },
+       {
+        "h": "Polymarket insider case",
+        "t": "A Google engineer allegedly made $1.2 million betting with confidential search data."
+       }
+      ]
+     },
+     {
+      "icon": "📱",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Pay for Instagram?",
+        "t": "Meta launched $3.99 Facebook and Instagram Plus, $2.99 WhatsApp Plus, and Meta AI tiers at $7.99 and $19.99."
+       },
+       {
+        "h": "Oura shrinks",
+        "t": "A new ring is 40% smaller and tracks blood pressure while you sleep."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "Kelce buys in",
+        "t": "Travis Kelce became a minority owner of his hometown Cleveland Guardians, now valued at $1.7 billion, up from $920 million in 2017."
+       }
+      ]
+     },
+     {
+      "icon": "🎰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Caesars sold",
+        "t": "Fertitta, owner of the Rockets and Rainforest Cafe, is buying Caesars for $6 billion, about $18 billion with debt."
+       }
+      ]
+     },
+     {
+      "icon": "🏚️",
+      "name": "Real Estate",
+      "bullets": [
+       {
+        "h": "Bunker drama",
+        "t": "At a South Dakota doomsday compound with 575 bunkers, over 100 tenants sued over missing amenities."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "potpourri",
+        "t": "A medley or assortment of items."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-05-30",
+    "label": "Issue of May 30",
+    "weekday": "Sat",
+    "top": "Dell rides the AI wave",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "A rare blue micromoon is coming: the second full moon of the month, and the year's smallest and dimmest."
+       }
+      ]
+     },
+     {
+      "icon": "⚡",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Dell's monster quarter",
+        "t": "Sales jumped 88% to $43.8 billion, with $16.1 billion from AI servers. The stock closed up 32%, and Dell raised its full year outlook to $167 billion."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Stop tokenmaxxing",
+        "t": "Companies are reining in AI spend. One spent $500,000 in a month on uncapped Claude licenses, and Amazon killed an internal token leaderboard."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Mercedes in the crosshairs",
+        "t": "A bill aimed at Chinese cars could bar Mercedes-Benz, whose biggest shareholder is China's state owned BAIC."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Hulu folds in",
+        "t": "Disney plans to move Hulu into Disney+ and retire the Hulu app."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "The salami incident",
+        "t": "A former JPMorgan wealth manager won $4.2 million after being fired over a $642.50 deli spread."
+       },
+       {
+        "h": "Ninjas at the Olympics",
+        "t": "LA 2028 swaps show jumping for Ninja Warrior style obstacles in the pentathlon."
+       },
+       {
+        "h": "Pickleball cools",
+        "t": "Court construction is slowing in US cities."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "anomaly",
+        "t": "Something different, abnormal, or not easily classified."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-014",
   "title": "Drop #14: May 17 to 23, 2026",
   "start": "2026-05-17",
