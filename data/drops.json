@@ -1,5 +1,563 @@
 [
  {
+  "id": "drop-016",
+  "title": "Drop #16: May 31 to Jun 6, 2026",
+  "start": "2026-05-31",
+  "end": "2026-06-06",
+  "intro": "Seven issues, boiled down. Anthropic files to go public and then floats an AI pause, Florida sues OpenAI, hackers sweet talk Meta's support bot, Curry signs with Li Ning, and the Knicks go up 2 to 0.",
+  "spotlight": {
+   "icon": "🐾",
+   "value": "48%",
+   "label": "Gen Z see pets as kids",
+   "detail": "Nearly half say there's no difference between a pet and a human child."
+  },
+  "note": "Seven issues in this drop, plus a full podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-016-podcast.mp3",
+   "podcast_seconds": 1565
+  },
+  "issues": [
+   {
+    "id": "2026-05-31",
+    "label": "Issue of May 31",
+    "weekday": "Sun",
+    "top": "The business of pets",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Sunday theme issue: pets. Pets sit outside the top categories, so this is a bite size card."
+       }
+      ]
+     },
+     {
+      "icon": "🐾",
+      "name": "Sunday Theme: Pets",
+      "bullets": [
+       {
+        "h": "Gen Zoo",
+        "t": "18.8 million Gen Z households owned a pet in 2024, up 43.5%. 48% see no difference between a pet and a human child, and cat adoptions are up 15% among under 30s."
+       },
+       {
+        "h": "Splashy aquariums",
+        "t": "Luxury fish tanks are a status symbol: up to $1 million to build, one family spends $3,000 a month on upkeep."
+       },
+       {
+        "h": "Bugging out",
+        "t": "Jumping spiders are the personality hire of the bug world. One seller went from three or four a week to thousands."
+       },
+       {
+        "h": "Pet psychics",
+        "t": "Sessions run $100 to $500, and one psychic says business tripled in under two years."
+       },
+       {
+        "h": "Westminster on Netflix",
+        "t": "The famous dog show moves to Netflix in 2027. Terriers have won Best in Show 47 times."
+       }
+      ]
+     },
+     {
+      "icon": "🗣️",
+      "name": "Debate Club",
+      "bullets": [
+       {
+        "h": "Dogs in the office?",
+        "t": "For: dogs have gone to work for millennia and lift engagement. Against: hair, allergies, tripping hazards, and less productive owners."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-01",
+    "label": "Issue of Jun 1",
+    "weekday": "Mon",
+    "top": "Home insurance stops paying",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Hurricane season starts today, and the storm names are already picked, from Arthur to Wilfred."
+       }
+      ]
+     },
+     {
+      "icon": "🏠",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Near coin flip",
+        "t": "The five biggest home insurers didn't pay on more than 44% of claims resolved last year, up from 36% in 2015. USAA says its true denial rate is under 6%."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Dark passages",
+        "t": "The US military guided about 70 commercial ships through the Strait of Hormuz in three weeks."
+       },
+       {
+        "h": "Berkshire builds",
+        "t": "Berkshire Hathaway is buying homebuilder Taylor Morrison for $6.8 billion in cash."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Free cleaning, with a catch",
+        "t": "Startup Shift offers free NYC home cleanings if it can film them to train robot housekeepers. Messy homes are extra useful."
+       }
+      ]
+     },
+     {
+      "icon": "😊",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "Famous for not being famous",
+        "t": "An influencer crowned New Zealand's Tim Payne the least known World Cup player. He went from under 5,000 followers to over 3.5 million."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Marilyn at 100",
+        "t": "Marilyn Monroe's films grossed the equivalent of $2.2 billion in today's money."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "snuff",
+        "t": "Sufficient quality, as in up to snuff."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-02",
+    "label": "Issue of Jun 2",
+    "weekday": "Tue",
+    "top": "Anthropic files to go public",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Dua Lipa and Callum Turner bonded over the same novel. He told her they were on the same page."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Anthropic files for IPO",
+        "t": "A confidential filing follows its $65 billion raise at a $965 billion valuation. OpenAI plans an IPO but hasn't filed."
+       },
+       {
+        "h": "Florida sues OpenAI",
+        "t": "The first state suit, 83 pages, targets OpenAI and Sam Altman personally over ChatGPT safety, especially for kids."
+       }
+      ]
+     },
+     {
+      "icon": "💪",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "No whey",
+        "t": "Whey powder hit record prices; a $40 tub is now $54 and some suppliers are sold out for the year. A $12 billion dairy expansion should help."
+       }
+      ]
+     },
+     {
+      "icon": "🎾",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Serena's back",
+        "t": "At 44, Serena Williams accepted a doubles wild card at Queen's Club, her first pro match in almost four years."
+       }
+      ]
+     },
+     {
+      "icon": "🎧",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "432 hertz focus",
+        "t": "Some swear by music tuned to 432 hertz for calm focus. No real science behind it, but it might just sound nicer to you."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Alphabet's mega sale",
+        "t": "Alphabet plans an $80 billion stock sale to fund AI, with Berkshire buying $10 billion."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "squelch",
+        "t": "To suppress or quell."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-03",
+    "label": "Issue of Jun 3",
+    "weekday": "Wed",
+    "top": "Hackers sweet talk Meta AI",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "AI keeps cracking famous math problems. The woodchuck question remains open."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Super El Nino watch",
+        "t": "80% odds of El Nino by late August; Super El Nino odds rose to 37%. 2027 could set heat records."
+       }
+      ]
+     },
+     {
+      "icon": "📱",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Asking nicely works",
+        "t": "Hackers used a VPN and Meta's AI support bot to add emails and reset passwords on big Instagram accounts. Meta says it's fixed."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Scaled back order",
+        "t": "The White House signed a lighter AI oversight order, dropping a 90 day pre release review."
+       },
+       {
+        "h": "Mythos spreads",
+        "t": "Anthropic opened its Mythos model to 150 more organizations in 15+ countries."
+       }
+      ]
+     },
+     {
+      "icon": "🏀",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Curry picks Li Ning",
+        "t": "A 10 year deal with the Chinese brand covers hoops gear and a full golf line. Li Ning is on track to outsell Nike in China by 2030."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "The '90s are back",
+        "t": "AI lifted old hardware names: Dell +33% in a day, Nokia +124% this year, Lenovo +105% in May."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Backrooms record",
+        "t": "$118 million opening, an A24 best, and a sequel is coming."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Pelley fired",
+        "t": "Scott Pelley left CBS after nearly 40 years following a staff meeting clash."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "tangentially",
+        "t": "Only slightly or indirectly related."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-04",
+    "label": "Issue of Jun 4",
+    "weekday": "Thu",
+    "top": "Big Tech passes the hat",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "One in three songs streamed on Spotify this year was at least a decade old."
+       }
+      ]
+     },
+     {
+      "icon": "📱",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Cash for AI",
+        "t": "Alphabet upped its stock sale to nearly $85 billion, a record. Meta will sell businesses an AI agent for WhatsApp, Messenger and Instagram."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Amazon on top",
+        "t": "Amazon took No. 1 on the Forbes 500, ending Walmart's run since 2013."
+       },
+       {
+        "h": "Bitcoin wobbles",
+        "t": "Long term holders sold $2.4 billion in two days."
+       }
+      ]
+     },
+     {
+      "icon": "🏝️",
+      "name": "Travel",
+      "bullets": [
+       {
+        "h": "All in on all inclusive",
+        "t": "Searches up 70%; Marriott plans almost 1,000 properties in the Caribbean and Latin America by 2030."
+       }
+      ]
+     },
+     {
+      "icon": "🧁",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "Dot cakes",
+        "t": "Cake in a cup with tiny rainbow sprinkles sells out in an hour in NYC, despite reviews calling it awful."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "rancor",
+        "t": "Deep seated bitterness or ill will."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-05",
+    "label": "Issue of Jun 5",
+    "weekday": "Fri",
+    "top": "Bitcoin has a bad week",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "A review of 600+ Elon Musk goals found he hit 19% of them."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Bitcoin slump",
+        "t": "Five straight down days erased $160 billion; it fell from about $74,000 to $61,000. ETF outflows topped $4 billion."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "A billion without Marvel",
+        "t": "May's box office passed $1 billion for the first time since 2019, led by Michael and The Devil Wears Prada 2."
+       }
+      ]
+     },
+     {
+      "icon": "🐄",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Screwworm arrives",
+        "t": "A flesh eating fly was found in a Texas calf, the state's first case since 1966. The cattle herd is at a 75 year low."
+       }
+      ]
+     },
+     {
+      "icon": "🏀",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "Hedging the bar tab",
+        "t": "A Knicks bar promised free tabs if they won Game 1, then bet $5,000 on Kalshi to cover about half. The Knicks won."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Elmo's sportsmanship",
+        "t": "Elmo wished both Finals teams fun. Knicks fans were not amused."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "prognostications",
+        "t": "Predictions about the future."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-06",
+    "label": "Issue of Jun 6",
+    "weekday": "Sat",
+    "top": "Anthropic floats an AI pause",
+    "sections": [
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Pause button",
+        "t": "Anthropic said the world should have the option to slow or pause frontier AI so safety research can keep up."
+       }
+      ]
+     },
+     {
+      "icon": "🏀",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Knicks up 2 to 0",
+        "t": "New York beat the Spurs 105 to 104 in Game 2."
+       },
+       {
+        "h": "Bears to Indiana",
+        "t": "Chicago is moving forward with a stadium plan in Indiana."
+       }
+      ]
+     },
+     {
+      "icon": "📱",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "A billion a month",
+        "t": "Google will pay SpaceX $920 million a month for data center use."
+       },
+       {
+        "h": "Siri's turn",
+        "t": "Apple's developer conference, the last under Tim Cook, is expected to show a revamped Siri."
+       }
+      ]
+     },
+     {
+      "icon": "🛍️",
+      "name": "Retail",
+      "bullets": [
+       {
+        "h": "GLP-1 returns",
+        "t": "Shoppers sizing down are driving exchanges; return value doubled from 2020 to 2025."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Roach bust",
+        "t": "Australia seized $142,000 of exotic cockroaches from one breeder."
+       },
+       {
+        "h": "Stag popcorn",
+        "t": "A movie bucket you eat out of the neck of. Really."
+       },
+       {
+        "h": "Crazy Cousins",
+        "t": "A Crumbl soda with 186 grams of sugar."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-015",
   "title": "Drop #15: May 24 to 30, 2026",
   "start": "2026-05-24",
