@@ -1,5 +1,629 @@
 [
  {
+  "id": "drop-017",
+  "title": "Drop #17: Jun 7 to 13, 2026",
+  "start": "2026-06-07",
+  "end": "2026-06-13",
+  "intro": "Seven issues, boiled down. The World Cup kicks off, Apple unveils Siri AI, SpaceX goes public and makes Musk a trillionaire, Anthropic releases and then shuts off Fable 5, and the Knicks pull off the biggest comeback in Finals history.",
+  "spotlight": {
+   "icon": "💸",
+   "value": "$1.1T",
+   "label": "Musk's net worth",
+   "detail": "SpaceX's first day of trading made him the world's first trillionaire."
+  },
+  "note": "Seven issues in this drop, plus a full podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-017-podcast.mp3",
+   "podcast_seconds": 1679
+  },
+  "issues": [
+   {
+    "id": "2026-06-07",
+    "label": "Issue of Jun 7",
+    "weekday": "Sun",
+    "top": "The business of the World Cup",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Sunday theme issue: soccer, ahead of World Cup week. Sports is a top category, so this one gets full time."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sunday Theme: Soccer",
+      "bullets": [
+       {
+        "h": "Is hosting worth it?",
+        "t": "FIFA says the tournament could add up to $9.6 billion to the US economy. Skeptics point to a study that found 1994 host cities took a hit of up to $9.3 billion, while FIFA expects $11 billion from TV rights and tickets."
+       },
+       {
+        "h": "Why the US men lag",
+        "t": "Other sports siphon off athletes, youth development is a patchwork, and the domestic league is less battle tested. The US women won four of nine Women's World Cups, helped by Title IX."
+       },
+       {
+        "h": "Messy TV deals",
+        "t": "Time zones cut FIFA's prices: India fell from a $100 million ask to $60 million, and China from $300 million to $60 million. FIFA still expects record broadcast revenue from 104 matches."
+       },
+       {
+        "h": "Why it's called soccer",
+        "t": "Blame the Brits. 'Assoccer' was short for Association football, used to tell it apart from rugby football."
+       }
+      ]
+     },
+     {
+      "icon": "📊",
+      "name": "Charted Territory",
+      "bullets": [
+       {
+        "h": "Most valuable clubs",
+        "t": "Real Madrid leads at $9.5 billion, ahead of Barcelona ($7.5B) and Manchester United ($7.2B). Six of the top 10 are English, and Real Madrid's $1.27 billion season revenue beat the Dallas Cowboys."
+       }
+      ]
+     },
+     {
+      "icon": "📌",
+      "name": "News You Can Use",
+      "bullets": [
+       {
+        "h": "World Cup starter kit",
+        "t": "All 104 matches air on Fox or FS1 in English and Telemundo in Spanish. Spain, France and England are favorites, and every half now gets a mandatory three minute hydration break."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-08",
+    "label": "Issue of Jun 8",
+    "weekday": "Mon",
+    "top": "Siri's big week",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Pro wrestlers are touring libraries to promote reading. The show is called Lucha Libro."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Tim Cook's last WWDC",
+        "t": "Apple is expected to show a Siri powered by Google's Gemini, with its own chatbot app and multistep actions. It's Cook's final conference before John Ternus takes over in September."
+       },
+       {
+        "h": "ChatGPT superapp",
+        "t": "OpenAI plans to turn ChatGPT into a superapp for coding and AI agents within weeks, per the Financial Times."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Israel and Iran trade fire",
+        "t": "Strikes on Beirut drew Iranian missiles and Israeli strikes back, and the Houthis announced a Red Sea blockade."
+       },
+       {
+        "h": "Pope Leo in Spain",
+        "t": "A Madrid Mass drew 1.2 million. Leo joked that many young people would pick Bad Bunny over the pope."
+       }
+      ]
+     },
+     {
+      "icon": "🎭",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Broadway's odd record",
+        "t": "Ticket sales topped $1.9 billion, a record, but only three of 24+ productions recouped their money."
+       }
+      ]
+     },
+     {
+      "icon": "😊",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "Coffee for the team",
+        "t": "Bosnia and Herzegovina is bringing the world's biggest Bosnian coffee pot to its World Cup matches, with free coffee for fans."
+       }
+      ]
+     },
+     {
+      "icon": "🎾",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "First Slams",
+        "t": "Alexander Zverev and Mirra Andreeva won the French Open singles titles, the first major for both."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "undeniable",
+        "t": "Clearly true."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-09",
+    "label": "Issue of Jun 9",
+    "weekday": "Tue",
+    "top": "Apple shows Siri AI",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "The drink of the summer race is on: spirit and soda, Albarino, or tinto de verano."
+       }
+      ]
+     },
+     {
+      "icon": "📱",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Siri AI arrives this fall",
+        "t": "Siri can handle multistep tasks, draw on your texts, emails and photos, and lives in its own app. Some of the tech comes from Google. Shares fell 1.9%."
+       },
+       {
+        "h": "Bending Spoons files",
+        "t": "The owner of Vimeo, AOL, Evernote and WeTransfer filed for a US IPO that could value it at $20 billion."
+       }
+      ]
+     },
+     {
+      "icon": "🏀",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Spurs take Game 3",
+        "t": "San Antonio won 115 to 111 at the Garden to make it 2 to 1. Spike Lee wore a Knicks jersey signed by Pope Leo."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "North Korea's boom",
+        "t": "The economy grew 3.7% in 2024, helped by $10 billion+ in munitions sales to Russia. The country is about three times brighter at night than five years ago."
+       }
+      ]
+     },
+     {
+      "icon": "☕",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Pod free espresso",
+        "t": "Lavazza launched Tabli, a wrapper free espresso puck for a $100 machine. It still sells coffee in K-Cups through a Keurig deal."
+       }
+      ]
+     },
+     {
+      "icon": "💼",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "SpaceX in your index fund",
+        "t": "Nasdaq and FTSE Russell cut their wait for new listings to as little as five to 15 days, so SpaceX could join some index funds fast. The S&P 500 kept its wait."
+       }
+      ]
+     },
+     {
+      "icon": "🛒",
+      "name": "Retail",
+      "bullets": [
+       {
+        "h": "Quiet Costco cuts",
+        "t": "Costco cut prices on four Kirkland items by up to $10 without advertising it."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "methodology",
+        "t": "A body of rules."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-10",
+    "label": "Issue of Jun 10",
+    "weekday": "Wed",
+    "top": "Everyone's mad at FIFA",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "A German fan named Freddy hit Wendy's, Chili's, Waffle House and Taco Bell in two days. He called Taco Bell the holy land."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "World Cup eve, empty seats",
+        "t": "Nearly 180,000 tickets were still on FIFA's resale portal. Dynamic pricing raised prices an average of 35%, and final tickets tripled to about $33,000. FIFA still projects $3 billion from tickets."
+       },
+       {
+        "h": "Serena wins",
+        "t": "Serena Williams won her opening doubles match, her first pro competition in nearly four years."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Mythos, with guardrails",
+        "t": "Anthropic released Claude Fable 5, a Mythos class model that reroutes dangerous questions to a weaker model."
+       },
+       {
+        "h": "OpenAI files",
+        "t": "OpenAI confidentially filed for an IPO, joining Anthropic and SpaceX."
+       }
+      ]
+     },
+     {
+      "icon": "💪",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "First anti-aging shot",
+        "t": "Life Biosciences began the first FDA approved trial of cellular reprogramming, injecting a drug into a glaucoma patient's eye. Early days, and mouse studies showed cancer risks."
+       }
+      ]
+     },
+     {
+      "icon": "⛪",
+      "name": "Travel",
+      "bullets": [
+       {
+        "h": "Sagrada Familia, almost done",
+        "t": "After 144 years, its new 566 foot tower makes it the world's tallest church. Lego is selling a 12,060 piece version."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Satellogic",
+        "t": "The cheap satellite maker is up 243% this year on SpaceX hype, though it has never had a profitable year."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Jeep recall",
+        "t": "More than 1 million Wranglers and Gladiators were recalled over fire risk, even when parked."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "mavens",
+        "t": "Trusted experts."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-11",
+    "label": "Issue of Jun 11",
+    "weekday": "Thu",
+    "top": "Inflation hits a 3 year high",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Brides are buying $14 good weather spells from Etsy witches."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Inflation at 4.2%",
+        "t": "Energy prices pushed May inflation to its highest since April 2023, but core prices rose just 0.2%. Beef prices fell, with a screwworm caveat."
+       }
+      ]
+     },
+     {
+      "icon": "🏀",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Biggest Finals comeback ever",
+        "t": "Down 29, the Knicks won Game 4 on an OG Anunoby tip in with 1.2 seconds left to lead 3 to 1."
+       },
+       {
+        "h": "Debranded stadiums",
+        "t": "FIFA rules covered sponsor logos at 11 US stadiums. Lumen Field went logo free, and NRG Stadium budgeted over $1 million."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Strikes on Iran",
+        "t": "US strikes on Iran ran a second day, and Iran answered with attacks on US assets in Kuwait and Bahrain."
+       }
+      ]
+     },
+     {
+      "icon": "📦",
+      "name": "Industrial",
+      "bullets": [
+       {
+        "h": "Amazon hauls freight",
+        "t": "Amazon will offer less than truckload shipping to anyone, taking on FedEx Freight and Old Dominion."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "The Social Reckoning",
+        "t": "Aaron Sorkin's Social Network sequel follows the Frances Haugen leak, with Jeremy Strong as Zuckerberg. Out Oct. 9."
+       }
+      ]
+     },
+     {
+      "icon": "📲",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "Knicks in four",
+        "t": "A fan's viral rhyme swept New York. The clip came from a Kalshi branded microphone, and the Spurs ended the sweep anyway."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "clandestine",
+        "t": "Secret."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-12",
+    "label": "Issue of Jun 12",
+    "weekday": "Fri",
+    "top": "SpaceX goes public",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Summer Friday isn't just a perk. It's a mindset."
+       }
+      ]
+     },
+     {
+      "icon": "🚀",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Biggest IPO ever",
+        "t": "SpaceX aimed to raise $75 billion at a $1.77 trillion valuation, priced at $135. Orders ran four times the shares, and retail placed $100 billion in orders."
+       },
+       {
+        "h": "ECB hikes",
+        "t": "Europe's central bank raised rates to 2.25%, its first hike in nearly three years."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Bezos's Prometheus",
+        "t": "His AI startup for engineering and manufacturing raised $12 billion at a $41 billion value, aiming for an artificial general engineer."
+       },
+       {
+        "h": "Ask DoorDash",
+        "t": "A new chatbot fills your cart from a photo of a grocery list or recipe. Nearly half of its takeout orders were from new restaurants."
+       },
+       {
+        "h": "xAI lawsuit",
+        "t": "A former xAI employee says he was fired for questioning Grok's safety."
+       }
+      ]
+     },
+     {
+      "icon": "🎲",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "Biggest betting event ever",
+        "t": "World Cup wagers could top $50 billion, up from $35 billion in 2022, with 48 teams and 65% of Americans able to bet legally."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Deal or no deal",
+        "t": "Trump canceled planned strikes on Iran, citing progress toward a deal."
+       }
+      ]
+     },
+     {
+      "icon": "☀️",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "Solar beats coal",
+        "t": "Solar generated more US power than coal for the first time last month."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "squirrelly",
+        "t": "Eccentric or unpredictable."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-13",
+    "label": "Issue of Jun 13",
+    "weekday": "Sat",
+    "top": "The first trillionaire",
+    "sections": [
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Musk tops $1 trillion",
+        "t": "SpaceX rose as much as 30% on day one and closed up 19% at a $2.1 trillion valuation. At the median household income, $1 trillion would take 12 million years to earn."
+       },
+       {
+        "h": "Vanguard on top",
+        "t": "Vanguard passed BlackRock as the largest US ETF issuer."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Mythos goes dark",
+        "t": "Anthropic disabled all access to Fable 5 and Mythos 5 to comply with a government order on use by foreign nationals."
+       },
+       {
+        "h": "OpenAI probed",
+        "t": "State attorneys general are investigating OpenAI's advertising, data and minor users."
+       }
+      ]
+     },
+     {
+      "icon": "🥊",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "UFC at the White House",
+        "t": "TKO expects to lose $30 million on the $60 million+ event to drive Paramount+ signups."
+       },
+       {
+        "h": "USMNT opens big",
+        "t": "The US beat Paraguay 4 to 1 in Los Angeles."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Paramount and WBD",
+        "t": "The DOJ approved Paramount Skydance's $111 billion Warner Bros. Discovery deal with no concessions."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Peace text agreed",
+        "t": "Pakistan's prime minister says the US and Iran agreed on the text of a deal; nothing is signed yet."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Underwater data center",
+        "t": "Two Chinese companies switched on a sea floor data center cooled by the ocean."
+       },
+       {
+        "h": "Counterclockwise humans",
+        "t": "People naturally circle museums and supermarkets counterclockwise."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "quandary",
+        "t": "Dilemma."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-016",
   "title": "Drop #16: May 31 to Jun 6, 2026",
   "start": "2026-05-31",
