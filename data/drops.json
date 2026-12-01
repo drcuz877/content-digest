@@ -1,5 +1,513 @@
 [
  {
+  "id": "drop-018",
+  "title": "Drop #18: Jun 14 to 20, 2026",
+  "start": "2026-06-14",
+  "end": "2026-06-20",
+  "intro": "Six issues, boiled down. The Knicks and Hurricanes win titles, SpaceX passes Amazon and buys Cursor, Anthropic lobbies to bring Fable back, Fox buys Roku, and Warsh's first Fed meeting hints at hikes.",
+  "spotlight": {
+   "icon": "🏆",
+   "value": "53",
+   "label": "Years since the last Knicks title",
+   "detail": "New York beat San Antonio in five games to end the drought."
+  },
+  "note": "Six issues in this drop (no Juneteenth issue), plus a full podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-018-podcast.mp3",
+   "podcast_seconds": 1628
+  },
+  "issues": [
+   {
+    "id": "2026-06-14",
+    "label": "Issue of Jun 14",
+    "weekday": "Sun",
+    "top": "The business of summer camp",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Sunday theme issue: summer camp. It sits outside the top categories, so this is a bite size card."
+       }
+      ]
+     },
+     {
+      "icon": "🏕️",
+      "name": "Sunday Theme: Summer Camp",
+      "bullets": [
+       {
+        "h": "A $4.6 billion industry",
+        "t": "Day camps average $87 a day and overnight camps $173. Luxury sleepaways run up to $17,000 a summer, with clay tennis courts, ninja courses and farm to table meals."
+       },
+       {
+        "h": "How it started",
+        "t": "The first camp in 1861 had about 40 boys hike 42 miles and do military drills. After World War II, camp turned into crafts and s'mores."
+       },
+       {
+        "h": "Niche camps",
+        "t": "Foam sword LARP camp, $1,695 a week stunt and spy camps, and a college course that teaches teens to use dynamite."
+       },
+       {
+        "h": "Grown up camp",
+        "t": "Adult sleepaways like Camp Social (about $1,000 a weekend) promise that guests who arrive solo leave as friends."
+       }
+      ]
+     },
+     {
+      "icon": "📌",
+      "name": "News You Can Use",
+      "bullets": [
+       {
+        "h": "Camp movie night",
+        "t": "Staff picks include Wet Hot American Summer, Moonrise Kingdom, Heavyweights and, for the brave, Friday the 13th."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-15",
+    "label": "Issue of Jun 15",
+    "weekday": "Mon",
+    "top": "Ceasefire deal and a Knicks title",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "This week's wish: be as devoted to what fires you up as Spike Lee is to the Knicks."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Hormuz to reopen",
+        "t": "The US and Iran agreed to a deal to reopen the Strait of Hormuz and end the blockade, signing set for Friday in Geneva. It looks like a 60 day ceasefire extension; oil prices plunged."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Why Fable went dark",
+        "t": "Amazon reportedly told the White House that Fable could be jailbroken. Anthropic says it got a 90 minute ultimatum, and export controls forced the models offline."
+       }
+      ]
+     },
+     {
+      "icon": "🏀",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Knicks in five",
+        "t": "The Knicks beat the Spurs to end a 53 year title drought. The playoff run generated over $200 million for the city, and Game 4 was the most watched since 1998."
+       },
+       {
+        "h": "Hurricanes win the Cup",
+        "t": "Carolina beat Vegas in Game 6 for the franchise's second NHL title."
+       },
+       {
+        "h": "Hamilton's first Ferrari win",
+        "t": "At 41, Lewis Hamilton won in Barcelona, the oldest F1 winner since 1970."
+       },
+       {
+        "h": "UFC at the White House",
+        "t": "Seven fights on the South Lawn in front of 4,300 invited guests."
+       }
+      ]
+     },
+     {
+      "icon": "😊",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "A welder's windfall",
+        "t": "Juan Hernandez took $10,000 in SpaceX stock in 2015. It's now worth over $1 million, and he still plans to keep working."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "honcho",
+        "t": "Boss or hotshot."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-16",
+    "label": "Issue of Jun 16",
+    "weekday": "Tue",
+    "top": "Anthropic goes to Washington",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Cape Verde held Spain to a 0 to 0 draw in its first World Cup match."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Lobbying to unban Fable",
+        "t": "Anthropic sent senior staff to DC to reverse the ban. Cybersecurity pros signed a letter backing it, and critics called the process opaque."
+       },
+       {
+        "h": "Nvidia borrows",
+        "t": "Nvidia plans to raise at least $20 billion in bonds for AI buildout."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Fox buys Roku",
+        "t": "A $22 billion deal puts Fox in front of 100 million streaming households."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Hydration break debate",
+        "t": "FIFA's mandatory breaks could add 800+ ad slots, but some players and fans say they ruin the flow."
+       }
+      ]
+     },
+     {
+      "icon": "📱",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "UK bans social media under 16",
+        "t": "74% of Britons back it. In Australia, seven in 10 kids who used social media before its ban still have accounts."
+       }
+      ]
+     },
+     {
+      "icon": "☕",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Starbucks Korea's Tank Day",
+        "t": "A promo on the anniversary of the Gwangju massacre, with an AI suggested slogan, got the CEO fired and cut card spending 26% in a week."
+       }
+      ]
+     },
+     {
+      "icon": "💼",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Microshifting",
+        "t": "Working in short focused bursts instead of a strict 9 to 5 can cut burnout. Start by blocking off focus time."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Gas under $4",
+        "t": "Prices fell to $3.997 on deal optimism, still up 91 cents from a year ago."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "predicament",
+        "t": "A difficult or trying situation."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-17",
+    "label": "Issue of Jun 17",
+    "weekday": "Wed",
+    "top": "SpaceX passes Amazon",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "McDonald's fried apple pie returns for the first time in 30+ years."
+       }
+      ]
+     },
+     {
+      "icon": "🚀",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "SpaceX keeps climbing",
+        "t": "Up nearly 49% from its IPO price, it briefly passed Microsoft at $2.94 trillion. Retail traders bought more SpaceX than all other stocks combined."
+       },
+       {
+        "h": "SpaceX buys Cursor",
+        "t": "A $60 billion all stock deal for the AI coding startup, aimed at helping xAI catch up."
+       },
+       {
+        "h": "Snap Specs",
+        "t": "Snap's AR glasses cost $2,195."
+       }
+      ]
+     },
+     {
+      "icon": "🍕",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Pizza Hut sold",
+        "t": "Yum is selling Pizza Hut for $2.7 billion to focus on KFC and Taco Bell."
+       },
+       {
+        "h": "Froyo is back",
+        "t": "Servings rose 26%, led by health minded Gen Z; some premium cups cost $30."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Lionsgate",
+        "t": "Shares jumped 14% on a report Netflix may buy it. Michael became the top grossing musical biopic at $934 million."
+       }
+      ]
+     },
+     {
+      "icon": "🎾",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Venus and Serena",
+        "t": "The sisters will play doubles together at Wimbledon, their first time since 2022."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "vanguard",
+        "t": "The forefront of a movement."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-18",
+    "label": "Issue of Jun 18",
+    "weekday": "Thu",
+    "top": "Warsh's first Fed meeting",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "People are being paid $950 to hold spots at the free Knicks parade."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Hold now, hike later?",
+        "t": "The Fed held at 3.50% to 3.75%, but 9 of 19 officials now project a hike this year. Warsh skipped the dot plot and set up five task forces, one on AI."
+       },
+       {
+        "h": "Apple price hikes",
+        "t": "Tim Cook called price increases unavoidable as memory chip costs rise."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "The Iran deal text",
+        "t": "A 14 point memo: Iran reopens Hormuz and forgoes nuclear weapons; a $300 billion rebuild fund and immediate oil sales. 60 days to finalize."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Allbirds becomes Smartbird",
+        "t": "The sneaker maker finished its AI pivot with a new name and CEO. Shares rose 39%."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Carvana's car playground",
+        "t": "A salesperson free Dallas lot with themed displays, QR codes and hourly staff; purchases still happen online."
+       }
+      ]
+     },
+     {
+      "icon": "🏎️",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "Towelgate",
+        "t": "Kim Kardashian took race winner Kimi Antonelli's towel at Monaco, then sent him one embroidered To Kimi from Kim."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Retail",
+      "bullets": [
+       {
+        "h": "Jersey Mike's on top",
+        "t": "It ended Chick-fil-A's 11 year run atop the customer satisfaction index."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "scuttles",
+        "t": "Deliberately causes a plan to fail."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-20",
+    "label": "Issue of Jun 20",
+    "weekday": "Sat",
+    "top": "America, through visitors' eyes",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "No issue on Jun 19 for Juneteenth."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Fans love ordinary America",
+        "t": "World Cup visitors are going viral over Buc-ee's, Big Gulps and free chips and salsa. The TSA asked travelers to check big ranch bottles."
+       },
+       {
+        "h": "USMNT advances",
+        "t": "The US beat Australia 2 to 0 to reach the knockout stage."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Talks delayed",
+        "t": "US and Iran nuclear talks were postponed over clashes in Lebanon."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Amazon drops Altman film",
+        "t": "Amazon MGM shelved Artificial, starring Andrew Garfield as Sam Altman, months after investing $50 billion in OpenAI."
+       }
+      ]
+     },
+     {
+      "icon": "📊",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "Two paychecks",
+        "t": "52% of two-parent US households now have both parents working full time, up from 46% a decade ago."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Backrooms effect",
+        "t": "Producers are mining Reddit for movie ideas."
+       },
+       {
+        "h": "Sauerkraut diet",
+        "t": "Several administration officials are reportedly eating lots of sauerkraut."
+       },
+       {
+        "h": "Merlin the duck",
+        "t": "A pet duck in socks and a Mexico jersey is the World Cup's unofficial mascot."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "cachet",
+        "t": "Prestige."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-017",
   "title": "Drop #17: Jun 7 to 13, 2026",
   "start": "2026-06-07",
