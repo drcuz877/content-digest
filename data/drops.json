@@ -1,5 +1,590 @@
 [
  {
+  "id": "drop-019",
+  "title": "Drop #19: Jun 21 to 27, 2026",
+  "start": "2026-06-21",
+  "end": "2026-06-27",
+  "intro": "Seven issues, boiled down. Prediction markets take over Sunday, Messi breaks the World Cup scoring record, AI stocks wobble before Micron posts a record quarter, Apple raises prices on memory costs, and Wendy's becomes a meme stock.",
+  "spotlight": {
+   "icon": "🎲",
+   "value": "$24B",
+   "label": "Monthly prediction market volume",
+   "detail": "Kalshi and Polymarket in April 2026, up from $4.5 billion in September 2025."
+  },
+  "note": "Seven issues in this drop, plus a full podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-019-podcast.mp3",
+   "podcast_seconds": 1952
+  },
+  "issues": [
+   {
+    "id": "2026-06-21",
+    "label": "Issue of Jun 21",
+    "weekday": "Sun",
+    "top": "The weird world of prediction markets",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Sunday theme issue: prediction markets. It's not one of the top categories, so this one gets a shorter card."
+       }
+      ]
+     },
+     {
+      "icon": "🎲",
+      "name": "Sunday Theme: Prediction Markets",
+      "bullets": [
+       {
+        "h": "A massive market",
+        "t": "Kalshi controls more than 90% of the US market. Kalshi and Polymarket together went from $4.5 billion in monthly volume in September 2025 to about $24 billion in April 2026."
+       },
+       {
+        "h": "Few winners",
+        "t": "67% of Polymarket's profits go to 0.1% of accounts, and Kalshi says there are 2.9 losing users for every winner. Users skew young, and 71% are men."
+       },
+       {
+        "h": "Insider trading problem",
+        "t": "A Special Forces soldier faces trial over $400k in alleged Polymarket trades tied to the Maduro capture plan. Kalshi will soon ask for employer info on sensitive trades."
+       },
+       {
+        "h": "Spoiling reality TV",
+        "t": "$32.7 million was bet on the Survivor 50 winner before the finale aired, and the CFTC is asking where reality shows fall."
+       },
+       {
+        "h": "Sportsbooks vs. markets",
+        "t": "Sportsbooks fall under state gambling laws; prediction markets are regulated like oil futures by the CFTC, so they reach states where sports betting is banned."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-22",
+    "label": "Issue of Jun 22",
+    "weekday": "Mon",
+    "top": "Owning a home costs way more",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "On June 22, 1775, the Continental Congress created legal tender and authorized $2 million. By 1778, George Washington was already mad at inflation."
+       }
+      ]
+     },
+     {
+      "icon": "🏠",
+      "name": "Real Estate",
+      "bullets": [
+       {
+        "h": "Homeownership costs soar",
+        "t": "From 2019 to 2025, emergency repairs rose 175%, maintenance 85% and insurance 72%. A $2,500 monthly budget now buys a $384,000 home, down from $517,500 in 2019."
+       }
+      ]
+     },
+     {
+      "icon": "🎾",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Serena returns to singles",
+        "t": "Serena Williams, 44, accepted a Wimbledon wild card for singles, almost four years after she stepped away. She'll also play doubles with Venus."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Starmer resigns",
+        "t": "UK Prime Minister Keir Starmer said he will resign. A new Labour leader is expected by September."
+       },
+       {
+        "h": "Iran talks in Switzerland",
+        "t": "The US and Iran held a first round of talks, and mediators reported encouraging progress."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Toy Story 5 soars",
+        "t": "It opened to $160 million domestically, a franchise best and the second-best animated debut ever. Movie ticket sales are up 7% this year."
+       }
+      ]
+     },
+     {
+      "icon": "😊",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "World Cup tickets for Dad",
+        "t": "Fans posted videos surprising soccer-crazy dads with World Cup tickets for Father's Day, after hours of hunting resale sites."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "embattled",
+        "t": "Bogged down by controversy."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-23",
+    "label": "Issue of Jun 23",
+    "weekday": "Tue",
+    "top": "Messi breaks the World Cup record",
+    "sections": [
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Messi's record",
+        "t": "Messi scored twice against Austria to reach 18 World Cup goals, the most ever, passing Miroslav Klose. Kylian Mbappé has 16."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Google backs A24",
+        "t": "Google is investing $75 million in A24 to build AI tools like storyboards. A24 says it won't use AI to make the movies themselves."
+       },
+       {
+        "h": "SpaceX rents out Colossus 2",
+        "t": "Reflection AI will pay $150 million a month, in a deal worth up to $6.3 billion."
+       },
+       {
+        "h": "Getty and ChatGPT",
+        "t": "OpenAI will use Getty images in ChatGPT search, and Getty's stock soared."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Alan Greenspan dies at 100",
+        "t": "He led the Fed from 1987 to 2006 under four presidents. He was praised for a soft landing in the 90s and blamed by some for the 2008 crisis."
+       }
+      ]
+     },
+     {
+      "icon": "🎰",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Polymarket's fake bets",
+        "t": "The WSJ found influencer videos of winning bets placed on a fake Polymarket site, reposted by paid sockpuppet accounts. Polymarket opened an internal investigation."
+       }
+      ]
+     },
+     {
+      "icon": "💼",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Dating on a budget",
+        "t": "51% of 18 to 29 year olds in a Bank of America survey spent $0 a month on dates. The average date now costs $189, up 12.5%."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Iran oil sanctions eased",
+        "t": "The US suspended sanctions on Iranian oil for 60 days during peace talks."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "poltergeist",
+        "t": "A noisy, mischievous ghost."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-24",
+    "label": "Issue of Jun 24",
+    "weekday": "Wed",
+    "top": "A global AI selloff",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Guinness named an Australian town crier the loudest person in the world, at 122.4 decibels."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Chip and fall",
+        "t": "Tech stocks slid worldwide. SK Hynix and Samsung fell more than 12%, Micron 13.2%, and the Magnificent Seven 1.5%. Rate hike fears and AI spending worries were the leading theories."
+       },
+       {
+        "h": "Hacking AI is months away",
+        "t": "The Five Eyes alliance warned that AI models able to hack governments and businesses are mere months away."
+       }
+      ]
+     },
+     {
+      "icon": "⌚",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Meta's own glasses",
+        "t": "Meta unveiled in-house smart glasses from $299, including a Kylie Jenner design. Snap's Specs cost $2,195, and smart glasses sales jumped 167% in Q1."
+       },
+       {
+        "h": "Meta's prediction app",
+        "t": "Zuckerberg reportedly asked a team to build a Kalshi-style app called Arena."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Water breaks pay Fox",
+        "t": "Fox could make $250 million to $600 million from ads during the new hydration breaks, after paying $400 to $500 million for the rights. Fans boo them, and FIFA may keep them."
+       },
+       {
+        "h": "PGA Tour shakeup",
+        "t": "Starting in 2028, the tour will run two separate series of events at the same time."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Butterfly Network",
+        "t": "Shares jumped 35% after Midjourney said its handheld ultrasound tech will power a body-scanning pool for a planned medical spa."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "ovoid",
+        "t": "Oval or egg-shaped."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-25",
+    "label": "Issue of Jun 25",
+    "weekday": "Thu",
+    "top": "Wendy's is a meme stock",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "June 25 is Half-Christmas, the midpoint of the year. Time to check your naughty to nice ratio."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Micron's record quarter",
+        "t": "Revenue hit $41.5 billion, up from $9.3 billion a year ago, despite the AI jitters."
+       },
+       {
+        "h": "OpenAI's Jalapeño",
+        "t": "OpenAI unveiled its own AI chip, built with Broadcom."
+       }
+      ]
+     },
+     {
+      "icon": "🎮",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "GTA VI preorders",
+        "t": "Preorders opened at $79.99 for a November release. The physical copy has no disc, just a code in a box."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Save Wendy's",
+        "t": "A Reddit post helped Wendy's stock jump as much as 41.9% before closing up 25.7%. About 32% of its shares are sold short."
+       },
+       {
+        "h": "Stress test passed",
+        "t": "Big banks passed the Fed's stress test against $708 billion in losses."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Venezuela earthquakes",
+        "t": "Twin quakes of 7.2 and 7.5 struck less than a minute apart, the country's largest since 1900."
+       },
+       {
+        "h": "France rethinks AC",
+        "t": "A record heat wave pushed some French temperatures above 104°F. Only 25% of French homes have AC."
+       }
+      ]
+     },
+     {
+      "icon": "🌐",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "The Viking row",
+        "t": "Norway fans mime rowing a longship in stadiums, subways and Times Square. It's Norway's first World Cup since 1998."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "contradictory",
+        "t": "Two statements that cancel each other out."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-26",
+    "label": "Issue of Jun 26",
+    "weekday": "Fri",
+    "top": "Apple raises prices",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "The final season of The Bear reportedly takes place over one dinner service, so the writers imagined a season of their own workday, hour by hour."
+       }
+      ]
+     },
+     {
+      "icon": "📱",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "iFlation",
+        "t": "Apple raised Mac and iPad prices as memory chip costs spiked more than fourfold. The MacBook Neo is now $699, up from $599, and the stock fell over 6%."
+       },
+       {
+        "h": "Xbox too",
+        "t": "Microsoft also raised Xbox console prices, citing memory and storage costs."
+       },
+       {
+        "h": "SpaceX and T-Mobile?",
+        "t": "An analyst suggested SpaceX may buy T-Mobile for its wireless push."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Anthropic accuses Alibaba",
+        "t": "Anthropic told US officials Alibaba illicitly accessed Claude in what it called the largest known distillation attack."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "Five years and done",
+        "t": "The NCAA will cap eligibility at five years starting in 2027 to 2028. A lawsuit argues it hurts 2022 enrollees' NIL earnings."
+       },
+       {
+        "h": "USMNT falls to Turkey",
+        "t": "The US lost 3 to 2 but advanced to face Bosnia and Herzegovina in the Round of 32."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "The Amble One",
+        "t": "Apple and Audi alumni built a $25,000 luxury electric buggy that tops out around 40 mph."
+       },
+       {
+        "h": "Polestar banned",
+        "t": "The Commerce Department banned Polestar from selling cars in the US over China links."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "JPMorgan succession",
+        "t": "Doug Petno and Troy Rohrbaugh became co-presidents, and Marianne Lake is retiring. Dimon plans three more years."
+       },
+       {
+        "h": "Bayer wins on Roundup",
+        "t": "The Supreme Court ruled 7 to 2 that Bayer can't be sued in state courts for failing to warn about cancer."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "malfeasance",
+        "t": "Wrongdoing or misconduct."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-27",
+    "label": "Issue of Jun 27",
+    "weekday": "Sat",
+    "top": "OpenAI may wait on its IPO",
+    "sections": [
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "OpenAI may delay its IPO",
+        "t": "OpenAI may wait until 2027 amid SpaceX's slide. Altman wants a $1 trillion debut, but its last valuation was $730 billion, so Anthropic may go first."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "California billionaire tax",
+        "t": "A one-time 5% tax on residents worth $1.1 billion or more is on the November ballot. Sergey Brin supplied most of the $100 million plus that billionaires gave to rival measures."
+       },
+       {
+        "h": "Polymarket's revenue",
+        "t": "Annualized revenue topped $1 billion, but it faces a CFTC investigation over the influencer videos."
+       }
+      ]
+     },
+     {
+      "icon": "🎯",
+      "name": "Retail",
+      "bullets": [
+       {
+        "h": "Hacky sacks are back",
+        "t": "Searches jumped 7,000% on TikTok, and one maker tripled a price from $13 to $34 and still sold out."
+       }
+      ]
+     },
+     {
+      "icon": "🎾",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Djokovic's Wall Street job",
+        "t": "Novak Djokovic will advise private equity firm General Atlantic."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "US strikes Iran",
+        "t": "The US hit Iranian missile and drone sites after Iran attacked ships in the Strait of Hormuz."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Paul Feig vs. AI",
+        "t": "He said AI can't make anything original. He also remade Ghostbusters."
+       },
+       {
+        "h": "Clark's quip",
+        "t": "After Alyssa Thomas got a one game suspension, Caitlin Clark said it was hard to swallow."
+       },
+       {
+        "h": "No influencer screenings",
+        "t": "Christopher Nolan's The Odyssey is skipping them."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "vexation",
+        "t": "A state of being irritated."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-018",
   "title": "Drop #18: Jun 14 to 20, 2026",
   "start": "2026-06-14",
