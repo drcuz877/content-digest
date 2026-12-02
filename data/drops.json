@@ -1,5 +1,258 @@
 [
  {
+  "id": "drop-020",
+  "title": "Drop #20: Jun 28 to 30, 2026",
+  "start": "2026-06-28",
+  "end": "2026-06-30",
+  "intro": "Three issues, boiled down. A home renovation Sunday, China's AI catches up while US models sit behind a velvet rope, Ford rehires its gray beards, Mel Brooks turns 100, and the US team runs out of jerseys.",
+  "spotlight": {
+   "icon": "👷",
+   "value": "350",
+   "label": "Gray beard engineers rehired",
+   "detail": "Ford brought back experienced engineers after AI quality control fell short."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-020-podcast.mp3",
+   "podcast_seconds": 688
+  },
+  "issues": [
+   {
+    "id": "2026-06-28",
+    "label": "Issue of Jun 28",
+    "weekday": "Sun",
+    "top": "Home renovation, the special edition",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Sunday theme issue: home renovation. Not a top category, so this card is the short version."
+       }
+      ]
+     },
+     {
+      "icon": "🔨",
+      "name": "Sunday Theme: Home Renovation",
+      "bullets": [
+       {
+        "h": "Older homes",
+        "t": "The median US home is a record 44 years old. Nearly half of improvement spending now goes to necessary maintenance, like replacing a furnace."
+       },
+       {
+        "h": "Best ROI",
+        "t": "Per Zillow: a new garage door (349%), entry door (216%) and stone veneer (208%). Pools, marble counters and koi ponds can scare buyers off."
+       },
+       {
+        "h": "Flipping cools",
+        "t": "2025 flipping returns fell to 25.5%, the lowest since the 2008 recession. Q1 2026 ticked up to 25.4% from 24.7%."
+       },
+       {
+        "h": "Trends",
+        "t": "Guest bathrooms are hot, gray is out, earthy tones are in, and the open concept is dead."
+       },
+       {
+        "h": "Japan's akiya",
+        "t": "Empty countryside homes cost a few tens of thousands of dollars. AkiyaMart users jumped from 8,000 to 60,000 in a year."
+       },
+       {
+        "h": "Horror stories",
+        "t": "One reader's B&B foundation job uncovered a Roman cemetery with 30+ intact bodies and turned into a six year project."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-29",
+    "label": "Issue of Jun 29",
+    "weekday": "Mon",
+    "top": "China's AI is catching up to stalled US models",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Over 10,000 Vespas buzzed around Rome to celebrate the scooter's 80th anniversary. Vespa is Italian for \"wasp.\""
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "China closes the gap",
+        "t": "Researchers say Zhipu AI can match Anthropic's Mythos on some tasks, and it's public worldwide. Mythos was forced offline by the US government earlier this month."
+       },
+       {
+        "h": "Cheaper rivals",
+        "t": "US businesses are turning to Chinese models like Zhipu and DeepSeek, and Microsoft is reportedly exploring offering them too."
+       },
+       {
+        "h": "Trusted partners only",
+        "t": "Mythos access was restored for certain trusted partners, and OpenAI released GPT-5.6 to a small, government-approved group. OpenAI says that shouldn't become the default."
+       },
+       {
+        "h": "Fable 5 returns",
+        "t": "The administration will soon let Anthropic bring back Fable 5, which was the most powerful public model during its three days on Claude."
+       },
+       {
+        "h": "Austria's pitch",
+        "t": "Austria said Anthropic should move to the EU for legal certainty, capital and shared values."
+       }
+      ]
+     },
+     {
+      "icon": "💊",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "Medicare covers obesity drugs",
+        "t": "Starting Jul 1, Medicare Part D covers drugs like Wegovy and Zepbound for weight loss, with a $50 monthly co-pay, through 2027 for now."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "US and Iran pause strikes",
+        "t": "Both sides agreed to stop retaliatory strikes after a tense weekend over the Strait of Hormuz; talks are expected to resume."
+       },
+       {
+        "h": "Heat wave",
+        "t": "142 million people in the central and eastern US face dangerous heat, with a heat index up to 112 in DC."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Biopic record",
+        "t": "Michael passed Oppenheimer as the top grossing biopic ever at $977 million. Supergirl opened to just $38 million, and Toy Story 5 stayed No. 1."
+       }
+      ]
+     },
+     {
+      "icon": "😊",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "Mel Brooks turns 100",
+        "t": "The comedy legend hit the century mark, AFI named Blazing Saddles the funniest film ever, and he'll return as Yogurt in the Spaceballs sequel next year."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "superseded",
+        "t": "Took the place of."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-06-30",
+    "label": "Issue of Jun 30",
+    "weekday": "Tue",
+    "top": "SCOTUS blocks the firing of a Fed governor",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Halfway through 2026, a resolution progress report: clean the keyboard for real, learn what overnight oats are, and get the bodega cat to allow a pet."
+       }
+      ]
+     },
+     {
+      "icon": "⚖️",
+      "name": "Big News",
+      "bullets": [
+       {
+        "h": "Cook keeps her seat, for now",
+        "t": "The Supreme Court ruled 5 to 4 that Trump can't fire Fed Governor Lisa Cook without due process. A separate 6 to 3 ruling expanded his power to fire officials at other independent agencies."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Ford brings back the gray beards",
+        "t": "After AI quality control fell short, Ford hired 350 experienced engineers to train younger staff and the AI tools, saving hundreds of millions on warranties and recalls."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Comcast spins off NBCUniversal",
+        "t": "Peacock, Universal, NBC News, NBC, Telemundo and Sky become a new public company. Comcast keeps cable, broadband and wireless."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "USMNT jerseys sell out",
+        "t": "Adult home and away jerseys were sold out or in limited sizes at major retailers. The US Soccer store sold twice as many online as during the 2022 World Cup."
+       },
+       {
+        "h": "Knockout round",
+        "t": "More jerseys were set to drop the same day the US opened the Round of 32 against Bosnia and Herzegovina."
+       },
+       {
+        "h": "Jerseys are band tees",
+        "t": "Adidas sold out of Curaçao's pastel yellow away kit, which the team never got to wear before elimination."
+       },
+       {
+        "h": "Huge upset",
+        "t": "Paraguay knocked four-time champ Germany out of the World Cup on penalty kicks."
+       }
+      ]
+     },
+     {
+      "icon": "💼",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Narcissist bosses hate WFH",
+        "t": "A Wharton study built a narcissism index from pay packages and headshot sizes in company reports. CEOs who scored higher were the most anti-remote work."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "narcissism",
+        "t": "Egocentrism."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-019",
   "title": "Drop #19: Jun 21 to 27, 2026",
   "start": "2026-06-21",
