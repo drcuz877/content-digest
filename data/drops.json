@@ -1,5 +1,356 @@
 [
  {
+  "id": "drop-021",
+  "title": "Drop #21: Jul 1 to 3, 2026",
+  "start": "2026-07-01",
+  "end": "2026-07-03",
+  "intro": "Three issues, boiled down. AI-heavy companies are hiring more, Meta wants to rent out its spare compute, PlayStation says goodbye to discs, Tesla beats on deliveries, and a red card buys a lot of pizza.",
+  "spotlight": {
+   "icon": "🍕",
+   "value": "$1M",
+   "label": "Free pizza from one red card",
+   "detail": "A dubious US red card triggered a Domino's World Cup promo for 60,000+ fans."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-021-podcast.mp3",
+   "podcast_seconds": 725
+  },
+  "issues": [
+   {
+    "id": "2026-07-01",
+    "label": "Issue of Jul 1",
+    "weekday": "Wed",
+    "top": "AI-forward companies are hiring more, not less",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Happy Bobby Bonilla Day. Every July 1 the retired third baseman gets a $1.19 million check from the Mets, thanks to a deferred deal that pays out from 2011 until 2035."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Jobpocalypse not now",
+        "t": "A Ramp and Revelio Labs study found companies that went big on AI grew headcount 10.2% over the next 24 months. Firms with modest AI adoption saw no real change."
+       },
+       {
+        "h": "Good news for juniors",
+        "t": "At AI-forward firms, entry-level hiring grew as fast as senior hiring, and the heaviest adopters had a higher share of junior staff. The authors say it's still early."
+       },
+       {
+        "h": "Export controls lifted",
+        "t": "Anthropic said the Commerce Department lifted export controls on its Fable 5 and Mythos 5 models."
+       },
+       {
+        "h": "Artificial finds a home",
+        "t": "The Sam Altman and OpenAI movie that Amazon MGM dropped will be distributed by Neon."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Uber and Waymo split",
+        "t": "The two quietly wound down their nearly three year robotaxi partnership in Phoenix."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Birthright citizenship stands",
+        "t": "The Supreme Court ruled 6 to 3 against the executive order ending birthright citizenship."
+       },
+       {
+        "h": "UK eyes the WBD deal",
+        "t": "The UK culture secretary said she's \"minded to intervene\" in Paramount Skydance's $110 billion Warner Bros. Discovery takeover, citing news media plurality."
+       }
+      ]
+     },
+     {
+      "icon": "🏀",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "LeBron leaves LA",
+        "t": "LeBron James reportedly told the Lakers he'll play elsewhere next season. The Warriors are circling, and the Cavs and Heat may want a reunion. Bronny stays a Laker."
+       },
+       {
+        "h": "Lacrosse cash",
+        "t": "The Premier Lacrosse League raised a $100 million round from a group including Glen Powell and Rob Mac."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Supergirl flops",
+        "t": "$62.6 million globally on a reported $170 million budget, worse than Morbius. It could lose $100 to $120 million, and 59% of the audience was male, not the Gen Z women it targeted."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Lotus Bakeries",
+        "t": "The Belgian maker of Biscoff biscuits is up 41% this year and almost 17,000% since 2000, helped by a TikTok cheesecake trend and moves into ice cream and spreads. Risk: weight-loss drugs curbing sweet cravings."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Ford recall",
+        "t": "Ford recalled 741,000+ US vehicles over a parking system defect that can let them roll away."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "plurality",
+        "t": "A large number or quantity."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-02",
+    "label": "Issue of Jul 2",
+    "weekday": "Thu",
+    "top": "Meta wants to rent out its spare AI compute",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "July 2 is the \"real\" Independence Day: Congress declared freedom on July 2, 1776, and John Adams was sure it would be the holiday."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Meta goes cloud",
+        "t": "Meta plans to sell excess AI computing power and models, per Bloomberg. It has committed $182.9 billion to AI infrastructure without breaking out AI revenue."
+       },
+       {
+        "h": "Picks and shovels",
+        "t": "Infrastructure players like CoreWeave, AWS and Nebius are delivering the biggest returns, and SpaceX already rents its Memphis data center to Anthropic and Google."
+       },
+       {
+        "h": "Also from Meta",
+        "t": "New AI glasses, including a Kylie Jenner edition, and a possible prediction markets app."
+       }
+      ]
+     },
+     {
+      "icon": "🎮",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "PlayStation drops discs",
+        "t": "From January 2028, new PlayStation games will be digital only. Critics call it a blow to ownership and resale, and GTA VI is digital only too."
+       },
+       {
+        "h": "Xbox goes the other way",
+        "t": "Microsoft is reportedly working on a feature to let owners digitize their physical games."
+       },
+       {
+        "h": "Google owes Klarna",
+        "t": "A Swedish court ordered Google to pay Klarna nearly $2 billion over favoring its own price-comparison tool."
+       }
+      ]
+     },
+     {
+      "icon": "🌐",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "Café vs. reality TV",
+        "t": "A Love Island USA contestant dumped his match on air, and his own LA surf café sided with her: free drinks for anyone named Jen, in a TikTok with 2.7 million+ views."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "USMNT wins a knockout game",
+        "t": "The US beat Bosnia and Herzegovina 2 to 0 in the Round of 32, its first World Cup knockout win since 2002."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Student loan changes",
+        "t": "New caps took effect: parent loans max $20,000 a year and $65,000 total, grad school $100,000 total. SAVE ended and its 7 million borrowers have 90 days to switch."
+       },
+       {
+        "h": "USMCA on a short leash",
+        "t": "The US didn't renew the trade deal long term, so it now faces annual reviews."
+       },
+       {
+        "h": "Bending Spoons IPO",
+        "t": "The owner of AOL, Eventbrite and Vimeo jumped nearly 40% in its Nasdaq debut, worth $25.7 billion."
+       }
+      ]
+     },
+     {
+      "icon": "🗽",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Engaged on top",
+        "t": "A couple climbed the Empire State Building's transmitter, unfurled a peace banner, got engaged, and got arrested."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "mayhem",
+        "t": "Needless or willful damage or violence."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-03",
+    "label": "Issue of Jul 3",
+    "weekday": "Fri",
+    "top": "Tesla's delivery beat and a $1 million red card",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Happy Fourth weekend: hot dogs bought, fireworks spot picked, and mustard is the only acceptable condiment to slather on them."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "A stake for the government?",
+        "t": "OpenAI is reportedly in early talks to give the US government a share of the company, and Sam Altman floated the government owning 5% of all the leading AI labs."
+       }
+      ]
+     },
+     {
+      "icon": "⚡",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Tesla's big quarter",
+        "t": "480,000 deliveries in Q2 vs. about 400,000 expected, up 34% from Q1 and 25% from a year ago. High gas prices and Europe (EU sales up 77%) did the lifting; US sales fell about 20%."
+       },
+       {
+        "h": "Stock shrugs",
+        "t": "Shares still fell 8% on the day."
+       }
+      ]
+     },
+     {
+      "icon": "🍕",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "Red card, free pizza",
+        "t": "Folarin Balogun's dubious red card against Bosnia triggered Domino's promo: $1 million in pizza for 60,000+ fans who signed up before the tournament. He's suspended for Monday's game against Belgium."
+       },
+       {
+        "h": "Not their first",
+        "t": "In 2015 Domino's gave away 20,000 pizzas per MLB no-hitter. There were seven."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Khamenei's funeral",
+        "t": "Iran began multiday memorial events in Tehran, where up to 20 million people could attend."
+       },
+       {
+        "h": "Heat dome",
+        "t": "Triple digit temps hit the East Coast heading into the Fourth."
+       }
+      ]
+     },
+     {
+      "icon": "💍",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "The (rumored) wedding",
+        "t": "Taylor Swift and Travis Kelce were set to marry at Madison Square Garden before 1,000 guests, at a party planners guessed could cost $20 million."
+       }
+      ]
+     },
+     {
+      "icon": "🗞️",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Sick notes required",
+        "t": "German workers now need a doctor's note to call in sick."
+       },
+       {
+        "h": "Jersey Mike's IPO",
+        "t": "The sandwich chain, technically founded by a guy named Peter, filed to go public."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "slather",
+        "t": "To spread something on thickly and generously."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-020",
   "title": "Drop #20: Jun 28 to 30, 2026",
   "start": "2026-06-28",
