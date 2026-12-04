@@ -1,5 +1,336 @@
 [
  {
+  "id": "drop-022",
+  "title": "Drop #22: Jul 5 to 7, 2026",
+  "start": "2026-07-05",
+  "end": "2026-07-07",
+  "intro": "Three issues, boiled down. A Sunday special on 250 years of American business, Trump Accounts go live, the USMNT's World Cup ends against Belgium, Xbox cuts deep, and managers go easy on AI coworkers.",
+  "spotlight": {
+   "icon": "🤖",
+   "value": "18%",
+   "label": "Fewer errors caught in AI work",
+   "detail": "Managers who already oversee AI agents went easier on memos they thought an AI employee wrote."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-022-podcast.mp3",
+   "podcast_seconds": 727
+  },
+  "issues": [
+   {
+    "id": "2026-07-05",
+    "label": "Issue of Jul 5",
+    "weekday": "Sun",
+    "top": "Sunday theme: 250 years of American business",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "The US turned 250, so this special edition looks at how the country went from farms to rockets, and which companies matter most, then and next."
+       }
+      ]
+     },
+     {
+      "icon": "🏛️",
+      "name": "Sunday Theme: The Legends",
+      "bullets": [
+       {
+        "h": "Coca-Cola",
+        "t": "Incorporated in Atlanta in 1892, six years after the syrup was invented. Today it controls about 40% of the nonalcoholic beverage market."
+       },
+       {
+        "h": "McDonald's",
+        "t": "Ray Kroc's era started in 1955. It now spans 36,000 locations worldwide."
+       },
+       {
+        "h": "Ford and GM",
+        "t": "The assembly line and the eight hour workday. The 1936 Flint sit-down strike at GM drew 136,000 workers over 44 days."
+       },
+       {
+        "h": "Big Tech",
+        "t": "Microsoft was the first company worth $500 billion, in 1999. Apple hit $1 trillion in 2018."
+       }
+      ]
+     },
+     {
+      "icon": "🧭",
+      "name": "Sunday Theme: Then and Now",
+      "bullets": [
+       {
+        "h": "The 1776 economy",
+        "t": "95% of laborers worked the land, and firewood alone was about 18% of GDP."
+       },
+       {
+        "h": "Richer than the Brits",
+        "t": "The average colonist earned almost 14 pounds a year vs. 10 to 12 for a Brit. Showing off meant a single dinner party pineapple, worth about $8,000 today."
+       },
+       {
+        "h": "Made in USA is hard",
+        "t": "The FTC says it must be \"all or virtually all\" made here. The US lost 108,000 manufacturing jobs in the first year of Trump's second term."
+       },
+       {
+        "h": "Best invention origin story",
+        "t": "Air conditioning was invented in 1902 to stop magazines from wrinkling at a humid Brooklyn plant."
+       }
+      ]
+     },
+     {
+      "icon": "🔮",
+      "name": "Sunday Theme: The Next 250",
+      "bullets": [
+       {
+        "h": "AI for life",
+        "t": "OpenAI and Anthropic look poised to dominate, with Amazon's cloud behind them."
+       },
+       {
+        "h": "Alphabet's safe bet",
+        "t": "Gemini, a roughly 14% stake in Anthropic, 6.1% of SpaceX, quantum computing and Waymo."
+       },
+       {
+        "h": "Power and health",
+        "t": "Fusion startups like Commonwealth Fusion, Helion and Zap, plus Johnson & Johnson in healthcare."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Sunday Theme: Richest Americans Ever",
+      "bullets": [
+       {
+        "h": "The top five",
+        "t": "Vanderbilt $284.6B, Larry Page ~$300B, Carnegie $475.2B, Rockefeller $516B, and Elon Musk at about $1 trillion, the world's first trillionaire."
+       },
+       {
+        "h": "Fun fact",
+        "t": "Larry Page gets paid $1 a year to sit on Alphabet's board."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-06",
+    "label": "Issue of Jul 6",
+    "weekday": "Mon",
+    "top": "Trump Accounts go live for kids",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Leftover hot dogs from the weekend? Chop them up and toss them in scrambled eggs."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Trump Accounts launch",
+        "t": "Officially live as of July 4. Kids can get up to $5,000 a year in pre-tax contributions, invested in an index fund, and take control at 18."
+       },
+       {
+        "h": "Free money for some",
+        "t": "Babies born 2025 to 2028 get $1,000 from the government. Kids born 2016 to 2024 in zip codes with median income under $150,000 could get $250 from the Dells."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Balogun gets a reprieve",
+        "t": "FIFA reversed the US striker's red card suspension for the Belgium game after President Trump asked FIFA's president for a review. Plenty of people thought it looked bad."
+       },
+       {
+        "h": "Osaka shocks No. 1",
+        "t": "Naomi Osaka beat Aryna Sabalenka to reach the Wimbledon quarterfinals."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Record heat",
+        "t": "At least 18 heat records fell over the Fourth weekend and at least 25 people died. DC canceled its parade with a heat index of 115."
+       },
+       {
+        "h": "OPEC+ pumps more",
+        "t": "Output targets rise 188,000 barrels a day in August, the third straight increase."
+       }
+      ]
+     },
+     {
+      "icon": "📊",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "Back to the nest",
+        "t": "49% of adults under 30 live with a parent, up 12 points from 2019. Over a third who moved home say it's to save for a down payment."
+       }
+      ]
+     },
+     {
+      "icon": "🏊",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "Swim the Seine",
+        "t": "After more than $1.14 billion in cleanup, Paris opened three free supervised swim sites on the river for a second summer."
+       }
+      ]
+     },
+     {
+      "icon": "🗞️",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Surveillance pricing ban",
+        "t": "New Jersey became the latest state to ban it, joining Maryland and Connecticut."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "connotation",
+        "t": "Implication."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-07",
+    "label": "Issue of Jul 7",
+    "weekday": "Tue",
+    "top": "Xbox cuts a fifth of its staff",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "The long weekend is over, but America is still on everyone's mind."
+       }
+      ]
+     },
+     {
+      "icon": "🎮",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Xbox's big reset",
+        "t": "CEO Asha Sharma will cut about a fifth of staff: 1,600 this week, 1,250 over the next year, and 4 to 5 studios sold or spun off. \"Our business today is not healthy,\" she wrote, citing a 3% profit margin."
+       },
+       {
+        "h": "Game Pass miss",
+        "t": "30 million subscribers vs. a projected 77 million, despite buying Activision Blizzard for $69 billion and ZeniMax for $8.1 billion."
+       },
+       {
+        "h": "Bigger picture",
+        "t": "Part of 6,400 planned cuts across Microsoft, this year's worst performing megacap tech stock."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "AI actor gets a movie",
+        "t": "AI \"actor\" Tilly Norwood will star in Misaligned, a film written for her by the AI studio Particle 6, set in \"the Tillyverse.\""
+       }
+      ]
+     },
+     {
+      "icon": "💼",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Managers go easy on bots",
+        "t": "A Boston University study gave error-filled memos to 1,261 managers. Those already managing AI agents caught 18% fewer errors when they thought an AI \"employee\" wrote it."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "USMNT is out",
+        "t": "The US lost 4 to 1 to Belgium after FIFA rejected Belgium's appeal over Balogun. UEFA called FIFA's decision \"unprecedented, incomprehensible and unjustifiable.\""
+       },
+       {
+        "h": "Ronaldo's last dance",
+        "t": "Spain beat Portugal, ending what Cristiano Ronaldo says is his final World Cup."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "SpaceX joins the Nasdaq-100",
+        "t": "Just two weeks after its IPO, so index funds must buy as much as $4.3 billion of shares, per JPMorgan. The S&P 500 said no to fast-track entry."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Netflix sophomore slump",
+        "t": "Avatar: The Last Airbender fell from 21.2 million to 8.7 million opening views in season two. Beef dropped 60%, A Good Girl's Guide to Murder 80%."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Khamenei's funeral",
+        "t": "Hundreds of thousands mourned in Tehran, and US-Iran peace talks are paused until it ends."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Tacoma comes home",
+        "t": "Toyota will move Tacoma production from Mexico to a new $3.6 billion plant in Texas."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "latitude",
+        "t": "Freedom of action or choice."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-021",
   "title": "Drop #21: Jul 1 to 3, 2026",
   "start": "2026-07-01",
