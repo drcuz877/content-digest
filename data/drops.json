@@ -1,5 +1,364 @@
 [
  {
+  "id": "drop-023",
+  "title": "Drop #23: Jul 8 to 10, 2026",
+  "start": "2026-07-08",
+  "end": "2026-07-10",
+  "intro": "Three issues, boiled down. China and Anthropic fight over AI distillation, Nvidia's valuation slides back to 2019, SK Hynix lists in the US, Brown's AI exam mystery, and college fantasy football arrives.",
+  "spotlight": {
+   "icon": "🤖",
+   "value": "48.6%",
+   "label": "Average on the in-person final",
+   "detail": "After a take-home midterm averaged 96%, a Brown economics class scored a record low once AI was off the table."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-023-podcast.mp3",
+   "podcast_seconds": 722
+  },
+  "issues": [
+   {
+    "id": "2026-07-08",
+    "label": "Issue of Jul 8",
+    "weekday": "Wed",
+    "top": "The AI distillation fight with China heats up",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Good news for your next brunch: a new study says the sun may not swallow the Earth in 5 billion years after all."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Alibaba bans Claude",
+        "t": "After Anthropic accused Alibaba of a \"distillation attack\", Alibaba banned its staff from using Anthropic's tools."
+       },
+       {
+        "h": "The accusation",
+        "t": "Anthropic told US senators Alibaba used 25,000 fraudulent accounts to generate about 28.8 million exchanges with Claude to train its own models."
+       },
+       {
+        "h": "China responds",
+        "t": "Authorities met Alibaba, ByteDance and Z.ai about restricting overseas access to Chinese models, worried about Anthropic's Mythos model."
+       },
+       {
+        "h": "How close is China?",
+        "t": "Experts say about six months behind, and some Chinese models are 60% to 90% cheaper."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Greenland, again",
+        "t": "At the NATO summit in Turkey, Trump renewed calls for the US to own Greenland and floated restoring Turkey's F-35 access. US strikes on Iran resumed after attacks on tankers."
+       },
+       {
+        "h": "Harry loses",
+        "t": "A UK judge ruled Prince Harry and other celebrities failed to prove the Daily Mail's publisher illegally breached their privacy."
+       }
+      ]
+     },
+     {
+      "icon": "🏅",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Russia's Olympic path",
+        "t": "The IOC provisionally lifted Russia's suspension, which could let its athletes compete under their own flag at LA 2028."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Never sell, sold",
+        "t": "Strategy, the buy-and-hold Bitcoin company, sold $216 million of Bitcoin at a loss after an $8.3 billion Q2 loss. It still holds 843,775 coins, about 4% of supply."
+       }
+      ]
+     },
+     {
+      "icon": "🐟",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Anchovies",
+        "t": "Fishmeal prices jumped 80% as production fell 40%, after a strong El Niño shrank catches in Peru, Ecuador and Chile. Expect pricier farmed seafood."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Love Island USA",
+        "t": "Gen Z is hooked: half of last season's viewers were under 30, and this season logged 2.3 billion minutes in two weeks."
+       },
+       {
+        "h": "Quick hits",
+        "t": "MrBeast joins Shark Tank as a guest shark, and a Dolly Parton musical heads to Broadway."
+       }
+      ]
+     },
+     {
+      "icon": "🍽️",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Built for GLP-1",
+        "t": "Nestlé is tweaking some recipes to appeal to people on GLP-1 weight loss drugs."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "umami",
+        "t": "One of the five basic tastes, usually described as savory."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-09",
+    "label": "Issue of Jul 9",
+    "weekday": "Thu",
+    "top": "Nvidia is priced like AI never happened",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Happy unofficial Joe Jonas breakup day to the Swifties marking the date from \"Last Kiss\"."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Nvidia's slide",
+        "t": "Nearly $1 trillion in market value gone in under two months, putting its valuation back near 2019 levels. Up just 5.6% this year vs. 16% for the Nasdaq 100."
+       },
+       {
+        "h": "Why: competition",
+        "t": "The chip index is up 74% this year and Micron is up 229%. Nvidia still held 97% of the server GPU market last year, but Alphabet, Amazon and DeepSeek are building their own chips."
+       },
+       {
+        "h": "Apple buys American",
+        "t": "Apple struck a $30 billion deal with Broadcom for US-made chips."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Meta's Muse backlash",
+        "t": "Meta's new AI image generator lets anyone use public Instagram photos unless the owner opts out (set your profile private, or toggle off AI reuse in settings)."
+       },
+       {
+        "h": "Model drops",
+        "t": "OpenAI is widely releasing its latest models after the government lifted restrictions, and a new Grok model came out."
+       }
+      ]
+     },
+     {
+      "icon": "🌐",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "Don't microwave the NeeDoh",
+        "t": "The \"NeeDoh challenge\" has kids heating gel squishy toys, which can explode. Hospitals have treated second and third degree burns."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Ceasefire \"over\"",
+        "t": "Trump called the Iran ceasefire \"over\" at the NATO summit and the US launched new strikes, though he later said any fighting would end quickly."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Emmy nominations",
+        "t": "HBO and HBO Max led with 122 nods (The Pitt 25, Hacks 24). Netflix had 111, Apple TV a record 89."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Fed split",
+        "t": "June minutes show officials divided, with some favoring hikes and others cuts."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "pliable",
+        "t": "Supple enough to bend freely without breaking."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-10",
+    "label": "Issue of Jul 10",
+    "weekday": "Fri",
+    "top": "A $1 trillion memory chipmaker lists in the US",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Hasbro launched Blooms by Play-Doh, an \"elevated\" way for adults to craft realistic flowers."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "SK Hynix hits the Nasdaq",
+        "t": "South Korea's $1 trillion memory chipmaker lists in the US. Its stock is up 600%+ in a year and orders beat supply seven times."
+       },
+       {
+        "h": "The plan",
+        "t": "It wants about $28 billion to expand, including a chip factory in Indiana. Analysts expect the memory crunch to last until at least 2027."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "AI cheating at Brown",
+        "t": "A professor's take-home midterm averaged 96% (normally 65% to 80%). The in-person final averaged a record low 48.6%."
+       },
+       {
+        "h": "Model news",
+        "t": "Meta announced Muse Spark 1.1 with better coding, Anthropic launched a Wrapped-style recap for Claude, and OpenAI released GPT-5.6."
+       },
+       {
+        "h": "OpenAI shuffle",
+        "t": "Fidji Simo won't return from medical leave and becomes a part-time advisor."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "College fantasy football",
+        "t": "Yahoo launches it this fall, Power 4 schools plus Notre Dame only. You can draft a whole team's offense. No official betting."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "World Cup 2030 rights",
+        "t": "Netflix, Disney and YouTube are interested in US TV rights that could cost up to $2 billion."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Khamenei buried",
+        "t": "The burial in Mashhad ends days of processions. US-Iran talks are expected to follow."
+       }
+      ]
+     },
+     {
+      "icon": "🏠",
+      "name": "Real Estate",
+      "bullets": [
+       {
+        "h": "Home sales slip",
+        "t": "June existing home sales fell 2.4% vs. a forecast rise, and the median price hit a record $440,600."
+       },
+       {
+        "h": "Conversion scare",
+        "t": "After the former Pfizer HQ in Manhattan nearly collapsed, some lenders are rethinking office-to-apartment conversions."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Quick hits",
+        "t": "The live-action Moana sits at 37% on Rotten Tomatoes, and Bonnie Tyler of \"Total Eclipse of the Heart\" died at 75."
+       }
+      ]
+     },
+     {
+      "icon": "🍽️",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "PepsiCo misses",
+        "t": "Weaker earnings as consumer budgets tighten."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "sill",
+        "t": "The flat horizontal base of a window frame."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-022",
   "title": "Drop #22: Jul 5 to 7, 2026",
   "start": "2026-07-05",
