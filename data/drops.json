@@ -1,5 +1,281 @@
 [
  {
+  "id": "drop-024",
+  "title": "Drop #24: Jul 11 to 13, 2026",
+  "start": "2026-07-11",
+  "end": "2026-07-13",
+  "intro": "Three issues, boiled down. Netflix flirts with cable, the EU says Meta is too addictive, a National Parks Sunday, Apple sues OpenAI, and the Seahawks sell for a record.",
+  "spotlight": {
+   "icon": "🏈",
+   "value": "$9.6B",
+   "label": "Reported Seahawks sale price",
+   "detail": "A record for an NFL franchise, with proceeds headed to charity under Paul Allen's directive."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-024-podcast.mp3",
+   "podcast_seconds": 723
+  },
+  "issues": [
+   {
+    "id": "2026-07-11",
+    "label": "Issue of Jul 11",
+    "weekday": "Sat",
+    "top": "Netflix flirts with live TV channels",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Happy 7/11. Go get yourself a free Slurpee and a brain freeze."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Netflix reinvents cable",
+        "t": "Worried about slipping engagement, Netflix is reportedly weighing live channels that stream one genre nonstop, plus bundles with other streamers sold in its app."
+       },
+       {
+        "h": "Why",
+        "t": "Live TV means more ads: about $1.5 billion in ad revenue last year, projected to double this year. Shares are down 40% over 12 months."
+       },
+       {
+        "h": "Letterboxd shopping",
+        "t": "Netflix, Sony, Paramount and Alexis Ohanian are reportedly circling the 30 million member movie app, floated at a $250 million valuation."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "EU: Meta is too addictive",
+        "t": "Regulators say Facebook and Instagram breach the Digital Services Act by fueling compulsive \"autopilot\" use, especially in young users."
+       },
+       {
+        "h": "The asks",
+        "t": "Disable autoplay and infinite scroll, add screen time breaks, make the algorithm less engagement-driven. Fines could hit 6% of global revenue. Meta disagrees."
+       },
+       {
+        "h": "Muse Image pulled",
+        "t": "Meta also removed its Muse Image feature from Instagram after backlash over everyone being opted in."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Iran warning",
+        "t": "Trump said \"1000 missiles\" would be launched at Iran if he is assassinated."
+       },
+       {
+        "h": "Red Sea return",
+        "t": "Maersk will resume Middle East to US East Coast service through the Suez Canal using US-flagged ships."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "World Cup halftime",
+        "t": "Justin Bieber joins Madonna, Shakira and BTS for the first World Cup Final halftime show."
+       },
+       {
+        "h": "Hopkins, composer",
+        "t": "Anthony Hopkins, 88, signed a record deal for an orchestral album written over six decades."
+       },
+       {
+        "h": "The $1.95 cookie",
+        "t": "Ford fired an electrician over a cookie, then offered his job back when he proved he paid for it."
+       },
+       {
+        "h": "Quick hits",
+        "t": "Moo Deng turned two, and John Oliver got slapped on General Hospital, at his own request."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Swift pays up",
+        "t": "NYC's mayor says Taylor Swift already repaid the city over $160,000 for wedding security and costs."
+       }
+      ]
+     },
+     {
+      "icon": "🍽️",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Aperol defense",
+        "t": "Campari is cracking down on copycats of Aperol, the drink behind most of its recent growth."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "apéritif",
+        "t": "An alcoholic drink that serves as an appetizer."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-12",
+    "label": "Issue of Jul 12",
+    "weekday": "Sun",
+    "top": "Sunday theme: National Parks",
+    "sections": [
+     {
+      "icon": "🏞️",
+      "name": "Sunday Theme: National Parks",
+      "bullets": [
+       {
+        "h": "Crowds are a hazard",
+        "t": "Lines at entrances, shuttles and bathrooms test patience, and crowded cable sections are risky. At least 17 people have died from falls on Zion's Angel's Landing."
+       },
+       {
+        "h": "Dark skies",
+        "t": "18 national parks are official Dark Sky Places. Only 20% of North Americans live where they can see the Milky Way."
+       },
+       {
+        "h": "Skip the crowds",
+        "t": "Gates of the Arctic had under 15,000 visitors last year, North Cascades about 47,000. Also: Isle Royale, Dry Tortugas, Great Sand Dunes."
+       },
+       {
+        "h": "Timeline bits",
+        "t": "Yellowstone became the first national park in 1872, the Park Service arrived in 1916, and New River Gorge became number 63 in 2020."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-13",
+    "label": "Issue of Jul 13",
+    "weekday": "Mon",
+    "top": "Apple sues OpenAI over trade secrets",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Bath & Body Works is hunting for its next billion-dollar scent, and nobody really knows why some scents take off."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Apple vs. OpenAI",
+        "t": "Apple sued, saying \"every level\" of OpenAI was involved in a coordinated effort to steal trade secrets through former Apple staff."
+       },
+       {
+        "h": "The details",
+        "t": "The suit centers on hardware chief Tang Tan and names engineer Chang Liu and Jony Ive's io Products. Apple says 400+ ex-employees now work at OpenAI."
+       },
+       {
+        "h": "The response",
+        "t": "OpenAI denies it. Musk called Altman a name on X, and Altman fired back. Lamer insults than you'd hope."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Record NFL sale",
+        "t": "A group led by the Khosla family will buy the Seattle Seahawks for a reported $9.6 billion, an NFL record. Proceeds go to charity per Paul Allen's wishes."
+       },
+       {
+        "h": "Wimbledon",
+        "t": "Jannik Sinner beat Alexander Zverev for the men's title, and Linda Nosková won the all-Czech women's final."
+       }
+      ]
+     },
+     {
+      "icon": "😊",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "Fútbol is life",
+        "t": "Cristo Fernández, Dani Rojas on Ted Lasso, made his real pro soccer debut for El Paso Locomotive, entering in the 79th minute."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Lindsey Graham dies",
+        "t": "The South Carolina senator died at 71 of aortic dissection, just back from Ukraine."
+       },
+       {
+        "h": "Hormuz clash",
+        "t": "The US and Iran traded strikes over the Strait of Hormuz, with the US hitting 140 targets on Saturday."
+       }
+      ]
+     },
+     {
+      "icon": "📊",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "Funflation",
+        "t": "Home fun costs more too: spending on gaming and streaming fell in June vs. a year ago. Home fitness subscriptions got pricier, and electricity may hit a record this summer. Books are still cheap."
+       }
+      ]
+     },
+     {
+      "icon": "🧭",
+      "name": "News You Can Use",
+      "bullets": [
+       {
+        "h": "Stamps went up",
+        "t": "Forever Stamps now cost 82 cents (new Barbie designs dropped too)."
+       },
+       {
+        "h": "Heat dome",
+        "t": "A western heat dome put 58 million Americans under severe weather alerts."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "petrichor",
+        "t": "The smell of rainfall."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-023",
   "title": "Drop #23: Jul 8 to 10, 2026",
   "start": "2026-07-08",
