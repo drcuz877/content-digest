@@ -1,5 +1,273 @@
 [
  {
+  "id": "drop-026",
+  "title": "Drop #26: Jul 17 to 19, 2026",
+  "start": "2026-07-17",
+  "end": "2026-07-19",
+  "intro": "Three issues, boiled down. The Odyssey sails into theaters, Telemundo wins over English speakers, China's Kimi K3 undercuts US AI on price, and a Sunday tour of logos, fonts and subway maps.",
+  "spotlight": {
+   "icon": "🤖",
+   "value": "$15",
+   "label": "Kimi K3 price per million output tokens",
+   "detail": "Versus $30 for GPT-5.6 Sol and $50 for Claude Fable 5."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-026-podcast.mp3",
+   "podcast_seconds": 727
+  },
+  "issues": [
+   {
+    "id": "2026-07-17",
+    "label": "Issue of Jul 17",
+    "weekday": "Fri",
+    "top": "Christopher Nolan's The Odyssey sails into theaters",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "It's World Emoji Day, because the calendar emoji shows July 17, the date Apple debuted iCal in 2002. Facebook's version still shows May 14, Mark Zuckerberg's birthday."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "The Odyssey lands",
+        "t": "Nolan's $250 million epic, starring Matt Damon with Anne Hathaway, Zendaya, Tom Holland and Robert Pattinson, sits at 96% on Rotten Tomatoes and is chasing a $100 million opening."
+       },
+       {
+        "h": "Shot the hard way",
+        "t": "It's the first feature shot entirely on Imax 70mm film, which only 25 US theaters can show. Some 3am showtimes sold out, and resellers want up to $1,000 a seat."
+       },
+       {
+        "h": "Theaters are back",
+        "t": "The domestic box office is on track for $10 billion this year, the first time since 2019."
+       }
+      ]
+     },
+     {
+      "icon": "🏟️",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "English speakers love Telemundo",
+        "t": "Telemundo is setting World Cup records: Mexico vs England drew 23.2 million viewers there, versus 21.7 million on Fox."
+       },
+       {
+        "h": "Why it works",
+        "t": "Half of US World Cup viewers watched some of it in Spanish, though only about 20% of the US is Hispanic. Telemundo skips ads during hydration breaks, and FIFA may bundle English and Spanish rights for 2030."
+       }
+      ]
+     },
+     {
+      "icon": "🩺",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "Lilly goes psychedelic",
+        "t": "Eli Lilly is buying AtaiBeckley for $2.8 billion, plus up to $1 billion more, for a DMT nasal spray for depression and an MDMA-related pill for social anxiety."
+       }
+      ]
+     },
+     {
+      "icon": "🛍️",
+      "name": "Retail",
+      "bullets": [
+       {
+        "h": "Buying less food",
+        "t": "Grocery unit sales fell 1.8% in June. Prices are about 33% higher than seven years ago, and 66% of shoppers call groceries unaffordable."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Google must share Android",
+        "t": "EU regulators ordered Google to give AI rivals like OpenAI and Anthropic equal footing on Android phones."
+       },
+       {
+        "h": "OLED iPad Mini",
+        "t": "Apple will reportedly ship its first OLED iPad Mini in 2027."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Netflix shares less",
+        "t": "Netflix will publish its What We Watched engagement report once a year instead of twice. Shares fell 9% after hours on a narrower 2026 forecast."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Lettuce link",
+        "t": "The CDC tied the cyclospora outbreak to shredded iceberg lettuce from Taylor Farms supplied to Taco Bell."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "eschewed",
+        "t": "Deliberately avoided or shunned."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-18",
+    "label": "Issue of Jul 18",
+    "weekday": "Sat",
+    "top": "China's Kimi K3 closes the gap with US AI again",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "At a humanoid robot fight night in China, one bot lost its head mid-bout and kept swinging. It still lost."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Kimi K3 arrives",
+        "t": "Beijing lab Moonshot released Kimi K3, which it says beats every model except Claude Fable 5 and GPT-5.6 Sol, with 2.8 trillion parameters."
+       },
+       {
+        "h": "The price punch",
+        "t": "$15 per million output tokens, versus $30 for GPT-5.6 Sol and $50 for Claude Fable 5. It claims to be better at coding and agent tasks too, and will be open-sourced later this month."
+       },
+       {
+        "h": "Deja vu",
+        "t": "It echoes DeepSeek last year. US labs say China isn't playing fair; Anthropic accused Alibaba, a Moonshot investor, of trying to extract Claude's abilities."
+       },
+       {
+        "h": "Compute for rent",
+        "t": "Meta is in talks to sell spare computing power to Anthropic in a deal that could hit $10 billion."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "New UK prime minister",
+        "t": "Andy Burnham becomes the seventh UK prime minister in a decade on Monday, promising \"good growth in every British postcode\" and public ownership of water and energy."
+       },
+       {
+        "h": "Strikes continue",
+        "t": "The US and Iran traded strikes for a seventh day, and Hormuz crossings hit a three-week low."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Lettuce recall",
+        "t": "Taylor Farms is pulling all iceberg lettuce grown in central Mexico from the US market over the cyclospora outbreak."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Wedding trash art",
+        "t": "An artist sold cubes of street trash from outside the Swift and Kelce wedding."
+       },
+       {
+        "h": "Peanut butter tribute",
+        "t": "Museum staff in the Netherlands spread 800 pounds of peanut butter on a floor to honor artist Wim T. Schippers."
+       },
+       {
+        "h": "Unlucky plate",
+        "t": "A 77-year-old Florida woman was issued the plate SQZ A55."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Brenda Fricker dies",
+        "t": "The first Irish actress to win an Oscar, also the Pigeon Lady in Home Alone 2, died at 81."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "decapitation",
+        "t": "The total separation of the head from the body. See: robot fight night."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-19",
+    "label": "Issue of Jul 19",
+    "weekday": "Sun",
+    "top": "Sunday design issue: brand makeovers that worked",
+    "sections": [
+     {
+      "icon": "🎨",
+      "name": "Sunday Theme: Design",
+      "bullets": [
+       {
+        "h": "Redesigns that landed",
+        "t": "The Premier League zoomed in on its lion's head, Dunkin' dropped the Donuts in 2018, Rolls-Royce made its Spirit of Ecstasy the logo, and Reddit cleaned up before its 2024 IPO."
+       },
+       {
+        "h": "Fonts matter",
+        "t": "Chanel's \"I love Coco\" read like \"I love cow,\" Calibri helped topple Pakistan's prime minister in 2017, and Avatar dropped Papyrus after an SNL sketch."
+       },
+       {
+        "h": "Why AI logos look alike",
+        "t": "OpenAI's swirly hexagon set the template. By 2023 hexagons were 4.6 times more common in AI logos than logos overall, since circles suggest completeness and approachability."
+       },
+       {
+        "h": "Every cafe looks the same",
+        "t": "Algorithms reward sameness: exposed brick, big wooden tables, felt letter menus. Starbucks is now adding warmth and color back."
+       },
+       {
+        "h": "Maps that lie, usefully",
+        "t": "Harry Beck's 1930s London Tube map ditched geography for straight lines and 45 degree angles, and metro maps worldwide still copy it."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-025",
   "title": "Drop #25: Jul 14 to 16, 2026",
   "start": "2026-07-14",
