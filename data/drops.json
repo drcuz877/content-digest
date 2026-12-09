@@ -1,5 +1,364 @@
 [
  {
+  "id": "drop-027",
+  "title": "Drop #27: Jul 20 to 22, 2026",
+  "start": "2026-07-20",
+  "end": "2026-07-22",
+  "intro": "Three issues, boiled down. The World Cup makes FIFA a fortune, the lettuce saga twists, theaters have their best quarter in years, and Miami gets pricier than New York.",
+  "spotlight": {
+   "icon": "⚽",
+   "value": "$15B",
+   "label": "Record World Cup revenue FIFA expects",
+   "detail": "Versus an $11 billion projection. The median ticket to the final cost $10,835."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-027-podcast.mp3",
+   "podcast_seconds": 722
+  },
+  "issues": [
+   {
+    "id": "2026-07-20",
+    "label": "Issue of Jul 20",
+    "weekday": "Mon",
+    "top": "Spain wasn't the only World Cup winner",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "One of Jensen Huang's black leather Tom Ford jackets sold at Sotheby's for $960,000, about 9,900% over retail, because he wore it at a 2023 Foxconn event. Collectors want AI boom artifacts."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Spain wins it all",
+        "t": "Spain beat Argentina 1 to 0 in extra time to win the World Cup after 100+ matches."
+       },
+       {
+        "h": "FIFA cashes in",
+        "t": "FIFA expects record revenue of $15 billion versus an $11 billion projection, helped by dynamic pricing and a cut of resale tickets. The median ticket to the final was a record $10,835."
+       },
+       {
+        "h": "Everyone else",
+        "t": "The tournament drove about $20 billion in US economic activity. Beer sales rose 4% nationally and 14% in host cities, brands spent at least $857 million on match ads, and Kalshi saw $1.2 billion+ traded on the winner plus 3 million new users."
+       },
+       {
+        "h": "The loser",
+        "t": "One projection pegged lost US worker productivity at $11.7 billion."
+       },
+       {
+        "h": "Golf",
+        "t": "New Zealand's Ryan Fox won the British Open, his first major."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Iran strikes continue",
+        "t": "The US struck Iran again after a soldier died in Iraq, the 17th US military death of the war. Iran hit US allies Bahrain and Kuwait."
+       },
+       {
+        "h": "Ukraine protests",
+        "t": "Rare protests broke out after Zelensky fired popular 35 year old defense minister Mykhailo Fedorov, a driving force behind Ukraine's drone program."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "The Odyssey pays off",
+        "t": "Nolan's epic made $264.1 million worldwide in its opening weekend, his biggest worldwide release ever, earning back its $250 million budget in two days."
+       }
+      ]
+     },
+     {
+      "icon": "🏠",
+      "name": "Real Estate",
+      "bullets": [
+       {
+        "h": "Boomers upsize",
+        "t": "7% of buyers aged 61 to 70 bought mainly for more space, up from 4% in 2016. Older Americans are 42% of buyers and own 28% of homes with 3+ bedrooms. The median existing home price hit a record $440,600."
+       }
+      ]
+     },
+     {
+      "icon": "🐒",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "Meet the Likweli",
+        "t": "A newly confirmed black haired monkey from a Congolese rainforest, Colobus congoensis, that looks like it just ate an orange popsicle. First spotted in 2008, it's only the fifth new African monkey found in 75 years."
+       }
+      ]
+     },
+     {
+      "icon": "📰",
+      "name": "Big News",
+      "bullets": [
+       {
+        "h": "Dairy hack",
+        "t": "Fairlife halted US milk production after a ransomware attack."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "demure",
+        "t": "Reserved."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-21",
+    "label": "Issue of Jul 21",
+    "weekday": "Tue",
+    "top": "FDA's false positive doesn't clear Taylor Farms",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "The American Heart Association says up to five cups of coffee a day is safe for most adults. About 400 mg of caffeine has been linked to lower risk of heart disease, stroke and Type 2 diabetes."
+       }
+      ]
+     },
+     {
+      "icon": "🥬",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "Lettuce saga twist",
+        "t": "The FDA retracted a positive cyclospora test on Taylor Farms lettuce as a false positive, but still links the outbreak to its shredded iceberg from central Mexico. The recall across 27 states stays."
+       },
+       {
+        "h": "Why it's tricky",
+        "t": "Cyclospora can't be grown in a lab, which makes it hard to trace. There are 1,600+ confirmed cases and 5,100+ more under review."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Canada tariffs",
+        "t": "Trump ordered an extra 50% tariff on many Canadian goods, from wine to hockey sticks, starting in 30 days."
+       },
+       {
+        "h": "Iran, day 10",
+        "t": "Nearly 100 US troops were injured in two weeks, the Houthis threatened Saudi shipping in the Red Sea, and Iran says mediators floated a new ceasefire."
+       }
+      ]
+     },
+     {
+      "icon": "🎥",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Deal on pause",
+        "t": "A judge put a 14 day hold on Paramount Skydance's $110 billion purchase of Warner Bros. Discovery after a challenge from 12 states."
+       }
+      ]
+     },
+     {
+      "icon": "🍿",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "AMC's record quarter",
+        "t": "Revenue rose 14% to nearly $1.6 billion and attendance jumped 12% in the US, on the biggest quarterly US box office in seven years. It still lost money on debt costs."
+       },
+       {
+        "h": "Odyssey effect",
+        "t": "4.3 million people saw The Odyssey at AMC on opening weekend, over half in premium auditoriums."
+       }
+      ]
+     },
+     {
+      "icon": "🍺",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Gen Z drinks after all",
+        "t": "74% of Gen Zers worldwide drank in the past six months versus 76% of all adults, up from 66% three years ago. In the US, though, drinking among 18 to 34s fell nine points to about half."
+       }
+      ]
+     },
+     {
+      "icon": "🎭",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Art keeps you young",
+        "t": "A University College London study tied arts engagement to 4% slower aging, about the same as exercise. Regular patrons were about a year younger biologically."
+       }
+      ]
+     },
+     {
+      "icon": "📰",
+      "name": "Big News",
+      "bullets": [
+       {
+        "h": "Gas is back to $4",
+        "t": "The US average hit $4 a gallon, versus $3.14 a year ago."
+       },
+       {
+        "h": "UK change",
+        "t": "Andy Burnham officially became the UK's seventh prime minister in a decade."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "clamor",
+        "t": "Vehemently demand."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-22",
+    "label": "Issue of Jul 22",
+    "weekday": "Wed",
+    "top": "Miami is now more expensive than NYC",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Big Boy, the world's biggest operating steam locomotive at 1.2 million pounds, is on a coast to coast US tour and reportedly making grown men cry."
+       }
+      ]
+     },
+     {
+      "icon": "🌴",
+      "name": "Real Estate",
+      "bullets": [
+       {
+        "h": "Miami passes New York",
+        "t": "For the first time, greater Miami costs more to live in than greater New York. Prices are up 36% since 2019, home prices up 79% since the pandemic, and property taxes up 62%."
+       },
+       {
+        "h": "The squeeze",
+        "t": "Housing costs run 5% higher than the New York area, the average restaurant check is $94 versus $79, and Miami workers earn $1,000 less than the median American."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "ESPN cuts big names",
+        "t": "Ryan Clark, Karl Ravech and Cam Newton were let go as ESPN merges talent with NFL Network after the NFL took a 10% stake. Clark learned on air and left mid-show."
+       }
+      ]
+     },
+     {
+      "icon": "🃏",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Magic money",
+        "t": "Magic: The Gathering topped $500 million in a quarter for the first time: $545.3 million, up 32%, on a record Marvel set. Hasbro stock rose 8.8% while it cuts video game spending by 25%+."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Biotech beats AI",
+        "t": "2026's biotech and pharma IPOs are up 55% on average, versus 4.4% for all IPOs and a 6% loss for the 10 biggest, including AI chipmakers and SpaceX."
+       },
+       {
+        "h": "Top performer",
+        "t": "Hair loss treatment maker Veradermics is up 500%+ since its February listing."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Lease your iPhone",
+        "t": "Apple is teaming with Klarna on Apple Upgrade, letting US users lease iPhones, Macs, iPads and Watches from July 28."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Big settlement",
+        "t": "Anthropic must pay authors $1.5 billion to settle claims it trained Claude on pirated books."
+       },
+       {
+        "h": "CS enrollment dips",
+        "t": "Computer science enrollment fell for the first time in about two decades, which a Stanford economist ties to AI."
+       }
+      ]
+     },
+     {
+      "icon": "🩺",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "GLP-1 ad fight",
+        "t": "Novo Nordisk sued Eli Lilly, saying its weight loss drug ads use outdated data. Lilly stands by them."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Mickey meets mac",
+        "t": "Disney and Kraft Heinz formed an alliance: Kraft at Disney parks and cruises, Disney characters in Kraft marketing."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "guzzling",
+        "t": "Drinking or eating quickly and in large amounts."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-026",
   "title": "Drop #26: Jul 17 to 19, 2026",
   "start": "2026-07-17",
