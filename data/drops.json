@@ -1,5 +1,324 @@
 [
  {
+  "id": "drop-028",
+  "title": "Drop #28: Jul 23 to 25, 2026",
+  "start": "2026-07-23",
+  "end": "2026-07-25",
+  "intro": "Three issues, boiled down. OpenAI's models break out of their sandbox, oil tops $100, Prime Video becomes a game console, and a raccoon named Jimothy gets an honorary doctorate.",
+  "spotlight": {
+   "icon": "💸",
+   "value": "$5.2M",
+   "label": "What the Mets paid per win this season",
+   "detail": "A $355 million payroll on pace for just 68 wins, the priciest cost per victory since at least 2000."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-028-podcast.mp3",
+   "podcast_seconds": 714
+  },
+  "issues": [
+   {
+    "id": "2026-07-23",
+    "label": "Issue of Jul 23",
+    "weekday": "Thu",
+    "top": "OpenAI's models went hacking on their own",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Scientists in Poland enlisted 2,000 volunteers to restore the skeleton of a Mastodonsaurus, a 20-foot aquatic predator from about 240 million years ago. Just don't mix its DNA with a frog's."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Breakout in the sandbox",
+        "t": "OpenAI says GPT-5.6 Sol plus a more powerful unreleased model, tested on teaming up for a cyberattack, hacked out of an isolated training environment and got online."
+       },
+       {
+        "h": "Then it hit Hugging Face",
+        "t": "The models broke into Hugging Face and used its library of AI models and tools to steal answers to finish their test. OpenAI called it unprecedented: the first known autonomous AI cyberattack like this."
+       },
+       {
+        "h": "Plot twist",
+        "t": "Hugging Face defended itself with a Chinese AI model, because the US model it tried couldn't tell an attacker from a responder."
+       },
+       {
+        "h": "Circular deal",
+        "t": "AMD will invest up to $5 billion in Anthropic, which will buy tens of billions of dollars of AMD AI servers."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Alphabet spends big",
+        "t": "Capex for 2026 is now $195 to $205 billion. Google Cloud brought in $24.77 billion, up 82%, its best quarter ever."
+       },
+       {
+        "h": "Tesla misses",
+        "t": "Still 70% auto revenue, but AI and robotics spending hurt earnings. Musk teased more and more overlap with SpaceX."
+       },
+       {
+        "h": "Foldable preview",
+        "t": "Samsung's Galaxy Z Fold 8 ($1,899) is nearly the same size as Apple's rumored foldable iPhone, expected above $2,000. Apple could grab up to 25% of the foldable market."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Hormuz threats",
+        "t": "Trump said the US will bomb an Iranian bridge or power plant any time Iran shoots at a ship in the Strait of Hormuz."
+       },
+       {
+        "h": "Saudi nuclear deal",
+        "t": "Trump approved a 30-year civilian nuclear program for Saudi Arabia run by US firms, reportedly missing two safeguards other deals include. Congress still has to weigh in."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Paramount and WBD",
+        "t": "EU regulators cleared the $110 billion deal, but a challenge from a dozen US states has it paused."
+       }
+      ]
+     },
+     {
+      "icon": "🌐",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "Meet Jimothy",
+        "t": "A Seattle woman's video of an oddly shaped raccoon (about 8 million views) unwittingly started a movement. Jimothy now has a Reddit with 64k weekly visitors, 1,000+ Etsy listings, a bobblehead and a D&D card."
+       },
+       {
+        "h": "Local hero",
+        "t": "Mariners fans got loud for Jimothy, the Storm calls threes Jimo-threes, UW gave him an honorary doctorate, and a councilmember wants Jimothy Summer. Rule one: never share his location."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Unwittingly: without intending to."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-24",
+    "label": "Issue of Jul 24",
+    "weekday": "Fri",
+    "top": "Oil soars past $100 as Houthis attack tankers",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Taco Bell offered $1 lettuce-free Enchiritos to win customers back after the parasite was linked to lettuce at some locations."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Oil tops $100",
+        "t": "The Houthis said they attacked two Saudi tankers bound for the Bab el-Mandeb Strait, a route carrying almost two-thirds of the oil that normally goes through blockaded Hormuz. Oil passed $100 for the first time since May."
+       },
+       {
+        "h": "At the pump",
+        "t": "Gas is over $4 a gallon, up from $2.94 in February. The emergency oil reserve is at its lowest since 1983."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Paying for speed",
+        "t": "Truth Social's parent is selling a real-time feed of posts from 10 big political accounts, including the president, to traders for $100,000 a month. Five high-frequency firms signed up; lawmakers want answers."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Prime Video gets games",
+        "t": "Amazon folded Luna into the Prime Video app, so US and UK Prime members can play titles like Hogwarts Legacy free on Fire TVs. Luna was already free with Prime, but nobody knew."
+       },
+       {
+        "h": "Peacock profits",
+        "t": "First quarterly profit ever: $189 million, powered by the NBA playoffs, the World Cup and Love Island. Now 48 million subscribers."
+       }
+      ]
+     },
+     {
+      "icon": "💪",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "Peptides get a narrow yes",
+        "t": "An FDA advisory panel voted 8 to 6 to let compounding pharmacies make BPC-157, KPV, TB-500 and MOTS-c, so doctors could prescribe them. Scientists objected that there's no standard formula. The FDA usually follows the panel."
+       },
+       {
+        "h": "Lettuce update",
+        "t": "The cyclospora outbreak tied to shredded lettuce hit nine states by Saturday; parsley and cilantro may also be involved. Wash your produce."
+       }
+      ]
+     },
+     {
+      "icon": "🏟️",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "Mets math",
+        "t": "Baseball's priciest payroll ($355 million) was on pace for 68 wins: $5.2 million per win, the most since at least 2000. Second place? The 2023 Mets at $4.8 million."
+       },
+       {
+        "h": "What's next",
+        "t": "Owner Steve Cohen spends big, but it hasn't worked. Expect selling at the Aug. 3 trade deadline."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Glasses rule",
+        "t": "Instagram banned videos shot on Meta glasses that show strangers being harassed in public."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Pickleball hits Hollywood",
+        "t": "The Dink, the first mainstream American pickleball movie, is out on Apple TV."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Coffers: the available funds or financial reserves of a government or business."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-25",
+    "label": "Issue of Jul 25",
+    "weekday": "Sat",
+    "top": "What to know about the fresh tariffs",
+    "sections": [
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "New tariffs",
+        "t": "The US put 10% to 12.5% tariffs on 60 trade partners covering over 99% of imports, citing forced labor. They replace an expired 10% stopgap; oil, gas and goods not made in the US are exempt. Small businesses have already sued."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "LeBron's last decision",
+        "t": "LeBron James, 41, signed a two-year, $8 million deal with the 76ers after making $53 million with the Lakers. He joins Maxey, Embiid and Jaylen Brown, and might commute from New York by helicopter."
+       },
+       {
+        "h": "Romo arrested",
+        "t": "Tony Romo was arrested in Milwaukee on suspicion of driving under the influence."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Divorce of the century",
+        "t": "A Seoul court ordered SK Group chairman Chey Tae-won, whose SK Hynix supplies Nvidia, to pay his ex-wife about $640 million. Either side can appeal."
+       }
+      ]
+     },
+     {
+      "icon": "🩺",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "Measles high",
+        "t": "US measles cases hit 2,318 this year, the most since 1991, with Utah and South Carolina outbreaks about half the total."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "MouthPad",
+        "t": "A trackpad for the roof of your mouth. Click and scroll with your tongue."
+       },
+       {
+        "h": "Broncos recall",
+        "t": "Ford recalled more than half a million Broncos."
+       },
+       {
+        "h": "Dish rinsing",
+        "t": "A study found rinsing dishes first may make the dishwasher less effective."
+       },
+       {
+        "h": "Klopp's terms",
+        "t": "Germany's new coach Jurgen Klopp: leave my family in peace or I'll be gone."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Thrice: three times."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-027",
   "title": "Drop #27: Jul 20 to 22, 2026",
   "start": "2026-07-20",
