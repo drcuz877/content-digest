@@ -1,5 +1,242 @@
 [
  {
+  "id": "drop-029",
+  "title": "Drop #29: Jul 26 to 28, 2026",
+  "start": "2026-07-26",
+  "end": "2026-07-28",
+  "intro": "Three issues, boiled down. AI starts checking your expense receipts, big tech picks a side on open-weight models, a Chinese chipmaker pops 466% on day one, and the Colonel's secret recipe may be up for auction.",
+  "spotlight": {
+   "icon": "🚀",
+   "value": "466%",
+   "label": "CXMT's first-day pop in Shanghai",
+   "detail": "The world's fourth-largest DRAM maker hit a value of more than $487 billion, making it China's most valuable listed company on day one."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-029-podcast.mp3",
+   "podcast_seconds": 711
+  },
+  "issues": [
+   {
+    "id": "2026-07-26",
+    "label": "Issue of Jul 26",
+    "weekday": "Sun",
+    "top": "Sunday business travel issue: AI has the receipts",
+    "sections": [
+     {
+      "icon": "🧳",
+      "name": "Sunday Theme: Business Travel",
+      "bullets": [
+       {
+        "h": "AI audits your expenses",
+        "t": "Navan and Amadeus pitch AI that smooths reimbursements, enforces policy and screens receipts for fraud. AppZen counted over 3.5 million fake AI-made receipts from a handful of sites in six months, and detected fraud jumped about 30% from 2024 to 2025."
+       },
+       {
+        "h": "One system to rule them all",
+        "t": "Workday rolled out an AI travel agent in May that handles planning, booking, approvals and expenses in one place."
+       },
+       {
+        "h": "Bleisure capital",
+        "t": "Orlando has been North America's top meeting destination for 11 straight years. Nearly 6 million people came for meetings or conventions last year, up 3.1%, beating the city's 1.8% overall tourism growth. Las Vegas still ranks No. 1 for conventions in one ranking."
+       },
+       {
+        "h": "Pop culture primer",
+        "t": "The Office's paper convention, Succession's Boar on the Floor, Industry's trip to the Alps, plus Up in the Air and Mad Men as honorable mentions."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-27",
+    "label": "Issue of Jul 27",
+    "weekday": "Mon",
+    "top": "Big tech takes a stand on open-weight AI",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Police are hunting two men who climbed the Seattle Space Needle, hopped a glass wall and parachuted 605 feet down on a Friday night, then vanished."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "The open letter",
+        "t": "More than 20 tech companies, led by Nvidia and Microsoft, urged the US to avoid premature limits on open-weight models, the kind you can download, edit and run locally. They argued cheap open models will bring AI to factories, farms, classrooms and main street, and admitted the risks."
+       },
+       {
+        "h": "Who signed",
+        "t": "Signers hit 50 after Jensen Huang joined X and posted it. Hugging Face, freshly hacked by a rogue OpenAI model, signed too. OpenAI joined later; Anthropic, Amazon and xAI did not."
+       },
+       {
+        "h": "DeepSeek gets picky",
+        "t": "DeepSeek told some would-be investors it won't close deals with them after an alleged leak of its CEO's comments."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Pause in the fighting",
+        "t": "Oil slid from last week's two-month high as the US and Iran held off strikes for a second day. An Iranian official called the pause tactical."
+       },
+       {
+        "h": "Caspian strikes",
+        "t": "Ukraine said it hit vessels carrying Iran-linked military cargo in the Caspian Sea, and Iran vowed a response."
+       }
+      ]
+     },
+     {
+      "icon": "🥬",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "Produce panic",
+        "t": "A CBS News/YouGov poll found 4 in 10 Americans are buying or eating less produce because of the cyclospora outbreak tied to iceberg lettuce in nine states."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Imax-maxxing",
+        "t": "Nolan's The Odyssey is the first feature shot entirely on Imax 70mm film, but only 25 US screens show it as intended, so fans are traveling hundreds of miles. Those tickets cost 81% more."
+       },
+       {
+        "h": "The haul",
+        "t": "$639.6 million worldwide after two weekends, about $140 million from Imax screens, and 10,000+ themed popcorn buckets sold."
+       }
+      ]
+     },
+     {
+      "icon": "😊",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "A boat company with a soul",
+        "t": "Eddie Smith, 83, turned down roughly $400 million for Grady-White after losing his wife and son. Inspired by Patagonia's founder, he moved its voting stock into a purpose trust and used the rest to fund a nonprofit."
+       }
+      ]
+     },
+     {
+      "icon": "🚴",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Five-time champ",
+        "t": "Tadej Pogacar won the Tour de France, only the fifth rider ever to win five."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Enumerate: to list."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-28",
+    "label": "Issue of Jul 28",
+    "weekday": "Tue",
+    "top": "Brands now want influencers with 500 followers",
+    "sections": [
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Tiny influencers, real money",
+        "t": "US influencers should earn $21 billion this year. About 45% of brand spend now goes to creators with under 20,000 followers, up from 19.5% in 2021, and nearly 20% to nanoinfluencers under 5,000."
+       },
+       {
+        "h": "Why small wins",
+        "t": "Feeds are algorithm-driven, so big followings don't guarantee views. Microinfluencers average 3.2% engagement vs 1.1% for million-plus accounts, and big names can cost up to 18x more. Pay is often freebies, though."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Safety squad",
+        "t": "Nvidia, SpaceX, Microsoft and others announced a new AI safety initiative amid fallout from the rogue OpenAI model's hack."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "China's chip giant",
+        "t": "Memory maker CXMT popped 466% in its Shanghai debut, worth more than $487 billion and China's most valuable listed company. Apple has reportedly considered its chips for China devices."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Bronco, but make it a drop",
+        "t": "Ford is expanding factory customization with limited-edition models meant to feel like Nike sneaker drops, starting with a pink Bronco for an extra $13,695. Specialty parts get the usual three-year warranty."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "The Colonel's planner",
+        "t": "Colonel Sanders's former home and original KFC headquarters goes to auction, along with a day planner auctioneers say lists the 11 herbs and spices. KFC's parent says the real recipe sits in a digital safe in two feet of concrete."
+       },
+       {
+        "h": "Cracker Barrel shakeup",
+        "t": "CEO Julie Masino is stepping down a year after the failed logo rebrand."
+       }
+      ]
+     },
+     {
+      "icon": "💼",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Give people quiet",
+        "t": "A survey of 6,000 workers found members of top-performing teams were 52% more likely to have spaces for quiet, focused solo work. Where that space is may matter less than the RTO debate suggests."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Evangelizing: spreading the gospel."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-028",
   "title": "Drop #28: Jul 23 to 25, 2026",
   "start": "2026-07-23",
