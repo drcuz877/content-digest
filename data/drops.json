@@ -1,5 +1,333 @@
 [
  {
+  "id": "drop-030",
+  "title": "Drop #30: Jul 29 to 31, 2026",
+  "start": "2026-07-29",
+  "end": "2026-07-31",
+  "intro": "Three issues, boiled down. AI jitters hit chip stocks, private Claude chats turned up in search results, a 25-year-old's AI hedge fund hits the fire sale button, and college football jerseys get corporate patches.",
+  "spotlight": {
+   "icon": "🧠",
+   "value": "Over half",
+   "label": "Share of Q2 US GDP growth driven by AI investment",
+   "detail": "One estimate says data center construction and other AI spending powered more than half of last quarter's growth, even as headline GDP slowed to 1.5%."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-030-podcast.mp3",
+   "podcast_seconds": 714
+  },
+  "issues": [
+   {
+    "id": "2026-07-29",
+    "label": "Issue of Jul 29",
+    "weekday": "Wed",
+    "top": "Investors have the AI jitters again",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "LeBron James, freshly signed with the 76ers, is reportedly weighing a home in New York and a helicopter commute to Philly. Cue the helicopter parent jokes about Bronny."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "The jitters are back",
+        "t": "A sell-off that began in Asia hit memory makers hard: Samsung and SK Hynix each fell over 15%, Kioxia 18%, and Korea's Kospi sank more than 10% with a brief trading halt. US chip and storage names followed."
+       },
+       {
+        "h": "Why so nervous",
+        "t": "Fears include China gaining ground after CXMT's blockbuster IPO, cheaper rival models, waiting for returns, and circular financing, like Nvidia possibly giving OpenAI a $250 billion backstop for a $500 billion-plus Ohio data center."
+       },
+       {
+        "h": "Claude chats in search",
+        "t": "Shared Claude chat links, some with medical data and kids' phone numbers, showed up in search results, spotted by Reddit users. Anthropic said links go public only if posted where crawlers find them; Wired found no noindex tag on the exposed pages. They have since dropped out of results, but the data may already be out there."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "World Cup for sale?",
+        "t": "FIFA reportedly plans a $20 billion commercial arm to run the World Cup with private investors, including Josh Kushner. UEFA pushed back hard, saying the soul of football is not an asset to trade."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Billionaire posts through it",
+        "t": "LVMH's Bernard Arnault made his first-ever X post, an open letter blasting a Le Monde exposé. He joked he'd raise the claim about not hiring overweight staff with the company canteen. Le Monde's main shareholder is his daughter's partner."
+       }
+      ]
+     },
+     {
+      "icon": "🛍️",
+      "name": "Retail",
+      "bullets": [
+       {
+        "h": "Shein under the microscope",
+        "t": "Shein disclosed an FTC probe into its US dealings in its Hong Kong IPO filings and says it is cooperating."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Apple wins by doing less",
+        "t": "Apple passed Nvidia as the world's biggest company by market cap, up 25% this year vs the Nasdaq's 7%. Investors now like that it rents data center capacity instead of splurging on its own AI build-out."
+       }
+      ]
+     },
+     {
+      "icon": "📰",
+      "name": "News",
+      "bullets": [
+       {
+        "h": "Lease an iPhone",
+        "t": "Apple's new Upgrade program leases iPhones for $17.99 a month through Klarna."
+       },
+       {
+        "h": "Patch money",
+        "t": "Ohio State inked a jersey patch deal with Chase, briefly the biggest in college sports until Notre Dame announced one with SoFi hours later."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Jitters: extreme nervousness or restless anxiety."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-30",
+    "label": "Issue of Jul 30",
+    "weekday": "Thu",
+    "top": "The Fed holds steady and stays vague",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "A New Jersey Six Flags plans a coaster called Bakunawa that it says will break six world records, including fastest spinning coaster at 100 mph."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Rates on hold",
+        "t": "The Fed kept rates at 3.5% to 3.75%, but three of 12 voters wanted a hike. Chair Kevin Warsh stays tight-lipped, and investors expect a hike in September as oil pushes inflation."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Meta's cash bonfire",
+        "t": "Meta's free cash flow fell 91% as AI capex jumped 83% to $31.08 billion, though AI helped ad revenue grow 27%."
+       },
+       {
+        "h": "Azure tops $100 billion",
+        "t": "Microsoft's Azure passed $100 billion in yearly revenue for the first time, up 41%, and Microsoft held its capex plans steady."
+       },
+       {
+        "h": "DoorDash Air",
+        "t": "DoorDash got certification to run its own commercial drone delivery, launching in the fall. The pitch: cheaper, faster three to five mile trips, which usually take 25% longer."
+       }
+      ]
+     },
+     {
+      "icon": "🌐",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "Worst aquarium ever",
+        "t": "The New Bedford Whaling Museum turned a 2020 one-star review calling it the worst aquarium ever into merch. It had no aquarium. A viral restock post drove a 250% jump in sales."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Iran strikes back and forth",
+        "t": "Iran's Revolutionary Guard attacked US forces in the region, and US Central Command answered with a heavy wave of strikes."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Quick hits",
+        "t": "BTS won't submit its new album for the Grammys. Glen Hansard, the Oscar winner behind Falling Slowly, died at 56 in a motorcycle crash."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Ferrari's EV sells out",
+        "t": "Ferrari has reportedly hit its 2026 sales target for the Luce, its first electric car, designed by Jony Ive despite online mockery."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Adage: a saying that embodies a common observation."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-07-31",
+    "label": "Issue of Jul 31",
+    "weekday": "Fri",
+    "top": "Growth slows, but shoppers keep shopping",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Happy 46th birthday, Harry Potter. Coming soon: Harry Potter and the Forgotten Password."
+       }
+      ]
+     },
+     {
+      "icon": "📊",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "GDP check",
+        "t": "Growth slowed to 1.5% from 2.1%, but stripping out government and trade it was 3.9%. Consumer spending growth jumped to 3.2% from 0.5%. Prices fell 0.1% in June, the first drop in six years."
+       },
+       {
+        "h": "AI holds it up",
+        "t": "More than half of Q2 GDP growth came from AI investment like data centers, per one estimate."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Fire sale",
+        "t": "Situational Awareness, the AI hedge fund started by 25-year-old ex-OpenAI staffer Leopold Aschenbrenner, rushed to unload more than $10 billion of stock after heavy losses. Citadel agreed to buy most of it at a steep discount. The fund had grown to $45 billion in early July."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Cook's last call",
+        "t": "Tim Cook hosted his final earnings call before John Ternus takes over Sept. 1. iPhone and Mac sales beat, but China and services were weak."
+       },
+       {
+        "h": "AWS speeds up",
+        "t": "Amazon's cloud grew the fastest since late 2021, and Amazon raised its 2026 AI spending projection from $200 billion to $220 billion."
+       },
+       {
+        "h": "Run to the beat",
+        "t": "Spotify launched a running mode that matches songs to your tempo and run length."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "Jersey patches arrive",
+        "t": "Ohio State gets a reported $17 million a year from Chase, and Notre Dame $18 to $20 million from SoFi, after the NCAA allowed up to two logos on regular season gear. Arkansas, Wisconsin and LSU have patches too."
+       },
+       {
+        "h": "UEFA walks out",
+        "t": "UEFA's 55 nations say they'll skip FIFA events, including the 2030 World Cup, unless FIFA drops its private investment plan."
+       },
+       {
+        "h": "Mets go first",
+        "t": "The Mets became the first MLB team to sign a prediction market deal."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Jersey Mike's IPO",
+        "t": "Jersey Mike's raised about $1 billion at $23 a share, the biggest restaurant IPO since Krispy Kreme, then closed down about 6%. Average store sales: $1.36 million vs Subway's $510,000."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Walkers on Netflix",
+        "t": "The Walking Dead universe comes to Netflix in 2027 in a $500 million deal."
+       }
+      ]
+     },
+     {
+      "icon": "🏠",
+      "name": "Real Estate",
+      "bullets": [
+       {
+        "h": "Priciest zip",
+        "t": "Atherton in Silicon Valley passed Miami's Fisher Island as the most expensive zip code in the US."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Paradrop: delivering people or supplies from an aircraft by parachute."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-029",
   "title": "Drop #29: Jul 26 to 28, 2026",
   "start": "2026-07-26",
