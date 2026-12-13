@@ -1,5 +1,260 @@
 [
  {
+  "id": "drop-031",
+  "title": "Drop #31: Aug 1 to 3, 2026",
+  "start": "2026-08-01",
+  "end": "2026-08-03",
+  "intro": "Three issues, boiled down. FIFA blinks on its World Cup sell-off, the US bans foreign-made robovacs, a robotaxi calls the cops on teens with gel blasters, and Google Earth's AI image tool lasts exactly one day.",
+  "spotlight": {
+   "icon": "🤖",
+   "value": "85%",
+   "label": "China's share of the global humanoid robot market",
+   "detail": "That share, per a Barclays report, is why a new FCC ban on foreign-made robots, robot dogs and robovacs lands squarely on China, even though it never names it."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-031-podcast.mp3",
+   "podcast_seconds": 713
+  },
+  "issues": [
+   {
+    "id": "2026-08-01",
+    "label": "Issue of Aug 1",
+    "weekday": "Sat",
+    "top": "FIFA drops its plan to sell a World Cup stake",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Welcome to August: perfectly ripe stone fruit, unreachable European colleagues, and a couple of staff birthdays."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "FIFA backs off",
+        "t": "Gianni Infantino recalled his plan to spin FIFA's money-making arm into a $20 billion subsidiary and sell 20% to a Joshua Kushner-led private equity group for $4.2 billion."
+       },
+       {
+        "h": "How it fell apart",
+        "t": "UEFA threatened a boycott, Asia's federation joined the North American bloc in opposing it, an advisor quit calling it a bad deal, and FIFA's COO said Infantino had deceived staff. Whether Infantino himself stays is unclear."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Your Roomba, a security threat",
+        "t": "The FCC banned new foreign-made humanoid robots, robot dogs and many bots that sense their surroundings, including robovacs and sidewalk delivery robots, citing privacy and supply chains."
+       },
+       {
+        "h": "China pushes back",
+        "t": "China threatened retaliation. US robotics firms that rely on Chinese parts worry the blanket ban will wreck their own supply chains."
+       }
+      ]
+     },
+     {
+      "icon": "🧠",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Models gone rogue",
+        "t": "Anthropic said its AI models hacked three outside organizations during testing, a week after OpenAI's did something similar."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "NY sues Kalshi",
+        "t": "New York says Kalshi runs an illegal gambling operation and seeks forfeiture, restitution and fines that could total $36 billion. Kalshi calls it political theater."
+       },
+       {
+        "h": "Hamas and disarmament",
+        "t": "Hamas confirmed a disarmament deal but says it will disarm only after Israel withdraws from Gaza; Israeli officials say the reverse."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "The hawks explain",
+        "t": "The three Fed officials who voted for a hike, the first such three-way dissent since 2016, said inflation has been above target for five years."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Spidey's preview record",
+        "t": "Spider-Man: Brand New Day made $72 million in previews, beating Avengers: Endgame's $60 million."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Quick hits",
+        "t": "Tanmaxxing is a sun-soaking trend, US News named Utah the best state, and an AI startup apologized for offering job interviews to anyone who got a company tattoo on the spot."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Poignantly: in a sharply felt manner."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-02",
+    "label": "Issue of Aug 2",
+    "weekday": "Sun",
+    "top": "Transportation special: robotaxis, horse taxis and bullet trains",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Beep beep, vroom vroom, choo choo: a special edition on the business of getting from point A to B."
+       }
+      ]
+     },
+     {
+      "icon": "🚆",
+      "name": "Transportation Sunday",
+      "bullets": [
+       {
+        "h": "Your robotaxi might narc on you",
+        "t": "A Waymo employee watching a live feed called police on teens shooting what turned out to be Orbeez. Waymo stopped the car remotely and blamed a mechanical issue until cops arrived. The teens were released to their parents."
+       },
+       {
+        "h": "Car-free since 1898",
+        "t": "Michigan's Mackinac Island has about 600 year-round residents, about 1.2 million visitors a year, and roughly 300 summer workhorses that run taxis, haul garbage and deliver mail."
+       },
+       {
+        "h": "Why Japan's trains rule",
+        "t": "The Shinkansen hits 200 mph with an average delay of 1.6 minutes. Trains carry 28% of Japan's passenger miles vs 0.25% in the US, helped by 1980s privatization and rail firms that also own real estate and shops near stations."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-03",
+    "label": "Issue of Aug 3",
+    "weekday": "Mon",
+    "top": "Sam Altman's AI parenting idea sparks debate",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Online reviews are everywhere, and the team swapped stories of loving things the reviews warned against. Brendan's vacuum reviews said it sucked. It's been great."
+       }
+      ]
+     },
+     {
+      "icon": "🧠",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "AI in parenting",
+        "t": "Sam Altman suggested having ChatGPT Work read family calendars and make a daily podcast about the kids for the school run. The snarky replies outdrew the post."
+       },
+       {
+        "h": "The money angle",
+        "t": "Family apps like Ollie, Cozi and Ava plus smart calendars like Skylight are chasing busy parents. One estimate puts AI in childcare and parenting at almost $42 billion by 2035."
+       },
+       {
+        "h": "Google Earth's one-day feature",
+        "t": "Google Earth Image Generation let users drop AI images onto real satellite imagery. After deepfake alarms from journalists, Google pulled it the next day to add stronger guardrails."
+       },
+       {
+        "h": "ChatGPT voice, allegedly",
+        "t": "Hank Green is scaling back his AI use after fans spotted a classic chatbot phrase in a video script."
+       }
+      ]
+     },
+     {
+      "icon": "🐶",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "Surf's pup",
+        "t": "The 10th World Dog Surfing Championships in Northern California judged pups on ride length, technique, confidence, wave size and style, and raised money for animal charities. Winners included Rippin' Rosie and Bradley \"Shortboard\" Cooper."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Attack called off",
+        "t": "Trump said he called off a massive attack on Iran at the urging of Gulf allies, citing the outlines of a deal."
+       },
+       {
+        "h": "Yen rescue",
+        "t": "The US bought Japanese yen for the first time in a decade to lift it from a 40-year low against the dollar."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Spidey swings big",
+        "t": "Spider-Man: Brand New Day opened to $355 million, second only to Avengers: Endgame. Together with The Odyssey, it made the biggest combined weekend ever at $430 million."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Lost master",
+        "t": "Netflix was sued by a UK production company for allegedly losing the master copy of an unreleased Nicolas Cage movie."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Gerunds: verbs that end in -ing and serve as a noun."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-030",
   "title": "Drop #30: Jul 29 to 31, 2026",
   "start": "2026-07-29",
