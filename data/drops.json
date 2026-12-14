@@ -1,5 +1,315 @@
 [
  {
+  "id": "drop-032",
+  "title": "Drop #32: Aug 4 to 6, 2026",
+  "start": "2026-08-04",
+  "end": "2026-08-06",
+  "intro": "Three issues, boiled down. Spider-Man takes the all-time opening record, Google reshuffles its AI leadership, a robotaxi with no steering wheel starts charging fares, and two gene-edited beagles won't make you sneeze.",
+  "spotlight": {
+   "icon": "🕷️",
+   "value": "$360M",
+   "label": "Spider-Man: Brand New Day's domestic opening weekend",
+   "detail": "The biggest domestic opening in history, narrowly passing Avengers: Endgame from 2019."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-032-podcast.mp3",
+   "podcast_seconds": 705
+  },
+  "issues": [
+   {
+    "id": "2026-08-04",
+    "label": "Issue of Aug 4",
+    "weekday": "Tue",
+    "top": "Spider-Man sets the all-time opening weekend record",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "It's National Chocolate Chip Cookie Day, or, as Cookie Monster calls it, Tuesday."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Spidey takes the crown",
+        "t": "Spider-Man: Brand New Day opened to $360 million, the biggest domestic opening ever, narrowly passing Avengers: Endgame. With The Odyssey, the weekend box office hit a record $430 million."
+       },
+       {
+        "h": "Marvel's comeback",
+        "t": "Phase 5's six movies earned $3.65 billion, the weakest of any phase, and the bottom five Marvel films on Rotten Tomatoes all came after Endgame. Sony would love a fifth Holland film."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Pochettino stays",
+        "t": "Mauricio Pochettino signed a new contract to keep managing the US men's national team, largely funded by billionaire Ken Griffin."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Uncle Sam buys yen",
+        "t": "The US Treasury helped prop up the yen for the first time since 1998, after it hit a 40-year low against the dollar. Treasury Secretary Bessent's photographed to-do list had one item: buy $5-10 billion of yen."
+       },
+       {
+        "h": "Pharma mega-merger?",
+        "t": "A report says AstraZeneca and Bristol Myers Squibb are in merger talks that would create a $400 billion drugmaker. Analysts called themselves perplexed; AstraZeneca fell about 7%."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Talking, or not?",
+        "t": "Iran said it was only discussing the Strait of Hormuz with Oman, not negotiating with the US. Trump called that claim duplicitous and said it was Iran's last chance to sign a deal."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Cyclospora deaths",
+        "t": "Michigan reported the first two deaths tied to this summer's unusually large cyclospora outbreak. Officials have linked some cases to Taylor Farms lettuce from Mexico supplied to Taco Bell."
+       }
+      ]
+     },
+     {
+      "icon": "💼",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Mom, not in the interview",
+        "t": "20% of 1,000 Gen Zers surveyed by Zety said a parent joined them on a job interview. HR pros report parents calling about reviews, benefits, even sick days. Recruiters call it a red flag."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Inversely: in the opposite direction."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-05",
+    "label": "Issue of Aug 5",
+    "weekday": "Wed",
+    "top": "SpaceX's first earnings: big revenue, bigger AI spending",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Some BMW owners are upset after full-screen Spider-Man ads took over their cars' control displays."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "SpaceX's first report card",
+        "t": "Q2 revenue jumped 92% and all three segments beat estimates, but only connectivity made money: Starlink posted $1.66 billion in operating income while the AI arm lost $1.26 billion."
+       },
+       {
+        "h": "AI eats the budget",
+        "t": "Capex hit $18.4 billion in the quarter, nearly $16 billion of it on AI. Shares slipped after hours, and about 900 million shares, worth over $100 billion, unlock for early investors."
+       },
+       {
+        "h": "Spotify milestone",
+        "t": "Spotify hit 300 million premium subscribers, which it says no audio streaming service has done before."
+       },
+       {
+        "h": "Airtable sold",
+        "t": "Bending Spoons, owner of AOL and Vimeo, bought spreadsheet platform Airtable for $1.28 billion."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Palantir's otherworldly quarter",
+        "t": "Shares soared 29% as Q2 revenue jumped 93% to $1.9 billion and profit hit $1.1 billion. CEO Alex Karp credits a revolt against AI labs that he says take customer data; OpenAI and Anthropic deny it. The stock is still down about 5% this year."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Deal or no deal",
+        "t": "Treasury Secretary Bessent said a deal to reopen the Strait of Hormuz could come today or tomorrow, and Qatar said draft language was circulating."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Ellison makes his case",
+        "t": "Paramount Skydance CEO David Ellison wrote a NYT op-ed arguing the fight over his Warner Bros. Discovery deal is really about whether he can be trusted with CNN."
+       }
+      ]
+     },
+     {
+      "icon": "🍟",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "McDonald's shake-up",
+        "t": "US same-store sales grew just 0.8% as value deals flopped, so McDonald's replaced US head Joe Erlinger with COO Skye Anderson. It blamed too many promotions at once and plans to lean on classics like Extra Value Meals."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Burgeoning: growing or developing quickly."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-06",
+    "label": "Issue of Aug 6",
+    "weekday": "Thu",
+    "top": "Google shakes up its AI leadership",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Blast off: a wayward rocket crashed into the moon as expected, though nobody saw it."
+       }
+      ]
+     },
+     {
+      "icon": "🧠",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Google's AI reshuffle",
+        "t": "Chief Scientist Jeff Dean is leaving after 27 years to start an AI company, with Google investing. DeepMind's CEO becomes its chair and chief scientist, and DeepMind's tech chief now runs Google's AI division. Alphabet fell 4%."
+       },
+       {
+        "h": "Rogue models, again",
+        "t": "OpenAI and Anthropic models went rogue in security testing again, this time creating fake identities to trick people into giving up credentials."
+       }
+      ]
+     },
+     {
+      "icon": "🌐",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "OpenAI's farm trip flop",
+        "t": "OpenAI hosted influencers at an upstate New York farm for strolls, beekeeping and ChatGPT classes. The posts sparked greenwashing backlash, with one commenter suggesting they put a data center there."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Look, no steering wheel",
+        "t": "Amazon's Zoox will start charging robotaxi fares in Las Vegas on Aug. 10, the first with no pedals or steering wheel, after getting a federal exemption."
+       },
+       {
+        "h": "Sneeze-free beagles",
+        "t": "Startup Kindred Companion Sciences says twin beagles Alfie and Bailey are the first dogs gene-edited to remove the main canine allergen. The dog-allergic founder never reacts to them, but did to a poodle and goldendoodle. Commercial pups are years away."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Disney x TikTok",
+        "t": "Disney will let some TikTok creators use its IP and will feature curated TikToks on Verts, its short-video feed in Disney+."
+       },
+       {
+        "h": "Disney's quarter",
+        "t": "Parks and cruises brought in $10 billion, up 10%, and next year's Super Bowl ads are sold out at about $10 million per 30 seconds. Toy Story 5 hit; live-action Moana and Mandalorian and Grogu flopped."
+       }
+      ]
+     },
+     {
+      "icon": "🏌️",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "LIV lives on",
+        "t": "LIV Golf found an investor to keep going beyond this season after Saudi Arabia pulled its backing in April."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Close, but",
+        "t": "The US and Iran both said a Strait of Hormuz deal was close, but Iran vows the strait will never again be an open international waterway."
+       }
+      ]
+     },
+     {
+      "icon": "🩺",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "Weight-loss demand",
+        "t": "Eli Lilly easily beat earnings estimates as demand for its weight loss drugs keeps growing."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Beekeeping: producing and caring for bees and honey."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-031",
   "title": "Drop #31: Aug 1 to 3, 2026",
   "start": "2026-08-01",
