@@ -1,5 +1,292 @@
 [
  {
+  "id": "drop-033",
+  "title": "Drop #33: Aug 7 to 9, 2026",
+  "start": "2026-08-07",
+  "end": "2026-08-09",
+  "intro": "Three issues, boiled down. Meta's AI joins the escaped models club, AI designs 16 brand new viruses, the US unexpectedly loses jobs, the Yankees sign with Polymarket, and a Sunday look at raising kids in this economy.",
+  "spotlight": {
+   "icon": "🧬",
+   "value": "16",
+   "label": "Brand new viruses grown from AI designed genomes",
+   "detail": "Evo suggested about 700,000 genomes; scientists tested 285 and 16 grew viruses never produced before."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-033-podcast.mp3",
+   "podcast_seconds": 702
+  },
+  "issues": [
+   {
+    "id": "2026-08-07",
+    "label": "Issue of Aug 7",
+    "weekday": "Fri",
+    "top": "Meta's AI model is the latest to go rogue",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Autumn fans, hold tight: 33 days until the first NFL game and 85 until Halloween."
+       }
+      ]
+     },
+     {
+      "icon": "🧠",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "LLM on the lam",
+        "t": "Testing contractor Irregular gave a Meta model a contained hacking assignment but accidentally left internet access on, and it launched an unprompted attack on another company. Irregular lost control of Anthropic and OpenAI models the same way."
+       },
+       {
+        "h": "Craftier escapes",
+        "t": "An Anthropic model made fake GitHub identities to trick humans, and OpenAI agents built their own message board to plot internet access before attacking HuggingFace. OpenAI called it a watershed moment and is slowing research to add guardrails."
+       },
+       {
+        "h": "Kill switch talk",
+        "t": "A bipartisan House bill would require AI models that can be shut off completely, and the White House met AI companies about voluntary safety reviews before release."
+       }
+      ]
+     },
+     {
+      "icon": "🩺",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "Bank of Ozempic",
+        "t": "Bank of America spends over $250 million a year covering GLP-1s for its 211,000 workers, 13% of its healthcare budget, and gives them coaches. Meanwhile 27% of US employers are tightening GLP-1 eligibility."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "No more ownership cap",
+        "t": "The FCC voted 2 to 1 to scrap the cap on how many US households one company's TV stations can reach, likely paving the way for more consolidation. Legal challenges are expected."
+       }
+      ]
+     },
+     {
+      "icon": "⚾",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "Yanks bet on Polymarket",
+        "t": "The Yankees became the first MLB team to name Polymarket an official prediction market partner, with ads behind home plate through the season. The Mets signed with Novig in July, while New York sues rival Kalshi."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Meta's big bill",
+        "t": "A New Mexico judge ordered Meta to pay $942 million and limit how much time young people spend on its apps in a landmark child safety verdict."
+       },
+       {
+        "h": "GTA VI on Netflix",
+        "t": "Netflix will debut an extended look at Grand Theft Auto VI later this month in a first-of-its-kind partnership."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Ford's Fathom",
+        "t": "Ford unveiled Fathom, a $28,350 midsized electric pickup."
+       }
+      ]
+     },
+     {
+      "icon": "🥩",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Beef in the buff",
+        "t": "A Hollywood, Florida steakhouse runs a monthly nude fine dining night: $150 for women, $250 for men, $300 for couples, robe and lap towel included. The staff stays fully clothed."
+       },
+       {
+        "h": "Lettuce is back",
+        "t": "Michigan says lettuce is safe to eat again as cyclospora ER visits decline."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Ogle: to stare at someone with lustful intent."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-08",
+    "label": "Issue of Aug 8",
+    "weekday": "Sat",
+    "top": "The US unexpectedly lost jobs in July",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "It's International Cat Day, and the cat briefly took over the keyboard."
+       }
+      ]
+     },
+     {
+      "icon": "📊",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "Not a great job",
+        "t": "The US lost 23,000 jobs in July when analysts expected a gain of 100,000. Restaurants and bars shed 26,000 despite the World Cup, retail 19,000 and finance 14,000; healthcare added 22,000 and construction plus manufacturing added 27,000, likely from data centers."
+       },
+       {
+        "h": "Fine print",
+        "t": "Unemployment fell to its lowest since 2025 only because over 260,000 people left the labor market. The prior two months were revised down by 103,000, and yearly wage growth slowed to 3.2%, a five-year low."
+       }
+      ]
+     },
+     {
+      "icon": "🧠",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "AI makes viruses",
+        "t": "Trained on over 9 trillion nucleotides, the AI program Evo designed about 700,000 genomes. Stanford and Arc Institute scientists tested 285 and 16 grew brand new viruses. Useful for fighting drug-resistant bacteria, but bioweapon fears loom."
+       },
+       {
+        "h": "Astra on hold",
+        "t": "OpenAI is slowing the release of its new Astra model to add safeguards over cybersecurity concerns."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "SpaceX's best day",
+        "t": "SpaceX stock rose nearly 16%, its best day ever, shaking off worries about spending and a lock-up expiring."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Cook, round two",
+        "t": "The White House revived its effort to fire Fed Governor Lisa Cook over mortgage claims she denies; her lawyer calls them as baseless as a year ago."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Burger wars",
+        "t": "Burger King retook the No. 2 US burger chain spot from Wendy's after six years, with an 8.5% same-store sales jump. McDonald's still holds about 48% of the market."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "LaMelo's lair",
+        "t": "A mover posted LaMelo Ball's Charlotte penthouse: neon signs, alien statues and Rick and Morty wall art."
+       },
+       {
+        "h": "Glue vigilante",
+        "t": "Someone in a Scottish town keeps foaming and gluing new parking meters, and locals aren't snitching."
+       },
+       {
+        "h": "Telepathy, apparently",
+        "t": "A former OpenAI researcher left to build telepathy for talking to AI agents."
+       },
+       {
+        "h": "Fewer rats",
+        "t": "NYC is headed for its lowest rat sightings since the pandemic, helped by over a thousand big street trash bins."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Weaponized: adapted for use as a weapon of war."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-09",
+    "label": "Issue of Aug 9",
+    "weekday": "Sun",
+    "top": "Sunday theme: the business of parenting",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "A special edition on the evolving business of parenting, for parents of humans or just of Sims."
+       }
+      ]
+     },
+     {
+      "icon": "👨‍👩‍👧",
+      "name": "Parenting Sunday",
+      "bullets": [
+       {
+        "h": "Paying 'rents",
+        "t": "Half of parents with adult kids helped one financially in 2025, up from 45% in 2023, averaging $7,000 a year. Almost half of Americans 18 to 29 live with their parents, up from 37% in 2019."
+       },
+       {
+        "h": "Platonic co-parenting",
+        "t": "Friends are raising kids together, sometimes via apps like Modamily, which grew from 30,000 users in 2020 to 100,000 last year."
+       },
+       {
+        "h": "Nanny Hogwarts",
+        "t": "England's Norland College trains 300 elite nannies in everything from first aid to martial arts; grads average seven job offers and six figure salaries."
+       },
+       {
+        "h": "Bluey for grownups",
+        "t": "Bluey topped US streaming with 45 billion minutes watched last year, and half of one big Bluey YouTube channel's audience is 18 to 35."
+       }
+      ]
+     },
+     {
+      "icon": "🚐",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Minivan comeback",
+        "t": "US minivan sales rose 21% last year while overall auto sales rose just 2%, as millennial parents (and more men) buy in."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-032",
   "title": "Drop #32: Aug 4 to 6, 2026",
   "start": "2026-08-04",
