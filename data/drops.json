@@ -1,5 +1,326 @@
 [
  {
+  "id": "drop-034",
+  "title": "Drop #34: Aug 10 to 12, 2026",
+  "start": "2026-08-10",
+  "end": "2026-08-12",
+  "intro": "Three issues, boiled down. Zuckerberg publishes an AI manifesto, Claude gets invisible watermarks, Flock cameras face a bipartisan backlash, Intel raises $20 billion, and a Peruvian soccer team sells its shirt one square at a time.",
+  "spotlight": {
+   "icon": "👕",
+   "value": "1,000",
+   "label": "Ad squares sold on one soccer kit",
+   "detail": "Deportivo Municipal sold each square for about $60 and raised about $75,000 after its main sponsor walked away."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-034-podcast.mp3",
+   "podcast_seconds": 705
+  },
+  "issues": [
+   {
+    "id": "2026-08-10",
+    "label": "Issue of Aug 10",
+    "weekday": "Mon",
+    "top": "Buc-ee's goes beast mode on trademark lawsuits",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Someone hooked his hamster's wheel up to Strava, and the little guy has been logging up to 6 miles a night since July 29."
+       }
+      ]
+     },
+     {
+      "icon": "🛒",
+      "name": "Retail",
+      "bullets": [
+       {
+        "h": "Beaver with lawyers",
+        "t": "Buc-ee's has sued a string of smaller businesses over its mascot, including a Missouri dog park called Barc-ee's that shut down and a barbecue chain a Houston jury said was too similar."
+       },
+       {
+        "h": "Moose vs. beaver",
+        "t": "Its suit against Ohio's 42-store Mickey's, whose moose logo coexisted with the beaver for decades, drew the worst PR. Ohio's governor wants it dropped; a settlement conference is set for Sept. 9."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Abel opens the vault",
+        "t": "Berkshire's cash pile shrank from $397 billion to $365.5 billion in Q2 as new CEO Greg Abel put $10 billion into Alphabet and bought back about $4.5 billion of stock. Operating earnings rose 16%."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Hormuz still shut",
+        "t": "An Oman-brokered Strait of Hormuz deal expected last week hasn't materialized, and Iran issued demands for reopening it."
+       }
+      ]
+     },
+     {
+      "icon": "☀️",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "Checkerboard kit",
+        "t": "After its main sponsor walked, Peruvian club Deportivo Municipal redesigned its kit into 1,000 squares and sold each as an ad for about $60, raising about $75,000 from Lima small businesses."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Vollering makes history",
+        "t": "Demi Vollering of the Netherlands won her second Tour de France Femmes, the first woman to do it."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Nolan's biggest",
+        "t": "The Odyssey became Christopher Nolan's highest-grossing film ever at $1.104 billion worldwide, passing The Dark Knight Rises."
+       },
+       {
+        "h": "Jazz fest fizzles",
+        "t": "The first Los Angeles Jazz Festival was canceled at the last minute, drawing Fyre Festival comparisons."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Claims denied",
+        "t": "Auto insurers didn't pay out on 45% of the liability and medical claims they resolved last year, per a WSJ analysis."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Kit: clothing for a particular sport."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-11",
+    "label": "Issue of Aug 11",
+    "weekday": "Tue",
+    "top": "Zuckerberg's AI manifesto argues for open, decentralized AI",
+    "sections": [
+     {
+      "icon": "🧠",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Zuck's manifesto",
+        "t": "A 6,500-word essay argues AI should align with individuals' values, protect privacy and be widely free, with open-source models to compete with Chinese open AI. He also backs letting US labs distill each other's models, which rivals and the government oppose."
+       },
+       {
+        "h": "Meta's moves",
+        "t": "Zuckerberg called for government oversight of models during training, earmarked $1 billion for communities near data centers, and Meta plans laptop-sized open models plus an open Muse Spark 1.2."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Flock backlash",
+        "t": "Flock Safety's 120,000+ AI license plate readers face pushback over misuse, including at least 50 officers accused of stalking. Over 70 municipalities have dropped Flock, and Ring ended its partnership."
+       },
+       {
+        "h": "Work boots and Subarus",
+        "t": "The backlash is bipartisan: one North Carolina commissioner said both crowds were united against the cameras."
+       },
+       {
+        "h": "Skip the ads",
+        "t": "Spotify now lets users skip through some podcast ads, which could shake up the podcast ad economy."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "FIFA under fire",
+        "t": "UEFA, Concacaf and the Asian confederation accused FIFA of deception over a scrapped plan to sell private stakes in the World Cup, and calls for Gianni Infantino to go grew louder."
+       },
+       {
+        "h": "Bezos eyes Anfield",
+        "t": "Jeff Bezos is part of a group nearing a deal for a one-third stake in Liverpool."
+       }
+      ]
+     },
+     {
+      "icon": "💼",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Weird about weight",
+        "t": "GLP-1s are fueling invasive office questions about colleagues' bodies. One Harvard economist found unemployed women on weight-loss drugs are 27% more likely to land a job within 18 months."
+       }
+      ]
+     },
+     {
+      "icon": "🥗",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "New ingredient rule",
+        "t": "HHS proposed requiring food makers to notify the FDA about new ingredients, closing the 'generally recognized as safe' loophole."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Colombia quake",
+        "t": "A 7.4 magnitude earthquake, the strongest in Colombia in a decade, struck the west of the country."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Dobby's rest",
+        "t": "Harry Potter fans got a UK to Ireland undersea cable rerouted to spare the 'grave' of Dobby the elf."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Proliferation: a rapid increase in the amount or spread of something."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-12",
+    "label": "Issue of Aug 12",
+    "weekday": "Wed",
+    "top": "Claude content will get invisible AI watermarks",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "NASA debunked a viral theory that Earth would lose gravity for seven seconds. Leashed backpacks on standby anyway."
+       }
+      ]
+     },
+     {
+      "icon": "🧠",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Claude, watermarked",
+        "t": "Anthropic will invisibly watermark all text and files Claude creates or edits, worldwide, to comply with the EU AI Act's transparency code. Heavy edits or file conversions may strip it, and older models get a four-month grace period."
+       },
+       {
+        "h": "Claudefishing",
+        "t": "Google, Meta, Microsoft and OpenAI also pledged to follow the EU rules, Suno will watermark tracks, and Substack launched a tool to flag AI writing posing as human."
+       },
+       {
+        "h": "Nvidia's war chest",
+        "t": "Nvidia lined up $500 billion in financing and released its first open-source AI model since Jensen Huang began advocating for them."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Intel's $20B raise",
+        "t": "Intel sold $20 billion of new stock at $95 a share, beating its $15 billion goal after drawing about $100 billion of interest. Its shares are up almost fivefold in a year on AI chip demand and a 10% US government stake. Alphabet and Oracle are raising too."
+       }
+      ]
+     },
+     {
+      "icon": "✈️",
+      "name": "Travel",
+      "bullets": [
+       {
+        "h": "Eclipse rush",
+        "t": "Mainland Europe's first total solar eclipse since 1999 sent Reykjavík hotel prices up 140%. Spain expected 460,000 overseas visitors and $395 million in extra spending, and tiny Somosierra (population 93) braced for up to 2,000."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Quake toll rises",
+        "t": "Colombia's earthquake left at least 200 dead and over 3,000 missing; the country declared an economic emergency and coffee exports have largely halted."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Paramount's threat",
+        "t": "David Ellison reportedly floated moving Paramount out of California unless the state agrees to settlement talks over its suit to block the $110 billion Warner Bros. Discovery deal. Trial is set for March."
+       }
+      ]
+     },
+     {
+      "icon": "🍕",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Personal pizza",
+        "t": "Domino's is debuting individual-sized pizzas to goose slowing sales growth."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Goose: to stimulate or boost."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-033",
   "title": "Drop #33: Aug 7 to 9, 2026",
   "start": "2026-08-07",
