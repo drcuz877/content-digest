@@ -1,5 +1,313 @@
 [
  {
+  "id": "drop-035",
+  "title": "Drop #35: Aug 13 to 15, 2026",
+  "start": "2026-08-13",
+  "end": "2026-08-15",
+  "intro": "Three issues, boiled down. Anthropic eyes a record IPO, the Lakers sell for $12.5 billion, companies cash tariff refund checks, Gen Z bets its savings on sports, and McDonald's turns out to know a lot about your order.",
+  "spotlight": {
+   "icon": "🏀",
+   "value": "$12.5B",
+   "label": "Record price for the Lakers",
+   "detail": "A group led by Bob Iger and Josh Kushner agreed to buy the controlling stake, the highest valuation ever for a sports team if the league approves."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-035-podcast.mp3",
+   "podcast_seconds": 676
+  },
+  "issues": [
+   {
+    "id": "2026-08-13",
+    "label": "Issue of Aug 13",
+    "weekday": "Thu",
+    "top": "Bob Iger and Josh Kushner buy the Lakers for a record $12.5 billion",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Happy Left Handers Day to roughly 10% of humans and most kangaroos. The world wasn't built for lefties, yet they gave us Oprah, Paul McCartney, Lady Gaga and Bart Simpson."
+       }
+      ]
+     },
+     {
+      "icon": "🏀",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Lakers flip, again",
+        "t": "A group led by ex-Disney CEO Bob Iger and investor Josh Kushner will buy the controlling stake in the Lakers for $12.5 billion, the highest valuation ever for a sports team if the NBA approves. Mark Walter paid about $10 billion just last summer."
+       },
+       {
+        "h": "Why sell so fast",
+        "t": "Walter, who also owns the Dodgers, faces a federal tax fraud investigation tied to billions in loans, and the sale should help him raise cash to pay them down."
+       },
+       {
+        "h": "Kushner's sports spree",
+        "t": "His Thrive Capital arm already bought into the San Francisco Giants this year, and the duo had eyed NBA expansion in Las Vegas first."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Inflation cools a bit",
+        "t": "Consumer prices rose 0.1% in July, taking annual inflation to 3.4% from 3.5%, with core inflation at its lowest since 2021. Grocery prices fell for the first time since March, helped by cheaper lettuce and ground beef down 1.6%."
+       }
+      ]
+     },
+     {
+      "icon": "📱",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Pixel 11 goes all in on AI",
+        "t": "Google's new Pixel 11 line costs $100 more than last year's, with minimal hardware changes and a software update built around Gemini Intelligence."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Count Binface runs",
+        "t": "A comedian with a trash can on his head is the main challenger to Nigel Farage in a UK special election, since major parties are boycotting the race. His platform includes moving a restaurant's hand dryer away from the urinal."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Wendy's buyout?",
+        "t": "Nelson Peltz's Trian is looking for investors to take Wendy's private after six straight quarters of falling same-store sales. The stock rose nearly 15%."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Paid rankings mess",
+        "t": "Forbes let go a top editor after finding he was paid $6 million by the head of a company that co-published its wealth advisor rankings."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Salacious: full of juicy details."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-14",
+    "label": "Issue of Aug 14",
+    "weekday": "Fri",
+    "top": "Anthropic could IPO at a record $2 trillion valuation",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "A New York Times count of the world's most popular emoji put the loudly crying face at No. 1. The hot beverage emoji came in 213th."
+       }
+      ]
+     },
+     {
+      "icon": "🧠",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Biggest IPO ever?",
+        "t": "Anthropic investors expect a valuation of $2 trillion or more at its planned fall debut, double its current value and past SpaceX's $1.77 trillion record."
+       },
+       {
+        "h": "The bull case",
+        "t": "Backers project sales putting it on pace for up to $120 billion a year by the end of 2026, 10 times its start-of-year rate. Some say that justifies $3 trillion."
+       },
+       {
+        "h": "The caveats",
+        "t": "Its top model, Fable, costs 2.5 times a comparable OpenAI tool, it's fighting the Pentagon's supply chain risk label in court, and it's reportedly in talks to buy AI startup Decart for $6 billion."
+       },
+       {
+        "h": "Exec exit",
+        "t": "OpenAI's chief revenue officer is leaving less than a year after joining, ahead of its own IPO."
+       }
+      ]
+     },
+     {
+      "icon": "📷",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Flock adds guardrails",
+        "t": "After the backlash over police misuse, Flock Safety will keep data for one week instead of a month and lock out users with abnormal search activity."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Tariff refunds roll in",
+        "t": "Of the $166 billion in tariffs the Supreme Court struck down, $129 billion in refunds were approved by the end of July. Over 40 S&P 500 companies booked $9.6 billion last quarter, led by Apple at $2.2 billion and Ford at $1.3 billion. Shoppers mostly won't see a check."
+       }
+      ]
+     },
+     {
+      "icon": "🍟",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Your McDonald's file",
+        "t": "A Wired reporter asked McDonald's for his loyalty data and got a 515-page file, including predictions of how often he'd visit and what he'd spend. The program has 210 million active users."
+       },
+       {
+        "h": "Toys are back",
+        "t": "Frosted Flakes and Froot Loops are bringing physical toys back to cereal boxes."
+       }
+      ]
+     },
+     {
+      "icon": "🎲",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "Betting as a 401(k)",
+        "t": "Filling in for Dave, Adam covers a Betterment survey: 26% of Gen Z treat sports betting as part of long-term financial strategy, vs. 12% of everyone, and 52% moved money from investments to bets in the past year."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Jersey beef",
+        "t": "Commanders QB Jayden Daniels sent LSU a cease-and-desist after it gave his old No. 5 to another player."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Jaunt: a short fun trip taken for pleasure."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-15",
+    "label": "Issue of Aug 15",
+    "weekday": "Sat",
+    "top": "US retail sales post their first drop in nine months",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Next weekend's Sunday theme is Sweaty Startups: unglamorous local businesses that make people rich."
+       }
+      ]
+     },
+     {
+      "icon": "🛒",
+      "name": "Retail",
+      "bullets": [
+       {
+        "h": "Shoppers take a breather",
+        "t": "Retail sales fell 0.6% in July, the first drop in nine months. Prime Day moved to June, so online sales jumped 7.7% that month and fell 2.2% in July, and consumer sentiment slid about 8%."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Bezos joins Liverpool",
+        "t": "Jeff Bezos is part of a group buying about a third of Liverpool from Fenway Sports Group at a $7 billion-plus valuation, his first team stake. Facebook co-founder Eduardo Saverin is in too."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Art heist solved",
+        "t": "Italian police recovered a Cézanne, a Renoir and a Matisse worth over $10 million stolen from a museum near Parma, and detained five people."
+       },
+       {
+        "h": "Guilty plea",
+        "t": "Luigi Mangione pleaded guilty to federal stalking charges in the killing of UnitedHealthcare's CEO; sentencing is set for December."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Gomez sued",
+        "t": "Investors are suing Selena Gomez and the co-founders of her mental health startup Wondermind, alleging it never delivered the promised app or growth."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Piranha surprise",
+        "t": "An 8-year-old reeled in a piranha at a lake near Philadelphia."
+       },
+       {
+        "h": "Fake ace",
+        "t": "An amateur golfer quit his country club after admitting he faked a hole-in-one."
+       },
+       {
+        "h": "Bumble flips",
+        "t": "Men can now message first on Bumble."
+       },
+       {
+        "h": "Jackpot",
+        "t": "Someone in Illinois won a $1.04 billion Powerball."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Amassed: accumulated."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-034",
   "title": "Drop #34: Aug 10 to 12, 2026",
   "start": "2026-08-10",
