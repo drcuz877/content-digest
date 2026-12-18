@@ -1,5 +1,268 @@
 [
  {
+  "id": "drop-036",
+  "title": "Drop #36: Aug 16 to 18, 2026",
+  "start": "2026-08-16",
+  "end": "2026-08-18",
+  "intro": "Three issues, boiled down. AI shakes up college majors, Nvidia backs $105B for OpenAI in Ohio, Stripe buys OpenRouter for $7B+, Meta faces a $1.4T child safety trial, a mocked Ferrari EV fetches $40M, and a Dairy Sunday edition.",
+  "spotlight": {
+   "icon": "🎓",
+   "value": "69%",
+   "label": "College students worried AI will make job hunting harder",
+   "detail": "Computer science enrollments dipped 8.1% after 15 years of growth, while dedicated AI majors jumped from 4 schools in 2020 to 79 today."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-036-podcast.mp3",
+   "podcast_seconds": 569
+  },
+  "issues": [
+   {
+    "id": "2026-08-16",
+    "label": "Issue of Aug 16",
+    "weekday": "Sun",
+    "top": "Dairy Special: raw milk, plant milk battles, $60 butter and Got Milk?",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Sunday theme edition on the business of dairy: raw milk's surge despite safety warnings, legal fights over plant-based labels, luxury butter splurges, and the 1990s ad campaign that put a mustache on everyone."
+       }
+      ]
+     },
+     {
+      "icon": "🥛",
+      "name": "Sunday Theme: Dairy",
+      "bullets": [
+       {
+        "h": "Raw milk's risky comeback",
+        "t": "Unpasteurized milk is selling for $20+ a gallon as lawmakers push to loosen state rules and allow interstate sales. Backers include Health Secretary RFK Jr. and soccer star Erling Haaland, though CDC data links raw milk to 2,600 illnesses and 225 hospitalizations from 1998 to 2019, and a study found 45x higher hospitalization risk."
+       },
+       {
+        "h": "Plant-based naming fights",
+        "t": "UK and Swiss courts barred Oatly and Alpro from using 'milk' on oat drinks, while the US FDA still allows clearly labeled nut and oat milks. Dairy-free retail volume has fallen more than 5% three years straight per Circana as consumers chase protein."
+       },
+       {
+        "h": "Luxury butter splurges",
+        "t": "Americans ate a record 6.8 pounds of butter per person in 2024 per the USDA. Shoppers are paying up to $60 a pound for Vermont farm butter, $15 for ice cream pints and $30 for froyo, while Parisian grocer La Grande Epicerie sold 19 tons of butter last year, up 300% from 2023."
+       },
+       {
+        "h": "Got Milk? history",
+        "t": "Launched in the 1990s by the California Milk Processor Board, the campaign satirized empty-carton disasters before pairing with the celebrity milk mustache ads (even landing Cookie Monster). At its peak, an estimated 80% of US consumers saw it daily until its 2014 retirement."
+       }
+      ]
+     },
+     {
+      "icon": "💡",
+      "name": "News You Can Use",
+      "bullets": [
+       {
+        "h": "Pop culture milk moments",
+        "t": "Will Ferrell improvised Anchorman's 'milk was a bad choice' on a hot shoot; villains from A Clockwork Orange to The Boys sip milk on screen; and Katie Ledecky once swam a lap balancing chocolate milk on her head for the 2020 #GotMilkChallenge."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-17",
+    "label": "Issue of Aug 17",
+    "weekday": "Mon",
+    "top": "AI upends college majors, Stripe buys OpenRouter for $7B+, and Belgian builders find $10M in gold",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Jinny Lu, a pug abandoned in freezing weather in South Korea, won the 50th annual World's Ugliest Dog Contest on her fourth try, taking home $5,000 after finishing runner-up last year."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI & Tech",
+      "bullets": [
+       {
+        "h": "College majors shift under AI",
+        "t": "A Superhuman survey found 69% of US college students fear AI will make job hunting harder and 22% changed majors over it; Lumina and Gallup found 47% have seriously considered switching. Computer science enrollments dipped 8.1% last year after 15 years of growth, while AI majors rose from 4 schools in 2020 to 79 today (plus 100 minors). Arizona State even launched an influencer major."
+       },
+       {
+        "h": "Stripe buys OpenRouter for $7B+",
+        "t": "Payments giant Stripe finalized a deal to acquire AI routing startup OpenRouter for more than $7 billion, per Bloomberg."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Hurricane Lala hits Hawaii",
+        "t": "Passing as a Category 1 storm without landfall, Lala killed one person, triggered flash flooding and cut power to 200,000+ residents, including nearly 70% of the Big Island."
+       },
+       {
+        "h": "Indonesia 7.7 quake",
+        "t": "A 7.7-magnitude earthquake struck Indonesia on Saturday, killing at least 51 people."
+       },
+       {
+        "h": "Sicily Renaissance heist",
+        "t": "Thieves stole four Renaissance paintings by Antonello da Messina from a museum in Sicily."
+       }
+      ]
+     },
+     {
+      "icon": "⚾",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Tommy John dies at 83",
+        "t": "Former MLB All-Star pitcher Tommy John, whose career was saved by the pioneering elbow ligament surgery that still bears his name, passed away at 83."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Rebel Creamery files Chapter 11",
+        "t": "Utah ice cream maker Rebel filed for bankruptcy with $13.78M in assets and $23.85M in liabilities after a judge ordered it to pay $23.8M to Van Leeuwen for copying its packaging."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Media & Entertainment",
+      "bullets": [
+       {
+        "h": "Disney reveals X-Men and Monsters, Inc.",
+        "t": "Marvel unveiled its new X-Men cast at a Disney event, and Disney World announced a Monsters, Inc. themed land opening next year."
+       }
+      ]
+     },
+     {
+      "icon": "🌟",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "$10M gold stash in a Belgian wall",
+        "t": "Builders converting a former Belgian beer hall into a homeless shelter found ~$10M in Victorian-era gold bars and coins while laying sewage pipes. If no rightful heirs claim it within five years, the builders and the shelter charity split it."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "pilfered",
+        "t": "Stolen. Submitted by Rob F. from Taiwan."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-18",
+    "label": "Issue of Aug 18",
+    "weekday": "Tue",
+    "top": "Meta faces $1.4T child safety trial, Nvidia backs $105B OpenAI Ohio build, Ferrari EV hits $40M",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Opening Blurb",
+      "bullets": [
+       {
+        "h": "Bank of America CEO Brian Moynihan reportedly plays a game sneaking random SAT words like 'gainsay,' 'fantods' and 'anfractuous' into quarterly earnings call scripts right before dialing in."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI & Tech",
+      "bullets": [
+       {
+        "h": "Meta's $1.4T child safety trial",
+        "t": "California, Colorado, Kentucky and New Jersey took Meta to federal court seeking up to $1.4 trillion (nearly its $1.5T market cap) and nationwide removal of infinite scroll, autoplaying video, ephemeral stories and beauty filters. The judge called both $1.4T and Meta's $4M estimate unreasonable; it follows New Mexico's $942M verdict."
+       },
+       {
+        "h": "Nvidia backs $105B OpenAI Ohio center",
+        "t": "Nvidia is backing $105 billion in financing for OpenAI's Ohio data center, adding another massive circular AI infrastructure deal."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "US-Iran ceasefire expires",
+        "t": "The 60-day ceasefire deadline passed without formal talks, with Strait of Hormuz control unresolved and renewed threats of escalation from both sides."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Ferrari Luce EV sells for $40M",
+        "t": "Co-designed by Jony Ive and mocked online as a Nissan Leaf at its May debut, a custom iridescent Ferrari Luce sold for $40M at Sotheby's (36x its $1.1M estimate), setting a new-car auction record with proceeds going to education. Regular $626K sales already hit annual targets on strong China demand."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Media & Entertainment",
+      "bullets": [
+       {
+        "h": "$47 cow cartoon becomes a $1.7M hit",
+        "t": "Chinese animated film Niu Lai ('Here Comes the Cow'), made for $47 by a mother-son duo, earned just $1,140 in its first 10 days before viral jokes calling it 'worse than AI' propelled it past $1.7M (tracking toward $3M)."
+       },
+       {
+        "h": "Spider-Man crosses $2B; Paramount wants $1.88B bond",
+        "t": "Spider-Man: Brand New Day topped $2 billion globally. Meanwhile, Paramount Skydance asked a court to make 12 states challenging its $110B Warner Bros. Discovery takeover post a $1.88B bond for delay fees. Actress Hayden Panettiere died at 36 in Greenville, SC."
+       }
+      ]
+     },
+     {
+      "icon": "💼",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Job hoppers ramp up faster",
+        "t": "A Rutgers and Cornell study of 8,700 hedge fund managers (1992 to 2019) found 72% dip in performance at a new job and need five months to adapt, while frequent job hoppers get up to speed in about two months."
+       }
+      ]
+     },
+     {
+      "icon": "⚖️",
+      "name": "General News",
+      "bullets": [
+       {
+        "h": "Mangione state trial postponed",
+        "t": "Luigi Mangione's state murder trial was delayed indefinitely as defense lawyers argue double jeopardy following his federal guilty plea."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "gainsay",
+        "t": "To declare to be untrue or invalid. Submitted by Beverly Fox from Canada."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-035",
   "title": "Drop #35: Aug 13 to 15, 2026",
   "start": "2026-08-13",
