@@ -1,5 +1,362 @@
 [
  {
+  "id": "drop-037",
+  "title": "Drop #37: Aug 19 to 21, 2026",
+  "start": "2026-08-19",
+  "end": "2026-08-21",
+  "intro": "Three issues, boiled down. China's dancing humanoid robot maker pops 460% in Shanghai, CyberLeek leaks GTA VI gameplay, OpenAI launches ChatGPT for Teens and eyes a 2027 IPO, US national debt tops $40 trillion, Jason Kelce takes aim at AI data centers, and ESPN doubles down on Pat McAfee.",
+  "spotlight": {
+   "icon": "🤖",
+   "value": "460%",
+   "label": "Unitree Robotics first-day pop in its Shanghai IPO",
+   "detail": "The viral humanoid robot maker raised $900 million at a $9 billion valuation, with retail traders 5,000x oversubscribed."
+  },
+  "note": "Daily format: three issues per drop, plus a short podcast episode with Andrew and Ryan.",
+  "audio": {
+   "podcast": "audio/drop-037-podcast.mp3",
+   "podcast_seconds": 687
+  },
+  "issues": [
+   {
+    "id": "2026-08-19",
+    "label": "Issue of Aug 19",
+    "weekday": "Wed",
+    "top": "OpenAI launches ChatGPT for Teens, bond yields hit a 19-year high, and Disney sues the FCC",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "National Potato Day: Thomas Jefferson helped popularize French fries at an 1802 White House dinner, making it a tough call between fries and the Declaration of Independence."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "OpenAI launches ChatGPT for Teens",
+        "t": "A new version for users ages 13 to 17 adds safeguards on suicide and sex, guides students through schoolwork instead of giving easy answers, and blocks the bot from claiming personal feelings. The rollout comes as OpenAI faces lawsuits alleging ChatGPT endangered kids."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Meta's $1.4T child safety trial opens",
+        "t": "A California deputy attorney general accused Meta of getting kids hooked on its platforms during opening arguments; Meta denies the allegations."
+       },
+       {
+        "h": "TikTok eyes in-DM payments",
+        "t": "Bloomberg reported TikTok is considering letting users send money to each other directly inside direct messages."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "ESPN founder Bill Rasmussen dies at 93",
+        "t": "The cable sports pioneer passed away from Parkinson's disease."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "30-year bond yield hits 19-year high",
+        "t": "The 30-year US Treasury yield briefly touched 5.34%, its highest since 2007, raising costs for mortgages and auto loans. Investors cited the expired US-Iran ceasefire, a $432.3 billion monthly deficit, corporate AI bond floods, retreating pension funds, and Fed Chair Kevin Warsh's hands-off rate signaling."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "European stocks wake up",
+        "t": "Investors bought more European stock ETFs than they sold last month for the first time since February, with Q2 profit growth booming and the EURO STOXX Bank index up 20% this year versus 12% for US bank peers. BlackRock saw $4.4 billion flow into European ETFs in July as a hedge against volatile AI chip stocks, though the Stoxx 600 (+9%) still trails the S&P 500 (+12%)."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Disney and ABC sue the FCC",
+        "t": "ABC and eight stations filed a 46-page First Amendment suit accusing the FCC of punishing editorial coverage through early license-renewal demands and probes into The View; the FCC called the claims disinformation."
+       },
+       {
+        "h": "Peacock raises prices",
+        "t": "NBCUniversal's streaming service is hiking rates right after posting its first profitable quarter ever."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Trump pauses 50% Canada tariffs",
+        "t": "Hours before midnight levies on $20 billion of Canadian imports, Trump delayed them three days after talks with PM Mark Carney, saying a deal is subject to final documents."
+       },
+       {
+        "h": "No US-Iran talks scheduled",
+        "t": "Trump posted that no talks with Iran are underway and insisted the Strait of Hormuz is open despite the US naval blockade and plummeting traffic."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "spendthriftiness",
+        "t": "The habit or quality of spending money in a reckless, wasteful, and careless way."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-20",
+    "label": "Issue of Aug 20",
+    "weekday": "Thu",
+    "top": "Dancing robot maker Unitree pops 460%, OpenAI eyes a 2027 IPO, and US debt tops $40T",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "New Yorkers waited in a 1,500-foot line at a Manhattan theater to snag 70mm IMAX tickets for Dune: Part 3 ahead of its December opening."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Unitree Robotics pops 460% in Shanghai IPO",
+        "t": "China's viral humanoid robot maker, known for synchronized kung-fu bots and Rizzbot, surged up to 630% before closing up 460%, raising $900 million at a $9 billion valuation (over 200x last year's earnings). Strategic backers include DeepSeek and a Tencent-linked group; retail traders were 5,000x oversubscribed as Morgan Stanley projects China's humanoid market growing from $2 billion to $15 billion by 2030."
+       },
+       {
+        "h": "OpenAI CFO signals 2027 IPO",
+        "t": "OpenAI's CFO told employees the ChatGPT maker will be a public company in 2027, or even sooner."
+       },
+       {
+        "h": "Jason Kelce's viral anti-data-center ad",
+        "t": "Liquid Death and Garage Beer teamed up with Jason Kelce to urge people to send jars of pee to cool AI data centers, which use nearly 5 million gallons of water a day. Behind the stunt: 71% of Americans in a Gallup poll oppose new local AI data centers, pushing Meta and OpenAI toward taco-bar open houses and billion-dollar community grants."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Amazon Prime Air drones expand to 500 US cities",
+        "t": "Amazon plans to roll out 30-minute drone delivery for packages under 5 pounds across 500 US cities and towns by year-end, starting soon around Chicago, Cleveland, Atlanta, Boise, and Syracuse."
+       },
+       {
+        "h": "Podcast host impersonation scams",
+        "t": "Scammers are impersonating famous podcast hosts including Amy Poehler, Terry Gross, and Nikki Glaser to target Hollywood figures."
+       }
+      ]
+     },
+     {
+      "icon": "🔢",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "$40.047 trillion US national debt",
+        "t": "Gross US government debt crossed $40 trillion for the first time, more than double the $19.4 trillion mark a decade ago, with the US expected to borrow over $2 trillion this year alone."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Treasury doubles bond buybacks",
+        "t": "Treasury Secretary Scott Bessent announced plans to at least double government debt buybacks this quarter to ease soaring yields."
+       },
+       {
+        "h": "Fed flags possible rate hike",
+        "t": "Last month's Fed minutes showed many participants believed a rate increase would be needed if inflation does not decline."
+       }
+      ]
+     },
+     {
+      "icon": "🩺",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "Moderna and Merck cancer vaccine breakthrough",
+        "t": "Late-stage trials showed their personalized mRNA melanoma vaccine paired with Keytruda extended remission and reduced spread, sending Moderna up 177% and Merck up 13%; Moderna hopes for 2027 availability."
+       }
+      ]
+     },
+     {
+      "icon": "🛍️",
+      "name": "Retail",
+      "bullets": [
+       {
+        "h": "Target raises full-year outlook",
+        "t": "Strong sales and a $994 million tariff refund lifted the retailer's turnaround."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "UAE halts trade with Iran",
+        "t": "The UAE cut off trade with Iran until further notice after discovering two Iranian missiles were fired toward its territory."
+       }
+      ]
+     },
+     {
+      "icon": "🌐",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "Her name is Chanty Beluga",
+        "t": "Comedian Courtney O'Donnell drew millions of TikTok views playing a deadpan character named Chanty Beluga doing mundane things like introducing herself at a pool party. Brands including MTV, Wikipedia, Pop Tarts, MLB, and Ian Charms joined the joke, helping O'Donnell sell out a solo New York City show."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "mouthfeel",
+        "t": "The sensation created by food or drink in the mouth."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-21",
+    "label": "Issue of Aug 21",
+    "weekday": "Fri",
+    "top": "CyberLeek threatens to spoil GTA VI, Pat McAfee lands a $60M ESPN deal, and Walmart slows down",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Remembering the retired Bulwer-Lytton Fiction Contest for worst novel opening lines, including Tony Alfieri's gem: 'In a flurry of flame and fur, fangs and wicker, thus ended the world's first and only hot air baboon ride.'"
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "CyberLeek threatens to spoil GTA VI",
+        "t": "Hacktivist group CyberLeek posted five unauthorized Grand Theft Auto VI clips, including a protagonist shooting 'LEEK' into a wall, suggesting it holds a working build. Protesting Take-Two's digital-only release and $100 Ultimate Edition paywalls, the group already leaked an apparent map ahead of Netflix's Aug. 27 extended gameplay look."
+       },
+       {
+        "h": "Senators grill TikTok over safety experiment",
+        "t": "Sens. Marsha Blackburn and Richard Blumenthal demanded answers after Bloomberg reported TikTok removed a safety safeguard from 10% of users as a control group, exposing a 16-year-old to thousands of loneliness and suicide videos before his 2022 death."
+       }
+      ]
+     },
+     {
+      "icon": "🏟️",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "ESPN doubles down on Pat McAfee",
+        "t": "The former NFL punter is joining Monday Night Countdown this fall on a reported $60 million-a-year deal, double his current pay, arriving right after ESPN layoffs that included Countdown analyst Ryan Clark. McAfee also hosts his own show, works College Gameday, just released a panned debut album, and reportedly hired a film agent."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Treasury's bond buyback bounce fades",
+        "t": "Doubling buybacks from $2 billion to $4 billion per operation briefly dropped 30-year yields from 5.32% to 5.18% before they rebounded to 5.27%, as investors focused on inflation and debt while Fed Chair Kevin Warsh prefers letting bond investors set rates."
+       }
+      ]
+     },
+     {
+      "icon": "🛍️",
+      "name": "Retail",
+      "bullets": [
+       {
+        "h": "Walmart posts slowest sales growth in 6 years",
+        "t": "US same-store sales rose just 2.6% (3.4% excluding GLP-1 and other drug price caps), sending shares down over 9%. Walmart cited $4+ gas, softer sentiment, and depleted tax refunds, and said it is putting its record $2.9 billion tariff refund into cutting prices on 11,000 items."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "The Odyssey breaks R-rated box office record",
+        "t": "The film surpassed Deadpool & Wolverine to become the highest-grossing R-rated movie in history."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Publix frozen blueberries hit Class 1 recall",
+        "t": "The FDA upgraded its recall of GreenWise frozen blueberries to its highest risk level after an E. coli outbreak sickened at least 12 people; bags expiring into 2028 may still be in home freezers."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Evergrande founder gets life in prison",
+        "t": "A Chinese court sentenced former billionaire property tycoon Hui Ka Yan to life for financial fraud, embezzlement, and bribery tied to Evergrande's $300 billion-plus collapse."
+       },
+       {
+        "h": "Trump threatens 'Economic D-Day' for Iran",
+        "t": "As the US-Iran conflict enters its sixth month, Trump warned of severe consequences for countries maintaining financial ties with Iran."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "penumbra",
+        "t": "A part of a shadow in which only some of the light is blocked, especially during an eclipse."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-036",
   "title": "Drop #36: Aug 16 to 18, 2026",
   "start": "2026-08-16",
