@@ -1,5 +1,292 @@
 [
  {
+  "id": "drop-038",
+  "title": "Drop #38: Aug 22 to 24, 2026",
+  "start": "2026-08-22",
+  "end": "2026-08-24",
+  "month": "2026-08",
+  "intro": "Three days, boiled down. A Chinese humanoid robot smashed Usain Bolt's 100-meter record (then ran into a wall), US and Canada slid into a 50% tariff standoff, Georgia women's soccer drew a record 25,433 fans in 98-degree heat, and Sunday took a quick spin through sweaty startups.",
+  "audio": {
+   "podcast": "audio/drop-038-podcast.mp3",
+   "podcast_seconds": 656
+  },
+  "issues": [
+   {
+    "id": "2026-08-22",
+    "label": "Issue of Aug 22",
+    "weekday": "Sat",
+    "top": "Lawmakers target ghost jobs, US-Canada trade talks collapse, and TikTok pays $400M",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Ethel Caterham, the world's oldest living person, turned 117. She once credited her longevity to never arguing with anyone."
+       }
+      ]
+     },
+     {
+      "icon": "📊",
+      "name": "Stats & Tech",
+      "bullets": [
+       {
+        "h": "Lawmakers crack down on ghost jobs",
+        "t": "Roughly 1 in 5 online job listings per quarter are ghost jobs (roles already filled or never meant to be filled), per Greenhouse, and 81% of recruiters admitted in a 2024 MyPerfectResume survey that their employers posted them (38% to stay relevant on job boards, 36% to test listings). New York passed a bill to fine employers who omit hiring timelines, four more states are weighing reforms, and Texas AG Ken Paxton is investigating LinkedIn."
+       },
+       {
+        "h": "TikTok settles DOJ child privacy claims for $400M",
+        "t": "TikTok agreed to pay $400 million to resolve Department of Justice allegations over children's privacy."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "US-Canada trade talks collapse",
+        "t": "Last-minute negotiations fell apart before the midnight deadline, triggering 50% US tariffs on $20 billion in Canadian goods. Prime Minister Mark Carney pledged dollar-for-dollar retaliation."
+       },
+       {
+        "h": "Tariff-free ground beef imports",
+        "t": "President Trump announced the US will allow up to 300,000 metric tons of tariff-free ground beef imports over three months to be sold 25% below market prices, after 13-week beef sales volumes dipped 0.3%. US cattle groups pushed back."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Citadel unwinds 80% of Situational Awareness risk",
+        "t": "After scooping up the flailing hedge fund's portfolio, Citadel said it has executed nearly 100 block trades totaling over $4 billion in market value."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Tesla recalls nearly 3M cars in China",
+        "t": "Part of a broader recall involving eight other automakers over door safety, addressed through over-the-air software updates."
+       }
+      ]
+     },
+     {
+      "icon": "🏆",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "FIFA suspends Argentina players",
+        "t": "Multiple Argentine players were suspended over a post-World Cup final brawl."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Gen Z's new insult: \"polyester\"",
+        "t": "Teens are calling people or things \"polyester\" in comment sections to mean low-quality or fake."
+       },
+       {
+        "h": "A concrete wall outside a Chicago bedroom",
+        "t": "Parking garage crews built a concrete wall inches from a woman's window; her funny viral videos finally got local officials to respond."
+       },
+       {
+        "h": "Raygun gets a Netflix doc",
+        "t": "Australian Olympic breakdancer Rachael Gunn is getting an intimate documentary from the producers of Love is Blind."
+       },
+       {
+        "h": "Fat Marmot Week arrives",
+        "t": "Scientists are launching a Fat Marmot Week fundraiser to offset federal research funding cuts."
+       },
+       {
+        "h": "Python makes cancer-treatment history",
+        "t": "Jodie Foster, a 15-foot python, became the first snake to receive electrochemotherapy for a jaw tumor, requiring two operating tables pushed together."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "epitome (ep-ih-toe-mee)",
+        "t": "A typical or ideal example."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-23",
+    "label": "Issue of Aug 23",
+    "weekday": "Sun",
+    "top": "Sunday Theme (Half Time): Sweaty Startups, car wash booms, and indie bookstores",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "A special Sunday look at \"sweaty startups\": unglamorous, physically demanding local businesses thriving alongside flashy VC-backed tech."
+       }
+      ]
+     },
+     {
+      "icon": "🛠️",
+      "name": "Sunday Theme: Sweaty Startups",
+      "bullets": [
+       {
+        "h": "Boring businesses, big wealth",
+        "t": "Entrepreneur Nick Huber coined the term after scaling a college storage business to 25 towns and selling it for $1.7M. Midsize regional firms like plumbing and flooring grew from 30.3% of top-1% ($550k+) US income in 2014 to 34.9% in 2022 (UChicago), while Gen Z business applications jumped 66% YoY through June (Bank of America Institute)."
+       },
+       {
+        "h": "TikTok fuels a car-detailing boom",
+        "t": "With roughly 2 million #cardetailing clips driving ASMR views and low startup costs, bootstrappers are cashing in: one ex-Amazon warehouse worker pulls in about $18,500 a month detailing plus $50,000 from coaching, and a $1,995 three-day training course saw inquiries jump over 50% in four years."
+       },
+       {
+        "h": "Hands-on staples",
+        "t": "Low-glamour winners span window washing (started with $100 of Home Depot gear), junk removal, landscaping, mobile vehicle repair, and residential painting."
+       },
+       {
+        "h": "Indie bookstores keep expanding",
+        "t": "More than 600 independent bookstores opened in the US last year, tripling American Booksellers Association membership over a decade to 3,417 stores. Niche shops like BookTok romance stores and Atlanta's Grim Reader (a mobile horror bookshop in a hearse) are thriving, and Barnes & Noble plans 60 new stores mimicking local curation."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Charted Territory",
+      "bullets": [
+       {
+        "h": "America's car wash craze",
+        "t": "The US already has more car washes than Subway, Starbucks, and McDonald's locations combined, and private equity firms are still piling in as drivers ditch the sponge and bucket."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-24",
+    "label": "Issue of Aug 24",
+    "weekday": "Mon",
+    "top": "Humanoid robot beats Usain Bolt's 100m record, Nvidia hikes AI chip prices, and UGA soccer packs Sanford Stadium",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Aug 24 is the #1 most popular day of the year for US employees to call out sick, per PTO software firm Flamingo, even edging out Feb 13 (typically the day after the Super Bowl)."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI & Tech",
+      "bullets": [
+       {
+        "h": "Humanoid robot smashes Usain Bolt's 100m record",
+        "t": "A Chinese humanoid robot named Lightning, built by smartphone maker Honor, ran 100 meters in 9.32 seconds at the World Humanoid Robot Games in Beijing, beating Bolt's 17-year-old 9.58-second mark before running straight into a wall."
+       },
+       {
+        "h": "Nvidia warns of 15%+ AI chip price hikes",
+        "t": "Nvidia reportedly told some of its largest customers it plans to raise AI chip prices by more than 15%."
+       },
+       {
+        "h": "Harvard Business School rolls out AI professor avatars",
+        "t": "HBS is charging $699 for an entrepreneurship bootcamp where AI avatars of professors listen to pitches and give feedback."
+       },
+       {
+        "h": "Dr. Dre backs AI as a creative tool",
+        "t": "In a New York Times interview, Dr. Dre called AI a new tool for creativity, saying the only people who see it as a threat are those who have trouble creating."
+       }
+      ]
+     },
+     {
+      "icon": "🏆",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "IndyCar races around the National Mall",
+        "t": "Washington, DC hosted the Freedom 250 Grand Prix (147 laps for America's 250th anniversary), organized by Penske Corp. with an expected $210 million in tourist spending. Florida native Kyle Kirkwood won."
+       }
+      ]
+     },
+     {
+      "icon": "🌟",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "Georgia women's soccer sets all-time college attendance record",
+        "t": "25,433 fans braved 98-degree kickoff heat at Sanford Stadium to watch UGA beat James Madison 6-0, breaking the 46-year-old men's and women's college soccer attendance record on the 30th anniversary of the USWNT's 1996 Olympic gold match there."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Canada vows Sept 8 tariff retaliation",
+        "t": "With US 50% tariffs now hitting $20 billion of Canada's $382 billion in annual US exports (from forestry and dairy to hockey sticks, dog leashes, and fake mustaches), PM Mark Carney pledged dollar-for-dollar counter-tariffs on Sept 8 ahead of a tense USMCA review."
+       }
+      ]
+     },
+     {
+      "icon": "📊",
+      "name": "Stats & Economy",
+      "bullets": [
+       {
+        "h": "Federal Colorado River water cuts proposed",
+        "t": "With Lake Mead and Lake Powell at record lows, a 10-year federal plan would cut water use by 10% for California, 16% for Nevada, and 27% for Arizona, with no cuts yet for upstream states. Agriculture uses most of the river's water, nearly half for animal feed."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Media & Entertainment",
+      "bullets": [
+       {
+        "h": "Paramount Skydance talks antitrust settlement with California",
+        "t": "Paramount Skydance and California AG Rob Bonta are meeting to discuss potentially settling the 12-state lawsuit blocking its $111 billion Warner Bros. Discovery takeover."
+       },
+       {
+        "h": "Taylor Sheridan hit with Yellowstone copyright suit",
+        "t": "A TV writer filed a copyright lawsuit accusing Sheridan of stealing the idea for Yellowstone."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Shein eyes $1.8B Hong Kong IPO",
+        "t": "The fast-fashion retailer filed a prospectus seeking to raise up to $1.8 billion in Hong Kong."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "contentious",
+        "t": "Likely to cause disagreement or argument."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-037",
   "title": "Drop #37: Aug 19 to 21, 2026",
   "start": "2026-08-19",
