@@ -1,5 +1,378 @@
 [
  {
+  "id": "drop-039",
+  "title": "Drop #39: Aug 25 to 27, 2026",
+  "start": "2026-08-25",
+  "end": "2026-08-27",
+  "month": "2026-08",
+  "intro": "Three days, boiled down. Nvidia stunned Wall Street with a 70% fiscal 2028 growth forecast, Meta settled its landmark child mental health trial for up to $18 billion, Apple debuted AI-ready M6 and M5 Max desktops, Bill Gates warned there is no plan for the AI transition, and Canada fired back with 50% tariffs on US goods.",
+  "audio": {
+   "podcast": "audio/drop-039-podcast.mp3",
+   "podcast_seconds": 707
+  },
+  "issues": [
+   {
+    "id": "2026-08-25",
+    "label": "Issue of Aug 25",
+    "weekday": "Tue",
+    "top": "US unveils supersized Iran sanctions, Bitcoin rallies 22%, and Gen Z texts by virtual pigeon",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Japanese Prime Minister Sanae Takaichi defended rarely leaving her official residence on weekends, saying her WFH setup eases the burden on staff and joking she felt \"a little lonely\" after they poisoned the cockroaches sharing her space."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI & Tech",
+      "bullets": [
+       {
+        "h": "Hugging Face approached for $13B acquisition",
+        "t": "The AI platform, recently in the news after getting hacked by rogue OpenAI agents, has reportedly been approached about a takeover at a $13 billion valuation."
+       },
+       {
+        "h": "Gen Z embraces slow-tech carrier pigeon apps",
+        "t": "Battling screen fatigue in the year of \"friction-maxxing,\" users are flocking to virtual-animal messaging apps launched in April: Roost hit 650,000 downloads (offering 1,000 animals, including a 1 mph snail) and Carrier Pidge topped 75,000 users with 110 mph pigeons that carry a 0.2% risk of getting lost."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "US launches \"Operation Economic Outcast\" against Iran",
+        "t": "Treasury Secretary Scott Bessent threatened secondary sanctions on countries enabling Iran's illicit trade in oil, crypto, gold, tech, and shipping while immediately sanctioning 60 entities, individuals, and vessels. Enforcement against China (which bought 80% of Iran's pre-war oil) remains a key test ahead of Xi Jinping's US visit next month."
+       },
+       {
+        "h": "Trump threatens 50% tariffs on Canadian autos",
+        "t": "President Trump warned he could raise tariffs to 50% on Canadian cars, trucks, auto parts, and steel starting Jan 1. Ontario Premier Doug Ford countered that he could cut off US access to Ontario's electricity and critical minerals."
+       }
+      ]
+     },
+     {
+      "icon": "📊",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "Global ocean temperatures hit an all-time high",
+        "t": "Europe's Copernicus climate service recorded ocean temperatures reaching 21.1 degrees Celsius (70 degrees Fahrenheit), breaking the March 2024 record amid climate change and a developing El Nino."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Bitcoin surges 22% toward $80,000",
+        "t": "After sliding from its $126,000 October peak, bitcoin posted its biggest three-day rally since March 2023 following Treasury's bond-buyback push. Ray Dalio urged investors to hedge US debt with bitcoin and gold in the \"debasement trade,\" while the Senate eyes the stalled Clarity Act."
+       }
+      ]
+     },
+     {
+      "icon": "⚖️",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Teen summer employment rebounds to 35.5%",
+        "t": "About 35.5% of US teens aged 16 to 19 worked at least part of the summer, per Pew Research Center, up from 33.8% last year and well above the 29.6% post-Great Recession trough, though still far below the late 1990s when roughly half of teens held summer jobs."
+       }
+      ]
+     },
+     {
+      "icon": "🏆",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "49ers owner Jed York pleads no contest",
+        "t": "San Francisco 49ers owner Jed York was arrested on suspicion of engaging in prostitution and pleaded no contest to two misdemeanor charges."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Media & Entertainment",
+      "bullets": [
+       {
+        "h": "California AG cancels Paramount settlement talks",
+        "t": "California AG Rob Bonta called off settlement discussions over the 12-state antitrust suit blocking Paramount's Warner Bros. Discovery merger, accusing Paramount of leaking details in bad faith (which Paramount denied)."
+       },
+       {
+        "h": "Washington Post ordered to rehire Karen Attiah",
+        "t": "An arbitrator ruled the paper's firing of opinion writer Karen Attiah over Bluesky posts was \"absolutely disproportional\" and ordered her reinstated with full back pay and benefits."
+       }
+      ]
+     },
+     {
+      "icon": "🏠",
+      "name": "Real Estate",
+      "bullets": [
+       {
+        "h": "Redfin settles Zillow rental-listings suit",
+        "t": "Redfin will resume its rental advertising business within six months to settle an FTC and multistate antitrust lawsuit accusing Zillow of paying Redfin $100 million to stop competing."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "asphyxiation",
+        "t": "Deprivation of oxygen that can result in unconsciousness and often death."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-26",
+    "label": "Issue of Aug 26",
+    "weekday": "Wed",
+    "top": "Apple unveils AI-powered Macs, Canada fires back with 50% tariffs, and Coca-Cola beats the Mag 7",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Happy National Dog Day: the team's top five dogs were Air Bud, hot, downward-facing, Snoopy, and Snoop, with Marmaduke finishing dead last."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI & Tech",
+      "bullets": [
+       {
+        "h": "Apple upgrades Mac Mini and Mac Studio for local AI",
+        "t": "Riding a wave of developers running local AI agents like OpenClaw, Apple previewed an M6 Mac Mini (starting at $899; 20% faster than M5, 40% faster than M4) and an M5 Max Mac Studio (starting at $2,499, scaling past $15,000 maxed out). Prices rose $100 to $200 due to memory costs after months of depleted stock."
+       },
+       {
+        "h": "Fitbit founders unveil Luffu Link AI eldercare wearable",
+        "t": "Co-founder James Park's screen-free $300 wristband ($250 preorder; $19/month app; shipping 2027) tracks steps, sleep, and heart rate, uses AI to analyze voice notes on symptoms and meds, and connects over cellular so aging parents can message caregivers."
+       },
+       {
+        "h": "Uber launches teen ride livestreams",
+        "t": "Uber rolled out a new feature letting parents view a live video stream of their teenagers' rides."
+       }
+      ]
+     },
+     {
+      "icon": "🏆",
+      "name": "Sports & Stats",
+      "bullets": [
+       {
+        "h": "At least 1 in 4 NFL players develop CTE",
+        "t": "A new study published in the British Medical Journal found that at least 25% of NFL players develop chronic traumatic encephalopathy."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Coca-Cola outperforms every Mag 7 stock",
+        "t": "While the Mag 7 index is up just 3% in 2026, Coca-Cola shares have surged 31% to an all-time high, fueled by 6% organic revenue growth, World Cup demand, low-calorie and energy drinks, and CEO Henrique Braun's budget-friendly mini cans. Rival PepsiCo is roughly flat."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Canada hits back with up to 50% retaliatory tariffs",
+        "t": "Matching US duties dollar for dollar, Canada set 15%, 25%, and 50% tariffs starting after Labor Day on $20 billion in US exports across 700 products, from motorcycles and chainsaws to cheese and frozen octopus. Trump floated renaming Lake Ontario \"Lake America,\" though both sides signaled willingness to talk."
+       },
+       {
+        "h": "CIA Director Ratcliffe makes secret Moscow trip",
+        "t": "CIA Director John Ratcliffe flew to Moscow for secret diplomatic meetings, according to CBS News."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Druckenmiller blasts protégé Bessent (using AI)",
+        "t": "Billionaire investor Stanley Druckenmiller criticized Treasury Secretary Scott Bessent's $4 billion bond buyback in a Wall Street Journal op-ed as \"price management,\" then admitted he used AI to write the piece."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Dolly Parton dies at 80",
+        "t": "The 11-time Grammy winner and \"Queen of Country\" died after a six-decade career spanning 100 million+ records sold, \"9 to 5,\" \"Jolene,\" Dollywood, and her children's literacy philanthropy."
+       },
+       {
+        "h": "How to Lose a Guy in 10 Days gets a sequel",
+        "t": "Original star Kate Hudson is set to produce a follow-up to the 2003 romantic comedy."
+       }
+      ]
+     },
+     {
+      "icon": "🩺",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "Pennsylvania reports first US measles deaths of 2026",
+        "t": "Two unvaccinated Lancaster County residents died amid the worst US measles outbreak since 1991, with 2,777 cases recorded this year compared with 2,289 last year."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "KFC China unveils an Oreo chicken burger",
+        "t": "The chain debuted an Oreo chicken burger in China, which is exactly what it sounds like."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "effervescing",
+        "t": "Producing small bubbles of gas; fizzing."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-27",
+    "label": "Issue of Aug 27",
+    "weekday": "Thu",
+    "top": "Meta settles child safety suit for up to $18B, Nvidia predicts 70% FY28 growth, and Bill Gates sounds the AI alarm",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Thousands packed Buñol, Spain for the annual tomato-flinging festival (dating back to 1945), tossing 165 tons of pre-squashed tomatoes whose citric acid actually leaves the town cleaner afterward."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI & Tech",
+      "bullets": [
+       {
+        "h": "Nvidia predicts 70% revenue growth in fiscal 2028",
+        "t": "After smashing Q2 estimates with $96.22 billion in revenue, Nvidia shares rose 4.71% after hours when CFO Colette Kress projected roughly 70% revenue growth in fiscal 2028 (versus analysts' 45% forecast), adding that demand is even stronger than supply allows."
+       },
+       {
+        "h": "Meta settles child mental health lawsuit for up to $18B",
+        "t": "Meta will pay 47 states $12.7 billion over 10 years, plus another $5.3 billion if TikTok and YouTube match the payment and safeguards, eliminating a $1.4 trillion trial risk. Teen changes include a 2-hour daily cap for ages 13 to 17, midnight to 6am night mode, 8am to 3pm school mode, and hidden likes by default."
+       },
+       {
+        "h": "Bill Gates warns \"there is no plan\" for the AI transition",
+        "t": "In a nearly 6,000-word essay, Gates warned AI and robotics threaten blue- and white-collar jobs faster than past tech shifts and flagged deepfakes, chatbot sycophancy, cyberattacks, and bioterrorism. He urged taxes on AI tokens and bots, human-reserved jobs, and US-China regulation."
+       },
+       {
+        "h": "Chinese hackers breach top US agencies",
+        "t": "US officials said Chinese hackers breached the Department of Justice, the Federal Reserve, the Senate, and NASA."
+       }
+      ]
+     },
+     {
+      "icon": "🌐",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "Good Good Golf x Callaway ad sparks uproar",
+        "t": "After a promo video showed a Good Good co-founder tackling a former Division I women's golfer over a new driver, both brands pulled the ad and apologized. Golf Channel postponed Good Good's reality show premiere, Dick's and Golf Galaxy shelved its gear, and the PGA Tour called its upcoming event sponsorship a \"fluid situation.\""
+       }
+      ]
+     },
+     {
+      "icon": "🏆",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "LIV Golf lays off most of its staff",
+        "t": "The struggling PGA Tour rival cut most of its workforce after flailing since losing its Saudi backing."
+       }
+      ]
+     },
+     {
+      "icon": "📊",
+      "name": "Stats & Real Estate",
+      "bullets": [
+       {
+        "h": "Retirees flock to Delaware",
+        "t": "Delaware's 65+ population jumped 23% since 2020 (the fastest growth of any state), lured by beaches, no sales tax, no state tax on Social Security, and low property taxes. Sussex County added 40,000+ residents and 100+ new restaurants, straining roads, housing, and healthcare as its 80+ crowd is projected to double by 2040."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Himalayan flash floods kill 160+ in Nepal and China",
+        "t": "Flash floods and mudslides, likely triggered by a Himalayan glacier ice avalanche, swept through the Nepal-China border, leaving at least 160 dead and hundreds missing."
+       },
+       {
+        "h": "Strait of Hormuz mixed signals",
+        "t": "Iran said it agreed to revenue-sharing terms with Oman to administer the waterway while blaming the US for blocking the deal, though President Trump later said ships were already moving through."
+       }
+      ]
+     },
+     {
+      "icon": "🩺",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "FDA approves groundbreaking pancreatic cancer pill",
+        "t": "Revolution Medicines' daily pill Rasonque ($39,800/month, expected to be covered by insurance) targets a key genetic mutation and nearly doubled survival time versus standard chemo in trials for metastatic patients."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Tim Curry dies at 80",
+        "t": "The acclaimed actor known for The Rocky Horror Picture Show, Clue, and Muppet Treasure Island passed away."
+       },
+       {
+        "h": "Rupert Grint returns as Ron Weasley on Broadway",
+        "t": "Grint will reprise his Harry Potter role in Broadway's Harry Potter and the Cursed Child."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "sycophancy",
+        "t": "Obsequious flattery."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-038",
   "title": "Drop #38: Aug 22 to 24, 2026",
   "start": "2026-08-22",
