@@ -1,5 +1,318 @@
 [
  {
+  "id": "drop-040",
+  "title": "Drop #40: Aug 28 to 30, 2026",
+  "start": "2026-08-28",
+  "end": "2026-08-30",
+  "month": "2026-08",
+  "intro": "Three days, boiled down. Nvidia entered talks to buy Hugging Face for over $13 billion, Fed Chair Kevin Warsh hinted at a September rate hike at Jackson Hole, a judge struck down the Anthropic blacklist, Stripe and Advent walked away from a $50 billion PayPal bid, and Football Sunday kicked off with global NFL expansion, Netflix's five-game deal, high-tech helmets, and fantasy football's 1962 origin story.",
+  "audio": {
+   "podcast": "audio/drop-040-podcast.mp3",
+   "podcast_seconds": 649
+  },
+  "issues": [
+   {
+    "id": "2026-08-28",
+    "label": "Issue of Aug 28",
+    "weekday": "Fri",
+    "top": "Nvidia eyes $13B+ Hugging Face deal, judge overturns Anthropic blacklist, and Beijing hosts sprinting robots",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "One of the last Summer Fridays of the year calls for finishing the summer bucket list: go mini golfing, sink a hole-in-one, get accused of cheating, uncover widespread corruption, and bring down a mini golf empire."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI & Tech",
+      "bullets": [
+       {
+        "h": "Nvidia in talks to acquire Hugging Face for $13B+",
+        "t": "Fresh off blockbuster earnings, Nvidia is reportedly negotiating to buy the AI model and dataset hub for more than $13 billion, per Business Insider. Owning the \"GitHub of machine learning\" would give Nvidia direct access to millions of developers and a massive funnel to its chips."
+       },
+       {
+        "h": "Judge rules Anthropic blacklist illegal",
+        "t": "A federal judge struck down the Trump administration's blacklisting of AI lab Anthropic, ruling the move violated the First Amendment."
+       },
+       {
+        "h": "The Weather Company teams up with Kalshi",
+        "t": "The Weather Company is partnering with prediction market Kalshi to embed real-time weather probabilities directly into its website and app."
+       }
+      ]
+     },
+     {
+      "icon": "🏟️",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "Humanoid robots outrun Usain Bolt in Beijing",
+        "t": "At the second annual World Humanoid Robot Games in Beijing, two androids ran the 100-meter dash faster than Usain Bolt and another set a jumping record. Startup AGIBOT won the most medals in its debut, while practical events tested bed-making and laundry-folding. Stanford's Karen Liu noted high-dexterity chores like hammering a nail remain out of reach."
+       }
+      ]
+     },
+     {
+      "icon": "🏆",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "UEFA readies criminal complaint against FIFA's Infantino",
+        "t": "European soccer's governing body is reportedly preparing criminal filings in Switzerland over FIFA president Gianni Infantino's failed $20 billion World Cup stake sale, seeking documents from anchor investor Thrive Capital over an allegedly off-market deal."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "All eyes on Fed Chair Kevin Warsh's Jackson Hole debut",
+        "t": "Confirmed in May, the tight-lipped Fed chair abandoned forward guidance and floated fewer policy meetings. Ahead of his Wyoming keynote, Cleveland Fed President Beth Hammack urged raising rates now, after joining three voting dissents in July pushing for a quarter-point hike from 3.5% to 3.75%."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Trump signs order renaming Lake Ontario to \"Lake America\"",
+        "t": "Amid collapsing US-Canada trade talks and dueling 50% tariffs, President Trump signed an executive order renaming Lake Ontario for official US government use only, and suggested he could rename the Atlantic or Pacific Ocean next."
+       },
+       {
+        "h": "Nepal and Tibet flood toll climbs to 390",
+        "t": "Catastrophic floods in Nepal and Tibet killed at least 390 people by Friday, with more than 1,400 still missing."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Media & Entertainment",
+      "bullets": [
+       {
+        "h": "Six Flags X2 roller coaster linked to brain injuries",
+        "t": "Six Flags Magic Mountain's X2 coaster has been closed since July after two women fell into comas with brain hemorrhages, per CNN. Court and medical records tie the ride to deaths in 2010 and 2022 (whose family settled Wednesday) plus over a dozen serious injuries in 20+ years."
+       },
+       {
+        "h": "The Sandlot cast reunites for Dugout Dads",
+        "t": "The cast of the beloved baseball classic is getting back together for a new comedy series called Dugout Dads."
+       }
+      ]
+     },
+     {
+      "icon": "🥃",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Pernod Ricard warns of softer US alcohol demand",
+        "t": "The maker of Jameson whiskey reported weakening sales as Americans' enthusiasm for booze continues to cool."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "annals",
+        "t": "Historical records or chronicles of events."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-29",
+    "label": "Issue of Aug 29",
+    "weekday": "Sat",
+    "top": "Warsh signals possible rate hike, Stripe drops $50B+ PayPal bid, and Mounjaro wins heart approval",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "The AC is still blasting and the leaves haven't turned, yet the Starbucks Pumpkin Spice Latte is officially back, ready to sip alongside Halloween decor that has already been on convenience store shelves for weeks."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Warsh hints interest rates could climb in September",
+        "t": "In his Jackson Hole keynote, Fed Chair Kevin Warsh warned the Fed has \"work to do\" if inflation stays above 2%, saying policy should prioritize inflation over a stable job market. September rate-hike odds jumped from 35% to 58% and the 2-year Treasury yield rose from 4.24% to 4.36%."
+       },
+       {
+        "h": "Stripe and Advent drop $50B+ PayPal takeover bid",
+        "t": "Payment giant Stripe and private equity firm Advent walked away from talks to acquire PayPal in what would have been the largest fintech buyout ever, after PayPal sought a higher price following a solid second quarter."
+       }
+      ]
+     },
+     {
+      "icon": "🏥",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "FDA approves Mounjaro to reduce heart attack and stroke risk",
+        "t": "Eli Lilly's blockbuster GLP-1 medication won FDA clearance to lower cardiovascular event risk in adults with Type 2 diabetes, matching rivals Ozempic and Wegovy."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Trump announces US deal for 65B+ barrels of Venezuelan oil",
+        "t": "President Trump said on Truth Social that a private-business partnership gives the US majority control of more than 65 billion barrels of Venezuelan oil reserves at no cost to taxpayers, potentially doubling US reserves amid Iran war disruptions, though analysts warn political shifts could derail it."
+       },
+       {
+        "h": "Nepal-Tibet flood toll surpasses 500; Norway crowns new king",
+        "t": "Rescue workers recovered more than 500 bodies in Nepal and Tibet with over 2,000 still missing. Separately, Norway's King Harald V died at 89, succeeded by King Haakon VIII, and the US Treasury sanctioned an Egyptian bank's UAE branch over Iran ties."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Media & Entertainment",
+      "bullets": [
+       {
+        "h": "Coyote vs. Acme escapes the vault and hits theaters",
+        "t": "Shelved by Warner Bros. Discovery in 2023 as a $115 million tax writeoff despite costing $70 million and earning rave early reviews, the film was rescued by Ketchup Entertainment for $50 million. Backed by meta marketing, it pulled $1.7 million in previews and is tracking for a $15 million opening weekend."
+       },
+       {
+        "h": "Apple TV raises subscription prices",
+        "t": "Apple hiked Apple TV pricing ahead of the next season of Severance."
+       }
+      ]
+     },
+     {
+      "icon": "💡",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Dachshunds surge in global popularity",
+        "t": "Their compact size has made dachshunds one of the world's favorite urban dog breeds."
+       },
+       {
+        "h": "Italy's Tiramisu World Cup wants 130 amateur judges",
+        "t": "Taste-testers from anywhere can apply to judge the competition, though travel, lodging, and Lactaid pills are on you."
+       },
+       {
+        "h": "Teletubbies owner buys kids' AI character startup",
+        "t": "The franchise's parent company acquired an AI startup building interactive children's characters."
+       },
+       {
+        "h": "General Mills swaps out artificial cereal dyes",
+        "t": "Lucky Charms, Trix, and other General Mills cereals now use fruit-, vegetable-, and spice-based colors."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "symposium",
+        "t": "A formal meeting at which several specialists deliver short addresses on a topic or on related topics."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-08-30",
+    "label": "Issue of Aug 30",
+    "weekday": "Sun",
+    "top": "Sunday Theme (Full Time): Football special on global NFL expansion, Netflix's 5-game deal, high-tech helmets, and fantasy origins",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "September brings back-to-school, pumpkin spice lattes, and losing fantasy football by a single point on a Derrick Henry fumble. The 2026 NFL season kicks off Sept. 9 with a Seahawks vs. Patriots Super Bowl rematch."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Sports: NFL Goes Global",
+      "bullets": [
+       {
+        "h": "Record 9 international games as Goodell eyes an overseas franchise",
+        "t": "Commissioner Roger Goodell told German media he has \"no doubt\" the league will eventually place a team abroad. This season features a record nine international games across four continents (up from two in 2021), adding Paris and Rio de Janeiro."
+       },
+       {
+        "h": "Top contenders vs. real hurdles",
+        "t": "Germany (100,000+ fans at two 2023 Frankfurt games; 1.87 million Super Bowl viewers, up from 1.55 million in 2025), London (potentially two teams), and Mexico (~40 million fans) lead the shortlist. Still, over half of players surveyed by The Athletic said they wouldn't sign abroad, and NFL Europe (1991 to 2007) lost $400 million."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media & Sports: Netflix's Football Push",
+      "bullets": [
+       {
+        "h": "Netflix expands to five NFL games this season",
+        "t": "Under a new four-year deal, Netflix jumps from two games (previously ~$75 million each) to five: two on Christmas Day, Rams vs. 49ers in Australia in September, Thanksgiving Eve, and one January matchup. The NFL gets young global viewers while Netflix courts live-event ad dollars alongside WWE Raw."
+       }
+      ]
+     },
+     {
+      "icon": "🔬",
+      "name": "Tech & Sports Safety: Building a Better Helmet",
+      "bullets": [
+       {
+        "h": "Distance and 3D-printed liners transform protection",
+        "t": "Patrick Mahomes's nearly $700 helmet sits high to create crumple-zone space, using 3D-printed collapsible liners that absorb more force than foam. Virginia Tech's Helmet Lab says the past 14 years brought more innovation than the prior 40, tightening its five-star cutoff from 0 to 10 projected concussive hits per season in 2011 to 0 to 1.86 today."
+       },
+       {
+        "h": "Concussions down 35%, but CTE risk persists",
+        "t": "A new study found at least one in four former NFL players developed CTE. League concussions have fallen 35% since 2017 (aided by mandatory practice helmet caps), though games still average 0.5 concussions."
+       }
+      ]
+     },
+     {
+      "icon": "📊",
+      "name": "Sports Business: College Realignment",
+      "bullets": [
+       {
+        "h": "TV money erases the map",
+        "t": "Cal and Stanford play in the Atlantic Coast Conference, Hawaii and Northern Illinois share the Mountain West, the Big 12 holds 16 schools, and the Big Ten has 18. After losing 10 schools in 2024, the Pac-12's annual TV rights collapsed from $381 million to $3 million, putting fresh pressure on the ACC."
+       }
+      ]
+     },
+     {
+      "icon": "📜",
+      "name": "Sports History: Fantasy Football's 1962 Birth",
+      "bullets": [
+       {
+        "h": "Born in Oakland with newspaper box scores",
+        "t": "In 1962, Raiders part-owner Bill \"Wink\" Winkenbach, publicist Bill Tunnell, and reporter Scotty Stirling wrote the first fantasy rules, drafting two kickers and two fullbacks with field goals equal to touchdowns. In 1963's inaugural GOPPPL draft, Oilers QB and kicker George Blanda went first overall."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "News You Can Use: Top Football Movies & Shows",
+      "bullets": [
+       {
+        "h": "From Friday Night Lights to Draft Day",
+        "t": "Essential gridiron watches include Friday Night Lights, Remember the Titans, The Blind Side, Rudy, Varsity Blues, ESPN's short-lived 2003 drama Playmakers (axed after one season under NFL pressure), and Draft Day."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-039",
   "title": "Drop #39: Aug 25 to 27, 2026",
   "start": "2026-08-25",
