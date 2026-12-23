@@ -1,5 +1,346 @@
 [
  {
+  "id": "drop-041",
+  "title": "Drop #41: Aug 31 to Sep 2, 2026",
+  "start": "2026-08-31",
+  "end": "2026-09-02",
+  "month": "2026-09",
+  "intro": "Three days, boiled down. John Ternus took the reins as Apple CEO ahead of a new AI Siri and foldable iPhone, OpenAI cut ties with Cursor after SpaceX acquired it, MapQuest surged to the top of the App Store by refusing to adopt Lake America, Dyson unveiled a $499 AI camera toothbrush, Lionel Messi retired from Argentina's national team, and a global bond selloff pushed G7 yields to their highest level since 2000.",
+  "audio": {
+   "podcast": "audio/drop-041-podcast.mp3",
+   "podcast_seconds": 638
+  },
+  "issues": [
+   {
+    "id": "2026-08-31",
+    "label": "Issue of Aug 31",
+    "weekday": "Mon",
+    "top": "OpenAI cuts ties with Cursor after SpaceX acquisition, Venezuela oil deal details emerge, and the NFL's first Navajo player",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "The last day of August brings the symbolic end of summer and the arrival of the \"-ber\" months, though three technical weeks remain for sunscreen in the eyes and scorching metal seat belt buckles."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "OpenAI cuts ties with Cursor after SpaceX buys it",
+        "t": "OpenAI is severing its relationship with coding agent Cursor and cutting off model access after Elon Musk's SpaceX acquired the startup. OpenAI said it could not be confident SpaceX would follow its terms of service, deepening the feud between Sam Altman and Musk, who replied \"I couldn't care less.\""
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Google Maps renames Lake Ontario to \"Lake America\" for US users",
+        "t": "Google Maps updated the label for users in the US on Sunday following President Trump's executive order."
+       }
+      ]
+     },
+     {
+      "icon": "🌟",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "Shiyazh Pete becomes the NFL's first Navajo Nation player to sign a contract",
+        "t": "Undrafted 6-foot-9, 309-pound offensive tackle Shiyazh Pete made history with the Dallas Cowboys, earning a standing ovation and a sea of Navajo Nation flags against the Arizona Cardinals before a widely praised locker room speech. Although Dallas waived him before final 53-man cuts, his agent expects he will continue developing elsewhere."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Curaçao wins second Little League World Series title",
+        "t": "Curaçao defeated US champion Henderson, Nevada to claim its second Little League World Series championship."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Details and backlash emerge over US-Venezuela oil deal",
+        "t": "President Trump's deal for majority control of 65+ billion barrels of Venezuelan oil puts the US stake inside a private firm led by Alejandro Betancourt with 100-year rights, second only to Saudi Aramco in proven corporate reserves. Acting President Delcy Rodríguez touted $209 billion in projected tax revenue, while Sen. Tim Kaine called it \"corruption at epic scale\" and analysts noted years of infrastructure rebuilds mean no quick relief at the pump."
+       },
+       {
+        "h": "Iceland votes against resuming EU membership talks",
+        "t": "In a narrow referendum, Icelandic voters rejected restarting EU accession talks over fears of losing control of their fishing industry, handing a setback to the EU's Arctic ambitions."
+       },
+       {
+        "h": "US strikes two rocket launchers on the Strait of Hormuz",
+        "t": "The Sunday strike marked the first publicly known US military action against Iran since July."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Aon nears $17 billion deal for insurance broker USI",
+        "t": "Global insurance giant Aon is reportedly close to acquiring brokerage USI for $17 billion, per the Wall Street Journal."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Starbucks pulls a powder ingredient after barista complaints",
+        "t": "Starbucks removed a powder ingredient from stores after baristas reported it was making them sick."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Enigmatic",
+        "t": "Mysterious, puzzling, or difficult to understand completely."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-01",
+    "label": "Issue of Sep 1",
+    "weekday": "Tue",
+    "top": "John Ternus takes over as Apple CEO, MapQuest tops the App Store over Lake Ontario, and Lionel Messi retires from Argentina",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Welcome to September, the month when everyone stops complaining about the humidity and starts complaining about their fantasy football injuries."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "John Ternus takes over from Tim Cook as Apple CEO",
+        "t": "Hardware chief John Ternus, 51, assumes the top job facing three big hurdles: catching up in AI with a revamped Siri due in two weeks, stemming a talent exodus of hundreds of ex-Apple staff to OpenAI, and navigating AI-driven memory chip shortages. Tim Cook leaves with shares up 2,000% and annual iPhone sales jumping from 72 million in 2011 to an estimated 255 million this year, staying on as executive chairman while Ternus debuts a foldable iPhone next Wednesday."
+       },
+       {
+        "h": "MapQuest rockets to #1 US navigation app after refusing \"Lake America\"",
+        "t": "After posting \"We're not changing it\" on X and racking up over 100,000 likes, MapQuest jumped to #1 in US iOS Navigation, #8 overall in the US, and #2 in Canada, with downloads surging 128% day-over-day from Aug 26 to 30 per Sensor Tower."
+       },
+       {
+        "h": "FTC and 22 states sue Amazon over sponsored ad prices",
+        "t": "A Seattle federal lawsuit accuses Amazon of secretly overcharging advertisers for sponsored listings and passing costs to shoppers. Amazon denied the claims, which follow last year's $2.5 billion Prime settlement and precede next year's monopoly trial."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Lionel Messi retires from Argentina's national team",
+        "t": "Soccer legend Lionel Messi announced his international retirement after nearly two decades and six World Cups with Argentina."
+       }
+      ]
+     },
+     {
+      "icon": "🔢",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "US colleges brace for a 13% enrollment drop over 15 years",
+        "t": "With the US 18-year-old population having peaked last year, at least 10 small colleges have closed or announced 2027 closures, endowment draws rose to 4.9% in 2025 (from 4.2% in 2016), and Syracuse faces a 1.5% budget deficit after international enrollment fell 50% last year, even as Ivies and Southern state schools stay strong."
+       }
+      ]
+     },
+     {
+      "icon": "⚖️",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Outlook drives personal growth while single",
+        "t": "Three recent studies on \"singlehood self-expansion potential\" found that single people who view solo life as an opportunity are far more likely to try new restaurants, hike, play sports, and meet people, with up to 82% bringing friends or family along."
+       }
+      ]
+     },
+     {
+      "icon": "🩺",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "Eli Lilly to acquire Merida Biosciences for up to $2.875B",
+        "t": "Fueled by its GLP-1 windfall, Eli Lilly agreed to buy Merida Biosciences in its latest biotech acquisition."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Kalshi issues first lifetime ban to George Santos",
+        "t": "Prediction market Kalshi permanently banned former Rep. George Santos for insider trading."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Duane \"Keffe D\" Davis convicted in 1996 murder of Tupac Shakur",
+        "t": "A Nevada jury found Davis, 63, guilty of murder with a deadly weapon, marking the first conviction in the 30-year-old case after his 2019 memoir and interviews; he plans to appeal and faces life in prison."
+       },
+       {
+        "h": "Met cancels 2027 John Galliano Gala exhibit after backlash",
+        "t": "The Metropolitan Museum scrapped its planned May 2027 Costume Institute exhibition following criticism from donors, politicians, and the Jewish community over Galliano's 2011 antisemitic and anti-Asian remarks."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Obsolescence",
+        "t": "The process of becoming outdated."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-02",
+    "label": "Issue of Sep 2",
+    "weekday": "Wed",
+    "top": "Global bond selloff hits 2000-era highs, Dyson launches a $499 AI camera toothbrush, and Fervo Energy surges on a Google deal",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "September 1 officially began the late 2020s per Encyclopædia Britannica; turns out hindsight really is 2020."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Dyson unveils $499 CameraJet AI toothbrush",
+        "t": "Dyson's new electric toothbrush packs an endoscopic camera that spots plaque and shoots refillable mouthwash between teeth while streaming a live POV to the MyDyson app (footage is not stored). It requires non-foaming toothpaste (~$11 for 2.5oz), and James Dyson said he will pull the plug if it flops like Dyson's EV or air-purifying headphones."
+       },
+       {
+        "h": "Sonos unveils new audio lineup with AI push",
+        "t": "Sonos debuted new headphones, an upgraded soundbar, and a broader push into AI, per Bloomberg."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Apple Maps joins Google Maps in adopting \"Lake America\"",
+        "t": "Apple Maps updated its US label for Lake Ontario to \"Lake America\" following President Trump's executive order."
+       },
+       {
+        "h": "Starman Optical acquires GoPro for $285 million",
+        "t": "Action-camera maker GoPro was bought by Starman Optical for $285 million after years of declining sales."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Fervo Energy jumps 28.4% on record Google geothermal deal",
+        "t": "Bill Gates-backed Fervo Energy signed the world's largest geothermal contract, supplying 400 megawatts of clean electricity (enough for up to 400,000 homes) from its $2 billion Utah Cape Station project to a Google data center starting in 2028, with an option for 600 more megawatts by 2030. Shares had been down over 50% since its May IPO."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Rams owner Stan Kroenke is buying MLB's Los Angeles Angels",
+        "t": "Los Angeles Rams owner Stan Kroenke agreed to purchase the Angels from longtime owner Arte Moreno."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Global bond selloff pushes G7 yields to highest since 2000",
+        "t": "Debt fears, sticky inflation, and a nearly 6% jump in oil prices drove UK 30-year yields to 1998 highs, pushed Japan's 10-year yield past 3% for the first time since 1996, and nearly doubled market odds of a Fed rate hike at the next meeting to almost 70% as G20 finance ministers met in Asheville, NC."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "US launches fresh airstrikes on Iran near Strait of Hormuz",
+        "t": "Following Iranian attacks on commercial vessels, US airstrikes broke a month-long lull six months into the conflict, with more than 50,000 US troops now stationed in the Middle East."
+       },
+       {
+        "h": "Canadian PM Mark Carney tells US to \"stop doing memes\"",
+        "t": "Carney said Canada is ready to resume stalled trade talks once US officials stop posting memes mocking Canada's military and \"start being serious\" amid the 50% tariff standoff."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "MrBeast and James Patterson's book faces sluggish presales",
+        "t": "Semafor reported that The Most Dangerous Games is tracking in the four digits for presales (a figure disputed by a source to IGN), prompting MrBeast to dangle a $1 million sweepstakes for physical-copy buyers."
+       },
+       {
+        "h": "Trump backs bipartisan federal Hollywood tax incentive",
+        "t": "President Trump and Sen. Adam Schiff aligned behind federal tax incentives for US film and TV shoots after roughly 73,000 US industry jobs were lost since 2022, per Variety."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Gangbusters",
+        "t": "Outstandingly excellent or successful."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-040",
   "title": "Drop #40: Aug 28 to 30, 2026",
   "start": "2026-08-28",
