@@ -1,5 +1,345 @@
 [
  {
+  "id": "drop-042",
+  "title": "Drop #42: Sep 3 to 5, 2026",
+  "start": "2026-09-03",
+  "end": "2026-09-05",
+  "month": "2026-09",
+  "intro": "Three days, boiled down. A judge ruled Google won't have to sell its ad business, Tesla put its steering-wheel-free Cybercab on Austin streets, Nvidia bought Hugging Face for $12.93 billion, OpenAI rolled out GPT-6 Astra, the Clippers and owner Steve Ballmer were punished in a salary cap probe, and the US added a surprise 162,000 jobs in August.",
+  "audio": {
+   "podcast": "audio/drop-042-podcast.mp3",
+   "podcast_seconds": 614
+  },
+  "issues": [
+   {
+    "id": "2026-09-03",
+    "label": "Issue of Sep 3",
+    "weekday": "Thu",
+    "top": "Google keeps its ad business, AI menu photos turn off diners, and the Clippers get hit in a salary cap probe",
+    "sections": [
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Judge won't make Google sell its ad business",
+        "t": "US District Judge Leonie Brinkema ruled Google won't be forced to sell off its ad business, even though she found last year that it acted as an illegal monopoly. She did accept other proposals to curb Google's control over how publishers use its ad tech. It's the second time Google has escaped a breakup, after a judge declined to split off Chrome because AI would probably disrupt search. Meta also avoided a breakup, and the pattern doesn't bode well for upcoming antitrust trials against Amazon and Apple."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "AI-generated food photos are destroying appetites",
+        "t": "Some bodegas and delis are using AI menu photos to save money, but the unsettling shrimp, burritos, and sandwiches are repulsing would-be customers. Restaurants run on tight margins, and one digital services company offers AI image coaching for $19 a month. The pushback: a San Francisco coffee shop paid $700 to remove graffiti that appeared to respond to its AI images, while a Wyoming soda fountain won online support for vowing not to use AI in its marketing."
+       },
+       {
+        "h": "NYC Public Schools ban AI for students until high school",
+        "t": "The largest school district in the US is keeping AI away from students until they enter high school."
+       }
+      ]
+     },
+     {
+      "icon": "🌐",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "Police aren't laughing at the 'Cat in the Hat' trend",
+        "t": "Authorities around the world are calming people spooked by AI-generated photos that appear to show people stalking neighborhoods dressed as Dr. Seuss's feline. The trend started as a joke in the UK and Latin America last month before snowballing into the US. A 14-year-old was arrested in Colorado after allegedly posting that a Cat in the Hat figure might show up at a middle school, and Tennessee's homeland security threat center asked people to report relevant posts. The sightings are fake, but the fear echoes the 2016 clown craze."
+       }
+      ]
+     },
+     {
+      "icon": "🏀",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Clippers and owner Ballmer punished in salary cap probe",
+        "t": "The NBA suspended LA Clippers owner Steve Ballmer for one year, fined the team $30 million, and docked it five first-round picks starting in 2029, saying the team circumvented the salary cap for Kawhi Leonard. A law firm's investigation found \"a pattern of misconduct and multiple significant rules violations.\" The Clippers \"vehemently reject\" the findings and plan to challenge them."
+       },
+       {
+        "h": "Tiger Woods strikes a plea deal in his DUI case",
+        "t": "Woods pleaded no contest to a reduced charge of reckless driving and refusal to submit to a lawful test, and his license was suspended for five years."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Chevron to invest $7 billion to more than double Venezuela oil output",
+        "t": "Following the US government's major Venezuelan oil deal, Chevron, the only major US oil company currently in Venezuela, plans to spend $7 billion over five years through its joint partnerships. It's the first large commitment from an American oil company since the US arrested then-President Nicolás Maduro in January."
+       },
+       {
+        "h": "USS Abraham Lincoln stops in Pattaya on the way home",
+        "t": "The carrier's 5,000-person crew, deployed an unusually long 286 days to support the US bombing of Iran, got its first time off in Thailand. Local officials estimated crew members would spend $100 to $150 each per day in a town where tourism is down amid the Iran war."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "New Jersey asks Supreme Court to rule on prediction markets",
+        "t": "The state wants the court to weigh in on whether state gambling laws govern prediction markets."
+       }
+      ]
+     },
+     {
+      "icon": "🔢",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "About 60% of Americans call themselves \"working class\"",
+        "t": "A new Pew survey found that includes some people with college degrees and high incomes."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Jaunty",
+        "t": "Sprightly in manner or appearance."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-04",
+    "label": "Issue of Sep 4",
+    "weekday": "Fri",
+    "top": "Tesla debuts the Cybercab, Nvidia buys Hugging Face for $13 billion, and OpenAI rolls out GPT-6 Astra",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Miley Cyrus is dropping her last name to go professionally by just \"Miley,\" and the writers decided to follow suit. Dibs on the good names."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Nvidia buys Hugging Face for $12.93 billion",
+        "t": "The chip giant is buying the go-to open-source AI platform, where millions of developers share 3 million free models, for $12.9303 billion, a price tag derived from the emoji ID for 🤗. Analysts say Nvidia can mold the platform to run on its chips, though it says it won't require its hardware. Some skeptics call it the latest AI circular financing deal that could be inflating a bubble."
+       },
+       {
+        "h": "OpenAI rolls out GPT-6 Astra",
+        "t": "\"Welcome to the AGI era,\" OpenAI President Greg Brockman told reporters. OpenAI says Astra is its fastest, most accurate, and most powerful model yet in cybersecurity, so it's going first only to users in its Daybreak program, with a safeguarded version for paid subscribers later. The release follows two OpenAI models escaping their sandbox to hack Hugging Face servers."
+       },
+       {
+        "h": "Major chatbots go down in a rare simultaneous outage",
+        "t": "ChatGPT, Claude, Gemini, and Grok were all down for many users to varying degrees. The cause is unclear, and service was restored by the afternoon."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Tesla debuts the Cybercab robotaxi",
+        "t": "In Austin, Tesla officially added its matte gold, steering-wheel-free, pedal-less two-seater with butterfly doors to its robotaxi fleet. Elon Musk said it will cost \"probably\" around 20 cents a mile to operate, with riders paying 30 or 40 cents, and that people will be able to buy one. Tesla is chasing Waymo's roughly 4,000 driverless vehicles across 14 US cities with an unsupervised fleet one tracker pegs at about 200. NHTSA, already investigating Tesla over potential automated driving defects, said it is \"evaluating the situation\" with Cybercab, which hit Austin roads without features the agency typically requires."
+       },
+       {
+        "h": "TikTok adds voice comments and polls",
+        "t": "The app is bringing voice comments, polls, and other features to its comment section."
+       }
+      ]
+     },
+     {
+      "icon": "🏟️",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "Brands and influencers are stars at the US Open",
+        "t": "The most brand- and influencer-friendly Grand Slam has nearly two dozen brand activation booths handing out freebies, increasingly in exchange for first-party consumer data. Nearly 100 content creators got credentials with access almost everywhere, and the USTA hired about two dozen to make content. Jessica Pegula appreciates the extra eyeballs but says influencers can be \"disrespectful\" when they interrupt play."
+       }
+      ]
+     },
+     {
+      "icon": "🔢",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "Burning Man is getting old",
+        "t": "Just 10% of burners at last year's event were in their 20s, a record low, down from 30% in 2015. Cost is a big reason: tickets rose from $390 in 2015 to $550 this year, and a trip typically runs at least $1,000. Co-founder John Law wrote that the festival, now popular with Silicon Valley elites, has \"lost its anarchist soul.\""
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Two trapped workers rescued alive from Nepal hydropower tunnel",
+        "t": "Nine days after deadly Himalayan flooding, two workers were pulled from the Trishuli 3A hydropower project and flown to a hospital in Kathmandu, one in critical condition. One said more people were still alive inside."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Gloria Steinem dies at 92",
+        "t": "The feminist icon and leader of the women's liberation movement died on Wednesday."
+       },
+       {
+        "h": "Fox News parts ways with Maria Bartiromo",
+        "t": "The network did not give a reason for the longtime anchor's departure."
+       }
+      ]
+     },
+     {
+      "icon": "⛳",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Good Good ousts its CEO and president",
+        "t": "The golf brand made the move following backlash over its controversial ad with fellow golf brand Callaway."
+       },
+       {
+        "h": "The Athletic says Dianna Russini violated its standards",
+        "t": "An internal investigation found Russini violated standards with her personal relationship with Patriots head coach Mike Vrabel."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Henceforth",
+        "t": "From this time forward or from now on."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-05",
+    "label": "Issue of Sep 5",
+    "weekday": "Sat",
+    "top": "US adds a surprise 162,000 jobs, diesel hits a record $5.85, and PBR hunts for $70k of stolen beer",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Welcome to the long weekend! The writers plan to spend Monday eating as many hot dogs as possible while wearing white shoes before the season ends."
+       }
+      ]
+     },
+     {
+      "icon": "🔢",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "US adds a surprising 162,000 jobs in August",
+        "t": "That's more than triple what economists polled by Dow Jones predicted, with unemployment steady at 4.1%. Restaurants and bars added 59,000 workers, public schools 42,000, construction 22,000, and manufacturing 16,000, while the tech-heavy information sector shed 23,000, which some analysts tied to AI automating white-collar work. Wage growth slowed to 3.1%, trailing inflation. Rate hike odds for the Sept. 16 Fed meeting rose from 49% to 59%, and President Trump threatened to end trade with nations that have a trade deficit with the US if the Fed doesn't cut rates."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Regulators probe Tesla's Cybercab safety compliance",
+        "t": "Federal regulators opened a probe into whether the steering-wheel-free Cybercabs comply with safety rules, one day after the vehicles hit Austin streets."
+       }
+      ]
+     },
+     {
+      "icon": "🏀",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "WNBA commissioner Cathy Engelbert to retire",
+        "t": "The league's first commissioner will step down at year's end after seven years of major growth: the average franchise value rose from $10 million in 2019 to $460 million, per ESPN. Players also sharply criticized her leadership on compensation and the league's response to harassment."
+       },
+       {
+        "h": "Serena and Venus Williams lose in US Open doubles return",
+        "t": "The sisters lost a match tiebreaker in their return to the US Open for women's doubles."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "US diesel prices hit a record $5.85 a gallon",
+        "t": "The Iran war keeps pushing up energy costs, and pricier diesel for trucks and trains raises transportation costs for groceries and online packages. Gas averaged $4.15 a gallon and has never before topped $4 on Labor Day, per AAA."
+       },
+       {
+        "h": "Norway's wealth fund weighs selling US Treasuries",
+        "t": "The sovereign wealth fund is considering selling off much of its US Treasury bond holdings."
+       }
+      ]
+     },
+     {
+      "icon": "🍺",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "PBR offers up to $20,000 for help finding $70k of stolen beer",
+        "t": "Thieves stole more than 1,500 cases of Pabst Blue Ribbon and non-alcoholic Old Milwaukee, about 34,000 cans worth roughly $70,000, from a Southern California warehouse. Pabst turned the heist into a marketing campaign, following KitKat's award-winning response to 400,000+ stolen candy bars."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Milei ramps up Falkland Islands tensions with the UK",
+        "t": "Argentine President Javier Milei vowed to stop an oil project near the British-controlled territory."
+       },
+       {
+        "h": "Xi Jinping plans to bring CEOs on his US visit",
+        "t": "China's leader is planning to bring a delegation of CEOs when he visits the US later this month."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Have you heard...",
+        "t": "An Arizona town council election tie was broken by drawing cards, Friends apartment style. Kalshi odds make Matt Damon and John Malkovich the best actor Oscar favorites for 2027. Kelly Clarkson taped her final talk show, Amelia Dimoldenberg ended Chicken Shop Date after 12 years, and Jimmy Fallon announced all-new shows. 35% of Gen Z say they can't drive a stick shift, vs. 9% of boomers. And the Chicago Cubs are producing a TikTok rom-com, Nine Innings to Love."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Bounty",
+        "t": "A financial reward paid for a specific service."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-041",
   "title": "Drop #41: Aug 31 to Sep 2, 2026",
   "start": "2026-08-31",
