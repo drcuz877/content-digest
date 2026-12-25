@@ -1,5 +1,300 @@
 [
  {
+  "id": "drop-043",
+  "title": "Drop #43: Sep 6 to 9, 2026",
+  "start": "2026-09-06",
+  "end": "2026-09-09",
+  "month": "2026-09",
+  "intro": "Three issues, boiled down (Sep 7 was Labor Day, no issue). A Youth Sports Sunday looked at how private equity turned kids' sports into a $40 billion industry, girls flag football's boom, and fancy new training facilities. Labor Day gas prices hit a record $4.15, the US-Canada trade war escalated with a threatened Bombardier ban, Apple prepared to debut a foldable iPhone, and Hollywood posted its biggest summer box office ever at $4.76 billion.",
+  "audio": {
+   "podcast": "audio/drop-043-podcast.mp3",
+   "podcast_seconds": 679
+  },
+  "issues": [
+   {
+    "id": "2026-09-06",
+    "label": "Issue of Sep 6",
+    "weekday": "Sun",
+    "top": "Sunday Theme (Full Time): Youth Sports, from private equity's $40 billion takeover to girls flag football and hobby horse championships",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Rev up the minivan and prep those orange slices, because it's time to talk youth sports: private equity's takeover, girls flag football, fancy facilities, and more. Whether you're a sports parent or just want to relive your glory years as a 12-year-old baseball player who was totally going to make it to the majors, there's something for everyone."
+       }
+      ]
+     },
+     {
+      "icon": "💸",
+      "name": "Sports Business: Has Youth Sports Lost the Plot?",
+      "bullets": [
+       {
+        "h": "Private equity turns kids' sports into a $40 billion industry",
+        "t": "When news broke that Kim Kardashian would produce a TV show about the parents of elite teen baseball players, the internet's reaction was: this is the last thing kids need. Over two decades, private equity has turned youth sports into an industrial complex that's cutthroat enough to cause a shortage of willing umpires and referees, and expensive enough to break the bank. One Florida parent who played rec sports for $80 a season as a kid now spends $8,000 a year on her 12-year-old son's club baseball. Family spending on youth sports jumped 46% from 2019 to 2024, making it a $40 billion-a-year industry, more than the combined annual revenue of the NFL and NBA, per the Aspen Institute. And 1 in 5 parents have limited or ended their kids' participation because of the cost, per a New York Life survey."
+       },
+       {
+        "h": "How did we get here?",
+        "t": "Budget cuts at parks and recreation departments after the 2008 financial crisis and again during the pandemic left gaps for investors to plug, and private equity has been snapping up teams, facilities, software, training camps, apparel, and media rights. Black Bear Sports Group, the largest US hockey rink owner-operator, charges up to $37 a month to stream kids' games and bars parents from livestreaming them. KKR-owned Varsity Brands grew from a $1.5 billion valuation in 2014 to $4.5 billion in 2024, the same year it settled anticompetitive allegations for $82.5 million. And Unrivaled Sports, from the owner of the NFL's Washington Commanders, wants to dominate youth flag football."
+       },
+       {
+        "h": "Pay-to-play pressure, and a possible 2028 issue",
+        "t": "PE-funded leagues promise to turn your kid into the next Cristiano Ronaldo or Paige Bueckers, but there's little evidence, and some studies suggest early sports specialization raises injury risk into adulthood. Still, parents increasingly feel they have no choice but to join pay-to-play leagues that start poaching players from community teams as early as kindergarten. Looking ahead, youth sports privatization could be a 2028 election issue: Connecticut Sen. Chris Murphy is pushing a bill to limit private equity's place in kids' sports."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Sports: Girls Flag Football",
+      "bullets": [
+       {
+        "h": "Girls flag football is on a remarkable run",
+        "t": "It's a hit. Not literally, since there's no tackling, but it's one of the fastest-growing sports in the US. About 102,000 high school girls played flag football last year, up from fewer than 16,000 four years earlier, and schools reporting participation rose from 2,736 last year to 3,990 this year, per the National Federation of State High School Associations. The number of girls ages 6 to 12 playing grew 283% between 2015 and 2024, per USA Football, and about 500,000 girls ages 6 to 17 play on organized teams."
+       },
+       {
+        "h": "Green flag: a gateway sport heading to the Olympics",
+        "t": "Flag football \"provides gender equality and builds girls' leadership skills,\" says Amanda Dinkel of the Atlanta Falcons, and 50% of the girls who decide to play had never played a sport before. The NFL estimates more than 20 million people play flag football in 100+ countries, and the sport makes its Olympic debut in Los Angeles in 2028."
+       }
+      ]
+     },
+     {
+      "icon": "⚾",
+      "name": "Sports: Betting on Little League",
+      "bullets": [
+       {
+        "h": "Yes, you can bet on Little League baseball games",
+        "t": "Wagering on games involving 12-year-olds is too taboo even for US sportsbooks and prediction markets Kalshi and Polymarket, but offshore sites like Panama-based BetOnline offer Little League World Series markets. BetOnline brand manager Dave Mason says there's \"massive demand,\" with the handle topping pro markets like the WNBA and golf during the two-week tournament. Little League International says, \"No one should be exploiting the success and failures of children.\" A $100 bet on Curaçao to win it all would have paid $1,500."
+       }
+      ]
+     },
+     {
+      "icon": "🏟️",
+      "name": "Sports: Fancy Facilities",
+      "bullets": [
+       {
+        "h": "The facilities are getting fancy",
+        "t": "Real estate developers are going all in on the youth sports boom with state-of-the-art training grounds that Rocky would envy. One facility owner told Bloomberg youth sports buildings are \"recession-proof,\" since parents chasing the dream of their kids going pro are among the last to cut back."
+       },
+       {
+        "h": "Where kids train like pros",
+        "t": "The Program NYC, a 12,500-square-foot Brooklyn basketball center for players 6 and up, offers a sauna, cold plunge, and air compression massage, with youth memberships at $500 a month and a \"basketball concierge\" Platinum Membership at $2,500 a month. Shoot360 has 50 locations worldwide with AI-enabled training and instant analytics. Travel baseball teams at Ballparks of America in Missouri play in replicas of famous MLB stadiums. The $125 million AdventHealth Sports Park in Kansas has an NHL-regulation rink and a hydrotherapy pool, and the $60 million, 18,000-seat Eagle Stadium in Allen, TX, has a jumbotron and a VIP luxury suite."
+       },
+       {
+        "h": "The upshot",
+        "t": "Athletics administrators told Bloomberg the pricey private facilities are sprouting up amid disinvestment from free public courts and fields, making sports participation less affordable."
+       }
+      ]
+     },
+     {
+      "icon": "🐴",
+      "name": "Sports: Hobby Horse Championships",
+      "bullets": [
+       {
+        "h": "The US hobby horse championships",
+        "t": "Last month, 400+ stick horse enthusiasts and 800+ spectators gathered at a Michigan sports complex, having outgrown last year's middle school gym. Hobby horsing is dominated by girls and young women and has grown fast in recent years. Finland has hosted championships since 2012, while the first US national competition was started in 2024 by four Midwest tweens. Classes mirror real equestrian events: jumping, dressage that blends choreography and gymnastics, and rodeo events like barrel racing, but on fake horses. The grand finale puissance has riders clear the highest jump possible, and the world record is 4'7\"."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-08",
+    "label": "Issue of Sep 8",
+    "weekday": "Tue",
+    "top": "Labor Day gas prices hit a record $4.15, Nathan Fielder drops a secret Elizabeth Holmes doc, and wealthy travelers embrace 'fallcations'",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Returning to work after Labor Day always hits like a ton of bricks. But as T.S. Eliot said, \"The darkness (realizing that summer is essentially over) declares the glory of the light (a four-day week).\""
+       }
+      ]
+     },
+     {
+      "icon": "⛽",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Labor Day gas prices have never been this high",
+        "t": "Gas averaged $4.15 a gallon over the holiday, per AAA, the first time it topped $4 on Labor Day. The previous holiday record was $3.82 in 2012, and prices were about 30% higher than a year earlier, driven by oil disruptions from the Iran war and the Russia-Ukraine war. Diesel hit a record $5.85 a gallon, and domestic flights to 10 popular US destinations cost about 20% more than last year. The EPA moved up the switch to cheaper winter gas blends to Sept. 1, which may bring some relief."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Far-right AfD party wins state election in Germany",
+        "t": "Alternative for Germany won a landslide in Saxony-Anhalt, giving it a chance to form the country's first far-right state government since the Nazi era, though mainstream parties have historically kept a firewall against it."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Nathan Fielder drops secret Elizabeth Holmes doc",
+        "t": "You Can See Everything, a nearly three-hour documentary by Nathan Fielder and Lance Oppenheim about the disgraced Theranos founder, premiered at Telluride and hits theaters in October. Filmed in secret in 2023, just 36 days before Holmes began her 11-year prison sentence, it follows Fielder trying to figure out whether Holmes was being manipulated or doing the manipulating. Reviewers say it's unlike anything they've seen, and Fielder admitted he's \"struggling to this day to understand exactly what I experienced.\""
+       },
+       {
+        "h": "Rob Reiner wins a posthumous Emmy",
+        "t": "Reiner won for his guest role on The Bear."
+       }
+      ]
+     },
+     {
+      "icon": "🍂",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Maybe the summer is for staying home",
+        "t": "Wealthy travelers, particularly Baby Boomers unburdened by school or work schedules, are pushing trips to the fall to avoid summer crowds and peak prices. Compared with last year, luxury travel bookings are up 77% in September, 54% in October, and 71% in November, per Virtuoso. But the industry is catching on: September hotel prices in Italy, France, and the Greek Isles already match summer rates."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "UBS wants junior bankers who can use AI",
+        "t": "UBS is requiring potential junior bankers to show proficiency with AI as a hiring requirement, the Financial Times reported."
+       }
+      ]
+     },
+     {
+      "icon": "📱",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Tim Cook to stay \"active\" as Apple's executive chairman",
+        "t": "Cook is expected to maintain an \"active\" role after handing the CEO title to John Ternus, Bloomberg reported."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Ceding",
+        "t": "Giving up, surrendering, or transferring control."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-09",
+    "label": "Issue of Sep 9",
+    "weekday": "Wed",
+    "top": "US-Canada trade war escalates with a Bombardier ban threat, Hollywood posts a record $4.76 billion summer, and thieves hit a French museum",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Are you ready for some football? The NFL is back tonight, and your fantasy team, \"Olave Garden,\" is looking dangerous. Nothing can go wrong this season."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Trump targets Canadian jetmaker amid trade war",
+        "t": "Canada instituted $20 billion in retaliatory tariffs on US steel, hockey sticks, appliances, and more, and the US responded with more tariffs, a move to ban imports of some rye whiskies and motorcycles, and a call from President Trump to ban sales of Bombardier planes. Bombardier noted its supply chain sources parts from roughly 2,800 US companies in 47 states. A preliminary deal announced Aug. 18 fell apart, and PM Mark Carney accused Trump of wanting Canada dependent on the US rather than a \"true economic partnership.\" Ontario's Doug Ford teased restricting electricity exports to border states, while Canada and the EU reportedly plan an economic and defense partnership."
+       },
+       {
+        "h": "Thieves pull off another heist at a French museum",
+        "t": "Two thieves carried four paintings out of Musée Renoir on the French Riviera but left with two: Madame Colonna Romano, worth about $2.3 million, and Jeune femme au puits, valued at $232,000. It's nearly a year since the Louvre lost $100 million in royal jewels. A survey found nearly half of French museums lacked video surveillance in 2024."
+       },
+       {
+        "h": "Hurricane Lowell batters Kauai",
+        "t": "The Category 2 storm damaged homes and knocked out power, making it the strongest to hit the main Hawaiian islands since 1992. The UK, France, and Canada also announced sanctions on Israeli settlements in the occupied West Bank, including a ban on importing goods from them."
+       }
+      ]
+     },
+     {
+      "icon": "📱",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Apple expected to debut foldable iPhone today",
+        "t": "At its annual product event, Apple will reportedly announce an iPhone that opens and closes like a book, its biggest redesign since 2007 and a huge moment for new CEO John Ternus. Foldables still make up a small share of the smartphone market, and Apple's version is expected to cost at least $2,000, about twice the iPhone 17 Pro."
+       },
+       {
+        "h": "Amazon inks major AI chip deal with Qualcomm",
+        "t": "Amazon has the option to acquire $4 billion of Qualcomm stock in exchange for custom chips to power its AI data centers, per SEC filings. It's a big win for Qualcomm as it tries to challenge Nvidia's dominance in data centers."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Report: Students who use AI do worse on exams",
+        "t": "Per the OECD's flagship education report, students who never use AI scored 509 on a science test, vs. 481 for those who use it very frequently, about a year and a half of education. Still, students who use AI once or twice a week often outperformed those who used it less."
+       },
+       {
+        "h": "OpenAI says it solved the Navier-Stokes math problem",
+        "t": "OpenAI says it solved the infamous Millennium Prize problem, though some academics believe the claim is misleading."
+       }
+      ]
+     },
+     {
+      "icon": "🍿",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "This was Hollywood's most lucrative summer",
+        "t": "The US domestic box office hit a record $4.76 billion from May through Labor Day, per Rentrak, up almost 30% from last year and just past 2013's $4.755 billion. Spider-Man: Brand New Day led with $923 million, followed by The Odyssey at $589 million, while indie horrors Obsession and Backrooms grossed $263 million and $197 million on tiny budgets. Adjusted for inflation, though, the summer was still down 17% from 2019."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Quantum stocks pop after US buys stakes",
+        "t": "The Commerce Department said it's giving D-Wave Quantum, Rigetti Computing, and Quantinuum $100 million each in exchange for minority stakes, and their shares jumped as much as 10%, 7%, and 7%. The government sees quantum computing as a national security priority for defense, cybersecurity, and drug discovery, though skeptics doubt the experimental tech can be commercialized. All three stocks are down for the year, by 32%, 29%, and 16%."
+       }
+      ]
+     },
+     {
+      "icon": "🍦",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Have you heard...",
+        "t": "Snoop Dogg is hiring an international ice cream taster who will be paid $10k a month. Polish those resumes."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "Absconded",
+        "t": "Departed secretly."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-042",
   "title": "Drop #42: Sep 3 to 5, 2026",
   "start": "2026-09-03",
