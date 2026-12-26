@@ -1,5 +1,354 @@
 [
  {
+  "id": "drop-044",
+  "title": "Drop #44: Sep 10 to 12, 2026",
+  "start": "2026-09-10",
+  "end": "2026-09-12",
+  "month": "2026-09",
+  "intro": "Three issues, boiled down. Apple unveiled its $2,000 foldable iPhone Duo, a departing Anthropic researcher sparked an AI safety firestorm while Sam Altman signaled openness to a slowdown, the NFL played its first regular-season game in Australia, oil topped $100 a barrel as Houthis seized a Red Sea island, and hot August inflation put a Fed rate hike on the table.",
+  "audio": {
+   "podcast": "audio/drop-044-podcast.mp3",
+   "podcast_seconds": 626
+  },
+  "issues": [
+   {
+    "id": "2026-09-10",
+    "label": "Issue of Sep 10",
+    "weekday": "Thu",
+    "top": "Apple debuts the $2,000 foldable iPhone Duo, an Anthropic researcher quits with a viral AI warning, and the NFL plays down under",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Pleasure to meet you: Sunday's special edition is all about hiring, and the editors asked readers for their most unexpected telltale signs of a great job interview or strong job performance."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Apple enters the foldable market with the iPhone Duo",
+        "t": "John Ternus took the Cupertino stage for his first keynote as Apple CEO and unveiled the folding iPhone Duo. Preorders open Oct. 16 starting at $2,000 (up to $3,000 with max storage). Passport-sized when folded and iPad-like when open, it enters a tiny market (~20M foldables shipped industry-wide last year, ~2% of smartphones, per Counterpoint). Morgan Stanley projects 6.5M Duos shipped in Apple's December quarter (~$14B, or 16% of iPhone revenue), and Counterpoint sees 12M+ next year. Apple also launched AirPods 5, the iPhone 18 Pro and Pro Max with upgraded Siri AI, and rebranded the Apple Watch as an AI wearable."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Departing Anthropic researcher warns AI 'could kill us all'",
+        "t": "AI researcher Jacob Coxon resigned from Anthropic and posted on X (110M+ views) accusing both Anthropic and his former employer OpenAI of 'gambling with our lives' while eyeing IPOs. He wrote that builders earnestly believe AI could kill humanity by decade's end, and two senior Anthropic leads corroborated him on X, with one putting the odds above 10% within 10 years. The uproar follows earlier safety resignations, a stark warning from Bill Gates, and OpenAI's chief scientist calling for a slowdown."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "NFL plays its first regular-season game in Australia",
+        "t": "The Rams and 49ers faced off in Melbourne, nearly 8,000 miles from home, navigating a 17-hour time difference and a 10:35am local kickoff. The 49ers flew out over a week early to acclimate, while the Rams left Tuesday night (~24 hours before kickoff) and slept on the 16-hour flight. Australia's strict biodiversity rules required dirt-free cleats; the Rams shipped a container months ahead plus 90 trunks weighing 25,000 pounds. The goal: growing international revenue and fans."
+       },
+       {
+        "h": "Seahawks win NFL opener",
+        "t": "Reigning Super Bowl champion Seattle beat the New England Patriots 13-10 to open the season."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Bond market shrugs at Treasury's $6B buyback",
+        "t": "Treasury Secretary Scott Bessent tripled the usual long-dated debt buyback to $6B to ease borrowing costs, but yields still jumped, sending the 10-year Treasury yield to a ~3-year high. Bessent also warned currency traders after a US yen intervention: 'I am the house now.'"
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Oil tops $100 a barrel amid escalating Iran conflict",
+        "t": "Brent and US crude broke above $100/barrel for the first time since July after the US said it destroyed Iranian tankers, Iran attacked US ships, and an Iran-backed group struck Saudi oil facilities."
+       },
+       {
+        "h": "US bans select Canadian imports in trade war",
+        "t": "Following $20B in tit-for-tat tariffs, President Trump signed executive orders banning Canadian whey products, several types of alcohol, and motorcycles starting Sept. 29."
+       }
+      ]
+     },
+     {
+      "icon": "🌐",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "Why social media is piling on singer Stella Lefty",
+        "t": "24-year-old country-pop singer Stella Lefty (real name Lefkofsky) broke out on TikTok with 'Boston,' which drew Noah Kahan comparisons and led to adding him to the credits. Her Aug. 21 debut album sparked more copycat claims involving The Chicks, Blake Shelton, Miley Cyrus, and The Greatest Showman. Because her father is the billionaire co-founder of Groupon, critics have zeroed in with 'nepo baby' and 'industry plant' labels."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Girl Scouts debut two new cookies",
+        "t": "Two new varieties are on the way: one free of common allergens, and one made for dogs."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "biodiversity",
+        "t": "Biological diversity in an environment as indicated by numbers of different species of plants and animals."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-11",
+    "label": "Issue of Sep 11",
+    "weekday": "Fri",
+    "top": "America marks 25 years since 9/11, Anthropic accuses DeepSeek and Moonshot of distilling Claude, and LeBron jumps to Polymarket",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "It's Friday! You made it to the end of the short week, even if it somehow still felt long."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Anthropic accuses Moonshot and DeepSeek of distilling Claude",
+        "t": "In a new report, Anthropic alleged the Chinese AI firms routed thousands of requests through intermediate services to pass off Claude's answers as their own and train competing models. Anthropic also said it blocked efforts to use Claude for biological weapons research."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Oracle jumps and Boring Co. hits $23B valuation",
+        "t": "Oracle posted a nearly 30% year-over-year quarterly revenue jump, while Elon Musk's Boring Co. raised fresh funding at a $23 billion valuation."
+       }
+      ]
+     },
+     {
+      "icon": "🏟️",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "LeBron James leaves DraftKings for Polymarket",
+        "t": "Philadelphia 76ers star LeBron James partnered with prediction market platform Polymarket as his DraftKings deal expires, starring in a football-focused ad campaign to avoid NBA conflicts. Front Office Sports reports the NBA will likely sign its own prediction market deal next month, even as state gambling lawsuits head toward a possible Supreme Court showdown next summer."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "25 years since September 11",
+        "t": "Ceremonies across the Pentagon, ground zero, and Shanksville honored the nearly 3,000 lives lost in 2001. For the first time, the 9/11 Memorial added a moment of silence for victims of toxic-rubble illnesses, who now outnumber those killed that day, following NYC Mayor Zohran Mamdani's release of 170,000 pages of air-quality documents. Lower Manhattan has rebuilt with $20B in investment and triple its 2001 population, while nearly a third of Americans were born after the attacks."
+       },
+       {
+        "h": "Bayeux Tapestry returns to England after nearly 1,000 years",
+        "t": "The 230-foot embroidered cloth depicting the 1066 Norman conquest opened at the British Museum under a $1.1B insurance policy and $1.6M transport bill, already sold out through year-end (80,000 first-tranche tickets sold). Conservators found two small thread breaks, prompting French criticism over the move."
+       },
+       {
+        "h": "Houthi rebels seize Yemen port city of Mokha",
+        "t": "Iran-backed Houthis captured Mokha on the Red Sea coast, raising shipping and civil-war fears."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Bipartisan doubts hit Trump's $5,000 'dividend' pitch",
+        "t": "President Trump promised every American adult $5,000 if Republicans keep Congress, a plan costing ~$1.2T amid $40T in national debt. VP JD Vance pointed to tariff revenue, but import duties raised $300B from Jan. 2025 through July 2026, with $166B earmarked for refunds after the Supreme Court struck down most tariffs. Critics also questioned its legality and inflation risk."
+       }
+      ]
+     },
+     {
+      "icon": "🏠",
+      "name": "Real Estate",
+      "bullets": [
+       {
+        "h": "Mortgage rates top 7% as home sales slide",
+        "t": "The average 30-year fixed mortgage rate rose above 7% for the first time since May alongside surging Treasury yields, while August existing home sales fell 2% to their slowest pace since June 2025."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Jimmy Kimmel moves politician interview to YouTube amid FCC feud",
+        "t": "Kimmel declined to air his interview with Texas Democratic Senate candidate James Talarico on broadcast TV, releasing it on YouTube instead after alleging FCC threats over guest bookings under its revived equal-time rule. ABC has sued the FCC on First Amendment grounds."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "tranche",
+        "t": "Part, slice, or portion of a larger whole."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-12",
+    "label": "Issue of Sep 12",
+    "weekday": "Sat",
+    "top": "Hot August CPI makes a Fed rate hike look 90% likely, Sam Altman floats an AI slowdown, and Houthis seize a key Red Sea island",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Rise and shine: a CIA agent accused of inventing a fake classified program to steal $40 million in gold bars is close to a plea deal. Either way, the scheme was bound to leave him behind bars."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Sam Altman tells staff OpenAI is open to slowing AI development",
+        "t": "Bloomberg reported Altman told employees OpenAI would be open to slowing development if rivals follow suit, though he cautioned they might not. Both OpenAI and Anthropic (which backs a global slowdown) are preparing for IPOs amid safety pushback from departing researchers."
+       },
+       {
+        "h": "Anthropic blocks Iran-linked targeting attempts",
+        "t": "In its threat report, Anthropic also revealed it stopped Iran-linked operators attempting to use Claude to target US ships."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Ben Shelton reaches US Open men's final",
+        "t": "Shelton beat fellow American Frances Tiafoe in four sets to set up his first Grand Slam final against Germany's Alexander Zverev. He is the first Black man in a US Open final since Arthur Ashe in 1972 and is aiming to be the first American men's champ since Andy Roddick in 2003. Aryna Sabalenka faces Elena Rybakina in the women's final."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "August inflation sizzles, putting a Fed rate hike at 90% odds",
+        "t": "CPI rose 0.4% in August (3.4% YoY) and core CPI jumped 0.3%, leaving traders pricing in a 90% chance Fed Chair Kevin Warsh delivers a quarter-point hike next week, the Fed's first in three years. Gas climbed 3.9% on the month (27.4% YoY) and food rose 2.7% YoY."
+       },
+       {
+        "h": "2027 Social Security COLA estimated at ~3.6%",
+        "t": "New projections point to the biggest Social Security cost-of-living adjustment in three years."
+       }
+      ]
+     },
+     {
+      "icon": "🔢",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "+25.4% vs. -12.2%: tech's inflation split",
+        "t": "While smartphone prices fell 12.2% over the past year, computer software and accessory prices surged 25.4%, the largest annual increase ever recorded."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Houthis seize Perim Island in Bab el-Mandeb Strait",
+        "t": "Iran-backed rebels captured Perim Island in the 20-mile-wide Red Sea chokepoint after an offensive that killed 500 and displaced 46,000. Saudi oil exports were already down a third in August, and the Kingdom shut a Red Sea pipeline after drone strikes from Iraq, adding pressure to $100+ oil."
+       },
+       {
+        "h": "Norway's Princess Astrid dies at 94",
+        "t": "She passed away two days after the funeral of her younger brother, King Harald."
+       }
+      ]
+     },
+     {
+      "icon": "🩺",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "Record lettuce-linked cyclosporiasis outbreak declared over",
+        "t": "The CDC ended its investigation into the largest-ever cyclosporiasis outbreak: 12,883 lab-confirmed cases across 21 states since May 1, linked to Taylor Farms iceberg lettuce from Mexico."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Blackstone eyes nearly 2x return on Bumble parent",
+        "t": "Blackstone is set to sell its stake in MagicLab early next year for nearly double the $2.1B it invested with Accel in 2019."
+       },
+       {
+        "h": "1,300+ apply for Jeopardy! clue writer job",
+        "t": "In its first public posting for the role in 42 years, the show drew over 1,300 applicants in eight days."
+       },
+       {
+        "h": "Chicago named world's most climate-resilient city",
+        "t": "AI risk firm AlphaGeo put Chicago at No. 1 globally."
+       },
+       {
+        "h": "$60 sourdough loaves hit Williamsburg",
+        "t": "A new Brooklyn bakery plans to sell only $60 loaves of rye sourdough."
+       },
+       {
+        "h": "Americans flocking to France",
+        "t": "First-time French residence permit applications from Americans rose 17.3% last year."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "apocalypse",
+        "t": "The end of the world."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-043",
   "title": "Drop #43: Sep 6 to 9, 2026",
   "start": "2026-09-06",
