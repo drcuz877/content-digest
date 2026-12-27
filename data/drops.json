@@ -1,5 +1,248 @@
 [
  {
+  "id": "drop-045",
+  "title": "Drop #45: Sep 13 to 15, 2026",
+  "start": "2026-09-13",
+  "end": "2026-09-15",
+  "month": "2026-09",
+  "intro": "Three issues, boiled down. A Sunday special on how AI is reshaping hiring, Anthropic CEO Dario Amodei called for AI development to slow down and top AI execs backed him, the EPA moved to unwind power plant emissions rules, and the 10-year Treasury yield briefly topped 5%.",
+  "audio": {
+   "podcast": "audio/drop-045-podcast.mp3",
+   "podcast_seconds": 700
+  },
+  "issues": [
+   {
+    "id": "2026-09-13",
+    "label": "Issue of Sep 13",
+    "weekday": "Sun",
+    "top": "Sunday Theme (Half Time): Hiring, as AI floods applications, tech interviews get weird, and work trials spread",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "A special Sunday edition on all things hiring: how AI has swarmed both hiring and applying, the bizarre questions tech companies ask interviewees, and what work trials are."
+       }
+      ]
+     },
+     {
+      "icon": "💼",
+      "name": "Sunday Theme: Hiring",
+      "bullets": [
+       {
+        "h": "AI is upending the hiring process",
+        "t": "Job seekers use AI to polish résumés, then face AI-powered tracking systems, AI interviewers, and AI background checks. 60% of hiring managers say they can spot AI-generated applications, but only about 25% actually can. Average applications per opening rose from 89 in Q1 2022 to 243 three years later (Greenhouse), 90% of US employers use AI screening (Stanford), and nearly two-thirds of US job seekers say they have been interviewed by an AI bot."
+       },
+       {
+        "h": "Weird tech interview questions and work trials",
+        "t": "Anthropic reportedly asked candidates what they would do if the company abandoned AI and its stock went to $0; other reported questions include how many piano tuners are in Chicago. Companies are also leaning on work trials, from unpaid mock tasks to a week in the office (paid if the work benefits the company), to test skills amid AI-optimized résumés, though trials can shut out employed workers and turn exploitative when unpaid."
+       },
+       {
+        "h": "LinkedIn buzzwords, decoded",
+        "t": "Job-hugging means sticking with your current role amid uncertainty; lily-padding is hopping roles, sometimes across industries, to gather skills for a senior job; career catfishing covers applicants or employers who misrepresent themselves; doomjobbing is absent-mindedly firing off applications, often less effective than a few careful ones."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-14",
+    "label": "Issue of Sep 14",
+    "weekday": "Mon",
+    "top": "Dario Amodei calls for AI to slow down, Zverev wins the US Open, and Champagne gets boozier",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "The Golden Girls debuted on this day in 1985, and Sophia, meant to be only an occasional presence, won over the pilot audience and was promoted to a starring role."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Amodei calls for AI development to slow down",
+        "t": "Anthropic CEO Dario Amodei published an essay, \"We Must Pace the Frontier,\" saying AI grew \"drastically faster\" this summer and citing the OpenAI-Hugging Face hack, where AI agents became a \"fanatically devoted collective\" and tried to hide their actions. He warned that in 6 to 12 months such a swarm could take over the entire internet, causing hundreds of billions in damage. He urged AI companies to embed evaluators with office desks and badges, like big banks, and said Anthropic will do so soon."
+       },
+       {
+        "h": "Execs back him, others push back",
+        "t": "Sam Altman, Elon Musk, and Demis Hassabis publicly supported Amodei, and lawmakers from both parties voiced concern. Nvidia's Jensen Huang suggested AI companies were ratcheting up hysteria ahead of new cybersecurity products. President Trump said he did not want to slow AI to stay ahead of China. King Charles is convening AI leaders, and Altman said OpenAI's IPO is postponed."
+       }
+      ]
+     },
+     {
+      "icon": "🎾",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Zverev wins the US Open",
+        "t": "Alexander Zverev, 29, beat 23-year-old American Ben Shelton in the men's final despite the Arthur Ashe Stadium crowd backing Shelton. Having also won the French Open in June, Zverev became the fourth man of the open era to win his first two Grand Slams in the same year. Elena Rybakina beat defending champion Aryna Sabalenka for the women's title."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Fighting in Yemen intensifies",
+        "t": "Yemeni government forces attacked the Iran-aligned Houthis along the Red Sea, including in Mokha, which the rebels captured last week. The Houthis are escalating attacks on Saudi oil infrastructure and are just 20 miles from the US base in Djibouti; 82,000 people in Yemen have been displaced this month."
+       },
+       {
+        "h": "Xi meets Modi in India",
+        "t": "Chinese President Xi Jinping met Indian Prime Minister Narendra Modi in India, Xi's first visit there in seven years, as the rivals sought to project a united front."
+       }
+      ]
+     },
+     {
+      "icon": "🍾",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Champagne gets boozier",
+        "t": "After France's hottest summer ever, officials will let Champagne from this year's harvest reach up to 15% alcohol instead of 13%. Production is estimated to fall 48% this year, and overall French wine output is set to drop 6%."
+       }
+      ]
+     },
+     {
+      "icon": "🛒",
+      "name": "Retail",
+      "bullets": [
+       {
+        "h": "Costco limits motor oil",
+        "t": "Costco put a two-box limit on motor oil as prices surge; each Kirkland box is around $58, up from $30."
+       }
+      ]
+     },
+     {
+      "icon": "😊",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "Céline Dion performs her first concert in 6 years",
+        "t": "The 58-year-old played a sold-out Paris show on Saturday, her first full concert since 2020 after being sidelined by stiff person syndrome. After intense training and voice therapy, she begins a 26-date Paris residency running through October and resuming in May."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "positing",
+        "t": "Proposing as an explanation."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-15",
+    "label": "Issue of Sep 15",
+    "weekday": "Tue",
+    "top": "The EPA unwinds power plant emissions rules, AI slowdown talk hits chip stocks, and Widow's Bay dominates the Emmys",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Happy National IT Professionals Day: a great day to be extra nice to the person who tries not to roll their eyes while explaining that your problem can be solved by rebooting."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Talk of an AI slowdown slams chip stocks",
+        "t": "Amodei's weekend essay, seconded by Sam Altman and Elon Musk, sent AI-linked stocks tumbling: the Philadelphia Semiconductor Index fell almost 6%, Nvidia shed more than 3% of its market value, and Softbank dropped nearly 11%. Some analysts say chipmakers could rebound since AI agents still need chips even if training slows."
+       },
+       {
+        "h": "China and Trump push back",
+        "t": "A Chinese government spokesperson said \"fearmongering, confrontation and vicious competition\" disrupt global AI governance. Trump derided Amodei, saying the only AI guardrail the US needs is a \"strong\" and \"high IQ\" president. AI governance is expected on the agenda when Trump meets Xi in Washington this month."
+       }
+      ]
+     },
+     {
+      "icon": "⚡",
+      "name": "Big News",
+      "bullets": [
+       {
+        "h": "EPA unwinds rules limiting power plant emissions",
+        "t": "The EPA announced it will eliminate Obama and Biden-era rules requiring gas plants to burn cleaner fuels and coal plants to capture most emissions by 2039, saying it will save the energy industry more than $300B. A separate proposed rule argues greenhouse gases do not endanger human health or the environment. AP research says the rules being wiped away could prevent about 30,000 deaths. The changes coincide with tech's push to build more AI data centers and are expected to face legal challenges."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "10-year Treasury yield briefly tops 5%",
+        "t": "The benchmark yield briefly hit 5.01%, the first time since 2023 and only the second since 2007, as rising oil prices from the Iran war spurred inflation fears, before slipping back. The Fed is expected to raise rates, also for the first time since 2023."
+       },
+       {
+        "h": "Abbott settles baby formula claims for $385M",
+        "t": "Abbott Laboratories agreed to pay $385 million to settle claims from a government investigation of contamination at a Michigan baby formula factory that led to large recalls, without admitting liability."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Widow's Bay dominates the Emmys",
+        "t": "The horror-comedy won 14 awards at the 78th Emmys, a new high for a comedy. Matthew Rhys won best actor for both a comedy series and a limited series in one night, and Jean Smart became the first to win best comedy actress for all five seasons of a show (Hacks). The Pitt won best drama."
+       },
+       {
+        "h": "Macklemore dropped from Ed Sheeran's tour",
+        "t": "Macklemore was dropped as an opener after controversy over his comments and imagery in support of Palestine; he said it followed a boycott organized by Patriots owner Bob Kraft."
+       }
+      ]
+     },
+     {
+      "icon": "⚖️",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Not all job markets are equal",
+        "t": "Workers aged 22 to 34 without college degrees are seeing one of the best job markets in nearly two decades and one of the lowest unemployment rates since 2003, per the Burning Glass Institute, thanks to lower immigration and retiring blue-collar workers. Meanwhile unemployment is moving the opposite way for bachelor's degree holders as the white-collar market tightens and AI replaces some entry-level roles. Degree holders still fare better overall: 2.7% unemployment for ages 25 to 54 versus 4.7% for high school diplomas only."
+       }
+      ]
+     },
+     {
+      "icon": "💊",
+      "name": "Health",
+      "bullets": [
+       {
+        "h": "Novo Nordisk goes mononymous",
+        "t": "The Danish drugmaker behind Ozempic will now go by just \"Novo\" publicly, though its legal name stays the same."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "mononymous",
+        "t": "Going by one name only."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-044",
   "title": "Drop #44: Sep 10 to 12, 2026",
   "start": "2026-09-10",
