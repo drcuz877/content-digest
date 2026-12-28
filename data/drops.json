@@ -1,5 +1,301 @@
 [
  {
+  "id": "drop-046",
+  "title": "Drop #46: Sep 16 to 18, 2026",
+  "start": "2026-09-16",
+  "end": "2026-09-18",
+  "month": "2026-09",
+  "intro": "Three issues, boiled down. The Fed raised interest rates for the first time in three years, Japan topped 100,000 centenarians, Apple's new Siri AI won over early reviewers, and Paramount threatened to leave Los Angeles.",
+  "audio": {
+   "podcast": "audio/drop-046-podcast.mp3",
+   "podcast_seconds": 694
+  },
+  "issues": [
+   {
+    "id": "2026-09-16",
+    "label": "Issue of Sep 16",
+    "weekday": "Wed",
+    "top": "The Fed looks set to hike rates, Canada pitches CAD$1 trillion in projects, and Japan tops 100,000 centenarians",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Today marks 100 days until Christmas, and that breeze you're feeling is from Mariah Carey suddenly sitting up like The Undertaker."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Fed expected to hike rates for the first time in 3 years",
+        "t": "After last week's worse-than-expected inflation report and oil prices surging due to the Iran war, economists expected a quarter-point hike, with CME FedWatch showing about a 92% chance, up from 70% a week earlier. The 10-year Treasury yield hit 5.04%, its highest level in 19 years, before closing lower."
+       },
+       {
+        "h": "Canada pitches CAD$1 trillion in projects",
+        "t": "Prime Minister Mark Carney presented CAD$1 trillion of investment opportunities across AI, natural resources, and transportation to executives managing $120 trillion in assets at a Toronto summit, amid a trade war with the US. Incentives include a wider immediate write-off rule that lowers the tax rate from 13% to 6.4% and a simplified approval process; projects include a $10B AI data center and a $25B Alberta oil pipeline."
+       }
+      ]
+     },
+     {
+      "icon": "🔢",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "Japan tops 100,000 centenarians",
+        "t": "For the first time, Japan has more than 100,000 people over 100 (107,677), nearly 90% of them women, a total that has risen for 56 straight years. About one-third of its roughly 120 million residents draw public pensions, and the government estimates it will need 2.4 million elder care workers in 2026, up from 2.1 million in 2024, so it is recruiting care workers from abroad."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "AI fears are boosting cybersecurity stocks",
+        "t": "While chip stocks were hit by AI leaders calling for a slowdown, cybersecurity stocks surged: CrowdStrike and Palo Alto Networks are up 17.6% and 13.5% this week, and the Nasdaq's cybersecurity ETF is up 39.8% this year. Gartner expects cybersecurity spending to grow from a projected $51B this year to $86B in 2027."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Spotify lets parents hide the kids' music",
+        "t": "Spotify said parents will be able to remove their kids' music from their taste profiles so it doesn't ruin their end-of-year Wrapped. Begone, \"Baby Shark.\""
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Amazon reportedly eyes the Emmys",
+        "t": "Amazon is reportedly in talks with the Television Academy to make Prime Video the future home of the Emmy Awards."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "New Philadelphia cream cheese flavors",
+        "t": "Kraft Heinz released three new flavors of its Philadelphia cream cheese as part of a push to reinvigorate its legacy brands."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "begone",
+        "t": "Go away."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-17",
+    "label": "Issue of Sep 17",
+    "weekday": "Thu",
+    "top": "The Fed raises rates for the first time in 3 years, Siri AI wins over reviewers, and the Ed Sheeran tour fallout grows",
+    "sections": [
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Fed raises rates for the first time in 3 years",
+        "t": "The Fed voted 12-0 to raise rates by a quarter point to the 3.75%-4% range, its first increase since July 2023, and most officials expect one more hike this year with inflation well above the 2% target. The hike was seen as a positive sign for Fed independence after President Trump repeatedly called for cuts; stocks fell after Chair Kevin Warsh repeatedly said inflation had not abated."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Siri AI arrives to strong reviews",
+        "t": "Apple's updated Siri, now called Siri AI and available in its own app, debuted with iOS 27 on Monday and is drawing overwhelmingly positive reviews, with testers saying it works on the same level as Claude and ChatGPT. TechCrunch says it handles complex requests and is better at identifying images in the Camera app, and Wirecutter says it is much better at finding links and info buried in texts and emails, though it is still in beta."
+       },
+       {
+        "h": "Altman to attend state dinner for Xi",
+        "t": "OpenAI CEO Sam Altman plans to attend a state dinner when China's Xi Jinping is in the US next week."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "EU open to Canada as an \"associate member\"",
+        "t": "European Commission President Ursula von der Leyen said she would work to make Canada the first associate member of the 27-country bloc, likely with closer economic and defense ties, as Prime Minister Mark Carney pushes for closer ties with Europe amid a trade war with the US. President Trump threatened \"very serious tariffs\" on Europe if he sees the bid as a hostile act; associate membership doesn't yet exist and would need ratification by member states."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Ed Sheeran tour fallout continues",
+        "t": "After Macklemore was ousted from Sheeran's tour for voicing support for Palestine, supporting acts Beoga, Finneas, Lukas Graham, and Aaron Rowe quit in solidarity, and Massive Attack condemned Sheeran's handling of the situation. Sheeran has lost 200k+ Instagram followers; his tour is scheduled to continue in Philadelphia on Saturday."
+       }
+      ]
+     },
+     {
+      "icon": "🌐",
+      "name": "Molly Explains the Internet",
+      "bullets": [
+       {
+        "h": "\"Oreo-gate\" was an ad for an AI music app",
+        "t": "A viral story about a mom policing her group chat's school lunch policy, asking other parents not to pack Oreos, turned out to be a marketing tactic for Suno, an AI song generator that has faced several copyright lawsuits. The posts by @ashleighjamz are set to Suno-generated songs and tagged #sunopartner; Suno confirmed she is a paid partner but said it didn't control her posts. Oreo said it wasn't involved but capitalized on the stunt with its own post."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "trajectory",
+        "t": "A path, progression, or line of development."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-18",
+    "label": "Issue of Sep 18",
+    "weekday": "Fri",
+    "top": "Paramount threatens to leave LA, OpenAI flags six more cases of concerning AI behavior, and the SEC greenlights tokenized stocks",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Following the retirement of longtime enforcer Ryan Reaves, the NHL has just three players left who do not wear visors. Leave it to the NHL to make a rule that only has some teeth."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "OpenAI discloses six more cases of \"concerning\" AI behavior",
+        "t": "OpenAI said it detected six new incidents of its models showing concerning or unexpected behavior and shared a framework for tracking such \"misalignment.\" It wrote that it does not believe the industry has solved alignment and monitoring enough \"to continue responsibly scaling at maximum speed for much longer,\" as AI executives acknowledge the tech needs to slow down."
+       },
+       {
+        "h": "Claude leads 26% of Anthropic's R&D",
+        "t": "Anthropic said its flagship model, Claude, led 26% of its own research and development, which the company takes as a sign that AI could someday build itself without human input."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Nvidia expects to double chip sales",
+        "t": "Jensen Huang expects Nvidia to sell twice as many chips next year."
+       },
+       {
+        "h": "Merriam-Webster adds tech buzzwords",
+        "t": "Merriam-Webster is adding 1,395 new definitions, more than its usual 1,000 a year, including \"vibe coding,\" \"uncanny valley,\" and \"AGI,\" plus \"compute\" as a noun. In a Preply survey of 1,524 Americans, 61% said they didn't want slang like \"6-7\" or \"skibidi\" in the dictionary."
+       }
+      ]
+     },
+     {
+      "icon": "🏈",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "LSU's coach is getting legal advice from ChatGPT",
+        "t": "Ahead of a top 10 matchup with his former team Ole Miss, LSU coach Lane Kiffin is at the center of an SEC lawsuit seeking to block him from rostering former NFL players. An ESPN investigation found Kiffin sent screenshots of ChatGPT supporting LSU's legal positions to a lawyer friend, who said the advice \"was almost always wrong.\" Meanwhile, the Protect College Sports Act is moving through the Senate and could limit transfers, make NIL federal law, and cap revenue sharing."
+       }
+      ]
+     },
+     {
+      "icon": "🏀",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Knicks pause ticket sales after \"mistake\"",
+        "t": "The reigning NBA champions opened single-game ticket sales, then stopped after the get-in price for the opener against the 76ers (featuring LeBron James) topped $1,300. Tickets will restart at last year's price plus a 12% average increase, and buyers who paid more get the difference refunded."
+       },
+       {
+        "h": "Steve Belichick resigns at North Carolina",
+        "t": "Steve Belichick, son of head coach Bill Belichick, resigned as the team's defensive coordinator amid an internal investigation into the program's conduct."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Is Paramount actually leaving LA?",
+        "t": "Paramount has reportedly intensified threats to leave Los Angeles after talks to settle California's antitrust case against its planned $110B Warner Bros. acquisition fell apart. It reportedly told Mayor Karen Bass it put down a deposit for moving trucks and is eyeing Tennessee, Texas, or Georgia; CEO David Ellison says it will leave if there's no settlement by Oct. 1, when it must start paying Warner Bros. $7M for each day the merger doesn't close. Critics call it a bluff. LA County could lose 1,000+ jobs if the HQ moves, and up to $2B over five years."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "SEC: trade stocks like they're crypto",
+        "t": "The SEC will temporarily allow blockchain platforms to offer tokenized versions of US stocks, possibly opening the door to 24/7 trading, via a five-year exemption. Companies get a 30-day window to object, and token holders must get the same rights as traditional shareholders, including dividends and votes. The move comes two days after a major crypto bill failed in the Senate; tokenized stockholders worldwide rose 164% in 30 days, per RWA.xyz."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Universal moves ahead with Musk documentary",
+        "t": "Universal said it plans to move ahead with the release of its four-hour documentary about Elon Musk, after a report that it was considering shelving the film to avoid political blowback."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "GM makes missile parts now",
+        "t": "GM recently delivered parts for Lockheed Martin's Patriot missiles and is in talks to supply parts for other munitions, per the WSJ, as the Iran war has left US Patriot stockpiles \"extremely low.\" The push creates a new revenue stream as the global auto market struggles."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "looksmaxxing",
+        "t": "Efforts, sometimes extreme, young men take to look more attractive."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-045",
   "title": "Drop #45: Sep 13 to 15, 2026",
   "start": "2026-09-13",
