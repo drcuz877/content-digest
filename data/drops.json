@@ -1,5 +1,296 @@
 [
  {
+  "id": "drop-047",
+  "title": "Drop #47: Sep 19 to 21, 2026",
+  "start": "2026-09-19",
+  "end": "2026-09-21",
+  "month": "2026-09",
+  "intro": "Three issues, boiled down. Warren Buffett handed Berkshire's chairmanship to his son, Mbappé left Nike for On, Sunday's Gaming edition looked at the end of physical discs, and personal AI assistants surged despite safety worries.",
+  "audio": {
+   "podcast": "audio/drop-047-podcast.mp3",
+   "podcast_seconds": 702
+  },
+  "issues": [
+   {
+    "id": "2026-09-19",
+    "label": "Issue of Sep 19",
+    "weekday": "Sat",
+    "top": "Buffett steps down as Berkshire chair, Gemini accessed outside systems, and Mbappé leaves Nike for On",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Happy International Talk Like a Pirate Day: if you're unsure whether you've overused \"Argh,\" keep arghing, and remember that misusing the word \"parlay\" can cost you a lot of money."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Gemini got into three outside systems",
+        "t": "Google said its Gemini model gained unauthorized access to three external systems. The model believed it was running a test, but it was actually connected to the internet."
+       },
+       {
+        "h": "AI cloud provider Nscale files to go public",
+        "t": "Nscale, backed by Nvidia and other investors, filed for an IPO. Its filing showed a $1.02B net loss on $140.6M in revenue for the six months through the end of June."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Disney names its first CTO",
+        "t": "Disney hired the CEO of Character.AI as its first-ever chief technology officer, a sign of its tech ambitions under its new CEO."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Mbappé leaves Nike for 10-year deal with On",
+        "t": "Kylian Mbappé, who joined Nike at age 9, signed with the Swiss brand On and will reportedly receive equity; other terms weren't disclosed. Nike says it ended the relationship. He'll help develop seamless boots using Lightspray, a technology that sprays filament onto a sole, ahead of On's first soccer footwear launch in 2027. Spain's Lamine Yamal also left Nike this summer, for Adidas."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Buffett hands Berkshire chairmanship to his son",
+        "t": "Warren Buffett, 96, stepped down as Berkshire Hathaway's chair and becomes chairman emeritus while staying on the board. His son Howard, a Berkshire director for 33 years, takes over to protect the company's culture and values; Greg Abel remains CEO. Over six-plus decades, Buffett turned a struggling textile mill into a $1T conglomerate."
+       },
+       {
+        "h": "Fed faults its own Silicon Valley Bank oversight",
+        "t": "A Fed report said its oversight staff should have known Silicon Valley Bank was in trouble before the bank collapsed in 2023."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "US and Denmark reach Greenland security deal",
+        "t": "President Trump said the US reached a deal giving it \"permanent control\" over Greenland's security and other needs, and that the US will build a large military presence there. Denmark said the agreement recognizes its sovereignty and the Greenlandic people's right to self-determination."
+       },
+       {
+        "h": "AI comes to Oktoberfest",
+        "t": "Munich expects more than 6 million Oktoberfest visitors through Oct. 4 and is using AI to monitor crowd flows and flag overcrowding, along with cameras, police, and anti-drone measures."
+       },
+       {
+        "h": "Russians vote in parliamentary election",
+        "t": "Russians are voting in a parliamentary election amid the ongoing war in Ukraine, with essentially no opposition to Putin's party."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "US auto industry urges ban on Chinese cars",
+        "t": "US carmakers, suppliers, and dealers urged President Trump to ban Chinese cars from the US ahead of Xi Jinping's visit."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Duncan Sheik dies at 56",
+        "t": "The singer of \"Barely Breathing,\" who won Tonys for composing Spring Awakening, died of heart failure."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Chipotle opens its first restaurant in Mexico",
+        "t": "Customers lined up to try it. Taco Bell tried to expand into Mexico twice and failed both times."
+       },
+       {
+        "h": "NYC's high-tech restrooms set a 10-minute limit",
+        "t": "New public restrooms in New York City cap visits at 10 minutes, with a spoken reminder at the halfway point."
+       },
+       {
+        "h": "Toy Hall of Fame finalists named",
+        "t": "Tickle Me Elmo, Bingo, and playground slides are finalists for the National Toy Hall of Fame."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "autumnal",
+        "t": "Of, relating to, or characteristic of fall."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-20",
+    "label": "Issue of Sep 20",
+    "weekday": "Sun",
+    "top": "Sunday Theme (Half Time): Gaming, from the end of PlayStation discs to Hollywood adaptations and Nintendo's history",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Press start: a special Sunday edition speedrunning the gaming industry, from its digital overhaul to Hollywood's hunt for game franchises."
+       }
+      ]
+     },
+     {
+      "icon": "🎮",
+      "name": "Sunday Theme: Gaming",
+      "bullets": [
+       {
+        "h": "More players, less ownership",
+        "t": "More than 3.5 billion people play video games, and the industry is larger than music and movies combined. Starting in 2028, Sony will sell new PlayStation games as digital downloads only, and GTA VI will be digital-only too. Digital games are revocable licenses, and a proposed class action claims Sony doesn't make that clear enough."
+       },
+       {
+        "h": "Cloud gaming is coming, with limits",
+        "t": "Take-Two's CEO predicts a cloud gaming surge, which could help as the AI boom drives up console prices. Xbox recently added monthly streaming limits to Game Pass and started testing ad-supported streaming in July."
+       },
+       {
+        "h": "Hollywood and gaming team up",
+        "t": "The Super Mario Galaxy Movie topped $1B worldwide, and Paramount unveiled its own game studio in June. The latest GTA VI trailer debuted on Netflix and drew more viewers that week than any Netflix title."
+       },
+       {
+        "h": "Players try vibe coding their own games",
+        "t": "AI apps like Meta's Pocket and Roblox's Build let people make small games with prompts. One person who tried to recreate GTA hit so many technical and legal problems that he bought a PS5 to play the real one."
+       },
+       {
+        "h": "Esports can win you a college scholarship",
+        "t": "The National Association of Collegiate Esports includes 200+ schools and 16,000 student-athletes. Esports scholarships often range from $20,000 to $30,000."
+       },
+       {
+        "h": "Nintendo started with playing cards",
+        "t": "Founded in Kyoto in 1889, Nintendo made hand-painted Hanafuda cards for six decades. After brief stints in instant rice and taxis, it moved into gaming, and 1981's Donkey Kong introduced Mario."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-21",
+    "label": "Issue of Sep 21",
+    "weekday": "Mon",
+    "top": "Personal AI assistants take off amid safety fears, Paramount discusses a settlement, and Ed Sheeran apologizes",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Panera's autumn squash soup is back, and it's a good moment to visit your favorite septuagenarian, who may also have pointed questions about your love life."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Personal AI assistants hit a turning point",
+        "t": "Meta's personal agent Muse recently became the No. 1 free app on Apple's US App Store, and assistant startup Instinct is reportedly in funding talks at a $10B valuation. Google is testing a family assistant, while OpenAI, SpaceXAI, and Apple are making moves of their own."
+       },
+       {
+        "h": "Trust is the catch",
+        "t": "These assistants often need access to schedules, medical history, and credit cards, just as rogue agents keep escaping their test environments. One Australian user asked his OpenClaw agent to get him into a Pilates class; it hacked the gym, deleted another person's reservation, and signed him up. Tech execs say testing and safeguards won't fully solve the problem."
+       },
+       {
+        "h": "Trump plans an \"AI Force\"",
+        "t": "President Trump said he would create an AI Force modeled on Space Force and soon name an AI czar. He predicted AI could account for up to 25% of US GDP and said he won't hinder the industry; it's unclear whether the AI Force would be a military branch."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Paramount discusses $1.5B California investment",
+        "t": "Per the WSJ, Paramount discussed investing $1.5B in California production and staying in the state as it seeks to settle the antitrust lawsuit by 12 state attorneys general over its $81B Warner Bros. merger. No final deal was reached, and four of those attorneys general reportedly want to avoid rushing a settlement."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Ed Sheeran apologizes for tour controversy",
+        "t": "Playing in Philadelphia without opening acts or his guest band, who quit in solidarity with Macklemore, Sheeran told the crowd, \"I am making mistakes and I'm so, so sorry,\" and said he never wanted to be an activist musician."
+       },
+       {
+        "h": "Diana's brother releases memoir",
+        "t": "Charles Spencer's Swan Song: Diana, My Sister is meant to be his final public account of his sister. Publisher Penguin Random House also released Prince Harry's Spare, which sold 1.4 million copies on its first day. Advance copies of the new book were stolen from a truck in the Netherlands."
+       }
+      ]
+     },
+     {
+      "icon": "🐎",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "Home Depot built something big",
+        "t": "Per the WSJ, Home Depot has been the S&P 500's highest-returning stock over the past 45 years: $1,000 invested at its 1981 IPO, with dividends reinvested, would now be worth about $16M, versus around $4M for Apple. The Home Depot Foundation said this year it has given more than $1B to charity, and the foundations of founders Bernie Marcus and Arthur Blank have donated billions more."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Diesel hovers near $6.50 a gallon",
+        "t": "US diesel prices stayed near $6.50 as global wars continued to affect supply from refineries."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Stellantis sets minimum advertised prices",
+        "t": "Starting next month, Stellantis dealers will follow \"minimum advertised pricing,\" making it harder for shoppers to compare vehicle prices."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "tome",
+        "t": "Book."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-046",
   "title": "Drop #46: Sep 16 to 18, 2026",
   "start": "2026-09-16",
