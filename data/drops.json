@@ -1,5 +1,314 @@
 [
  {
+  "id": "drop-049",
+  "title": "Drop #49: Sep 25 to 27, 2026",
+  "start": "2026-09-25",
+  "end": "2026-09-27",
+  "month": "2026-09",
+  "intro": "Three issues, boiled down. Oracle warned about its AI data center, Microsoft refocused Copilot on work, mortgage rates topped 7%, and Sunday's special edition explored alternative investments.",
+  "audio": {
+   "podcast": "audio/drop-049-podcast.mp3",
+   "podcast_seconds": 584
+  },
+  "issues": [
+   {
+    "id": "2026-09-25",
+    "label": "Issue of Sep 25",
+    "weekday": "Fri",
+    "top": "Oracle warns on AI data center payments, Disney's two Bobs clash again, and mortgages top 7%",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "It's 9/25, and cities across the US plus the whole state of California have declared Dolly Parton Day in honor of the late icon."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Oracle warns it may delay AI data center payments",
+        "t": "Oracle told the developer of Project Jupiter, a huge New Mexico AI data center, that it may delay payments if the project isn't online as planned by 2028. Permits for the natural gas pipeline meant to fuel it are stalled amid local opposition. Oracle invoked a force majeure clause but says it's still committed; the project is part of the $500B Stargate initiative to build data centers for OpenAI."
+       }
+      ]
+     },
+     {
+      "icon": "🏟️",
+      "name": "Dave's Sports Desk",
+      "bullets": [
+       {
+        "h": "NFL's top pick offers Gen Z financial advice",
+        "t": "Raiders quarterback Fernando Mendoza, this year's first draft pick, hasn't taken an NFL snap yet, but he's hosting Finance with Fernando, a video series with US Bank. He studied finance in college, and he's giving one fan a LinkedIn recommendation."
+       }
+      ]
+     },
+     {
+      "icon": "🔢",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "Gen Z starts saving for retirement earlier",
+        "t": "Northwestern Mutual says Gen Z began contributing to a 401(k) at an average age of 22, compared with 28 for millennials and 32 for Gen X."
+       },
+       {
+        "h": "AI data centers are a huge chunk of spending",
+        "t": "Silicon Valley's overall AI infrastructure spending is projected to make up 3.6% of US GDP between 2025 and 2032."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Xi and Trump find common ground at state dinner",
+        "t": "Xi Jinping said he and Trump reached a common understanding on many issues, and he announced that two new pandas were headed to Zoo Atlanta. The dinner drew tech and business leaders including Sam Altman, Jensen Huang, and Sundar Pichai."
+       },
+       {
+        "h": "Netanyahu and Abbas clash at the UN",
+        "t": "Netanyahu denied allegations of genocide in Gaza and called delegates who walked out moral cowards. Earlier, in a taped address, Mahmoud Abbas accused Israel of a genocidal war and called for a two-state solution."
+       },
+       {
+        "h": "Explosion near the Acropolis injures at least two",
+        "t": "The blast in Athens collapsed a building."
+       }
+      ]
+     },
+     {
+      "icon": "📺",
+      "name": "Media",
+      "bullets": [
+       {
+        "h": "Former Disney CEO blames Bob Iger for his ouster",
+        "t": "In his upcoming memoir, Bob Chapek claims Iger ran a three-year campaign to push him out as Disney CEO. He offered no evidence for his claim that Iger stepped down to avoid leading during COVID, and spokespeople for Iger and Disney declined to comment."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "New York accuses Polymarket of unlicensed gambling",
+        "t": "New York wants a judge to block Polymarket US in the state and order fines, similar to its earlier case against Kalshi. Polymarket plans to fight the suit."
+       }
+      ]
+     },
+     {
+      "icon": "🏠",
+      "name": "Real Estate",
+      "bullets": [
+       {
+        "h": "Mortgage rates top 7%",
+        "t": "The average 30-year fixed mortgage rate hit 7.03%, up from 6.3% a year ago and above 7% for the first time since January 2025."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Starbucks plans to close 250 stores",
+        "t": "The underperforming North American stores make up about 1% of its US locations."
+       }
+      ]
+     },
+     {
+      "icon": "🛍️",
+      "name": "Retail",
+      "bullets": [
+       {
+        "h": "Gucci starts selling shoes made in China",
+        "t": "It's a major departure for the luxury brand, which has relied on manufacturing in Italy."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "revisionist",
+        "t": "Advocating for reanalyzing historical information."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-26",
+    "label": "Issue of Sep 26",
+    "weekday": "Sat",
+    "top": "Microsoft remakes Copilot for work, a French novel is dropped over AI claims, and Manchester City is found guilty",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Hidden Valley's first seasonal product is Spooky Ranch, a black dressing colored with fruit juice and cocoa that comes in a glow-in-the-dark bottle. Your move, blue cheese."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Microsoft turns Copilot into an AI super app for work",
+        "t": "Microsoft is repositioning Copilot as AI built for work instead of competing with ChatGPT and Claude as a personal consumer bot. Word and Excel will sit inside Copilot, so users can ask it to edit a document without leaving the app. The shift comes as Meta's Muse personal assistant has surged to the top of app charts."
+       },
+       {
+        "h": "French novel dropped from top prize list over AI claims",
+        "t": "Thélyson Orélien's debut novel was removed from the longlist for the Prix Goncourt after an anonymous X account said AI detection software flagged passages as AI generated. Orélien denies it, saying his style uses Haitian and Caribbean repetition and rhythms. Critics say detection tools cast too wide a net, while the founder of the detector Pangram claims a false-positive rate of 1 in 24,000."
+       },
+       {
+        "h": "Pentagon will keep blacklisting Anthropic",
+        "t": "A federal appeals court upheld the Trump administration's designation of Anthropic as a supply chain risk."
+       },
+       {
+        "h": "More reports of OpenAI agents misbehaving",
+        "t": "OpenAI said additional incidents emerged from this summer, with agents interacting with several government agencies' websites in unexpected and concerning ways."
+       },
+       {
+        "h": "Bill Gates warns of AI's deadly potential",
+        "t": "Gates was set to warn on Meet the Press that AI is powerful enough to kill a billion people."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Manchester City found guilty of financial rule breaches",
+        "t": "The Premier League club was found guilty of all but one of the 115 charges brought against it for breaching the league's financial rules."
+       }
+      ]
+     },
+     {
+      "icon": "🏠",
+      "name": "Real Estate",
+      "bullets": [
+       {
+        "h": "Little relief in sight for homebuyers",
+        "t": "Mortgage rates rose after the Fed's first interest rate hike in three years, with the Iran war and inflation rattling bond investors. High rates contributed to a 2% monthly dip in existing home sales, and some borrowers are choosing riskier adjustable-rate loans."
+       }
+      ]
+     },
+     {
+      "icon": "⚡",
+      "name": "Big News",
+      "bullets": [
+       {
+        "h": "Powerful nor'easter batters the East Coast",
+        "t": "Coastal flood alerts covered 33 million people along the Eastern Seaboard, including the New York metro area. Heavy wind and rain were expected from Virginia to Rhode Island, with possible power outages and travel delays."
+       }
+      ]
+     },
+     {
+      "icon": "🧳",
+      "name": "Travel",
+      "bullets": [
+       {
+        "h": "Brightline files for bankruptcy",
+        "t": "The private Florida railroad couldn't repay its financing and will keep operating as it restructures."
+       }
+      ]
+     },
+     {
+      "icon": "👀",
+      "name": "ICYMI",
+      "bullets": [
+       {
+        "h": "Brunson and Wembanyama share SNL hosting duties",
+        "t": "Victor Wembanyama was set to host the first 12 minutes, with Knicks star Jalen Brunson taking over after that."
+       },
+       {
+        "h": "Nvidia CEO admits he doesn't know his own address",
+        "t": "Jensen Huang told The New York Times, \"I actually don't know my address.\""
+       },
+       {
+        "h": "CBS Sports launches a women's basketball hub",
+        "t": "The new social media vertical, hoopHer, covers the WNBA and NCAA women's basketball."
+       },
+       {
+        "h": "New York City Marathon changes its route",
+        "t": "It's the first route change in 15 years."
+       },
+       {
+        "h": "Love Is Blind heads to Boston",
+        "t": "The new season arrives on Netflix on Oct. 14."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "tempest",
+        "t": "A violent windy storm."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-27",
+    "label": "Issue of Sep 27",
+    "weekday": "Sun",
+    "top": "Alternative investments: young investors look beyond stocks and bonds",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Dust off the Pokémon cards under your bed. Sunday's special edition looks at investments beyond stocks and bonds, from private markets to trading cards and domain names."
+       }
+      ]
+     },
+     {
+      "icon": "🃏",
+      "name": "Sunday Theme: Alternative Investments",
+      "bullets": [
+       {
+        "h": "Young investors want something different",
+        "t": "Alternatives include crypto, real estate, collectibles, and private stocks. They make up nearly 20% of millennials' portfolios, versus 11% for Gen X and 6% for boomers, but they carry bigger risks and less transparency."
+       },
+       {
+        "h": "Gen Z treats sports betting like investing",
+        "t": "Two in five Gen Z Americans view sports betting as an investment tool. Yet Gen Z, the most successful betting generation, still gets back only 80 cents per dollar wagered."
+       },
+       {
+        "h": "Private credit comes under scrutiny",
+        "t": "Private credit, meaning loans from investment funds rather than banks, grew in the US from about $500B in 2020 to about $1.3T by December 2024. Worries include its exposure to software companies that AI could disrupt."
+       },
+       {
+        "h": "Collectibles and racehorses can be a gamble",
+        "t": "Tulips, Beanie Babies, and NFTs all boomed and crashed. Shares of racehorses start at $50 to $100, and the companies selling them stress that part of what buyers pay for is the fun."
+       },
+       {
+        "h": "Check your cards before you sell",
+        "t": "Graders rate trading cards from 1 to 10, and even one wonky corner can drop a rare Charizard to a six. Don't try to fix flaws, since PSA won't grade altered cards."
+       },
+       {
+        "h": "AI domain names are booming",
+        "t": "One AI web address sold this year for $70M. Anguilla, which owns the .ai domain ending, made $39M from those registrations in 2024, nearly a quarter of its government revenue."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-048",
   "title": "Drop #48: Sep 22 to 24, 2026",
   "start": "2026-09-22",
