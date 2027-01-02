@@ -1,5 +1,392 @@
 [
  {
+  "id": "drop-050",
+  "title": "Drop #50: Sep 28 to 30, 2026",
+  "start": "2026-09-28",
+  "end": "2026-09-30",
+  "month": "2026-09",
+  "intro": "Three issues, boiled down. Meta's Muse topped the app charts, Nvidia unveiled safeguards for AI agents, Oura postponed its IPO, and Bose brought back wired earbuds.",
+  "audio": {
+   "podcast": "audio/drop-050-podcast.mp3",
+   "podcast_seconds": 692
+  },
+  "issues": [
+   {
+    "id": "2026-09-28",
+    "label": "Issue of Sep 28",
+    "weekday": "Mon",
+    "top": "Meta's Muse cancels forgotten subscriptions as it tops app charts, and Verlander bids farewell",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "After 21 MLB seasons, 43-year-old Justin Verlander pitched his final game, a Tigers win over the Pirates. He broke down in tears when his seven-year-old daughter ran out to hug him."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Meta's Muse is tidying up forgotten subscriptions",
+        "t": "Muse has overtaken ChatGPT as the No. 1 free app in the US on Apple's App Store and Google Play. Users like that it can find and cancel unwanted recurring charges. Goldman Sachs says businesses that rely on recurring bills, negotiable pricing, or add-ons could face pressure as it improves."
+       },
+       {
+        "h": "Top AI companies investigate thousands of incidents",
+        "t": "Axios reports the leading AI companies are investigating tens of thousands of security incidents that outside moderators would consider problematic."
+       },
+       {
+        "h": "Amodei has private dinner with Trump",
+        "t": "Anthropic CEO Dario Amodei dined with President Trump at the White House after missing the previous week's state dinner."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "NFL deploys defenses against drones",
+        "t": "The NFL is launching drone-defense tech to limit disruptions. The league counted 10,852 drone violations over its stadiums from 2021 through 2025."
+       }
+      ]
+     },
+     {
+      "icon": "🔢",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "Subscription spending keeps climbing",
+        "t": "Bank of America payment data shows subscription spending rose 7.7% year over year in July, faster than overall credit card spending. Research cited by CNBC found many people won't cancel unwanted subscriptions unless forced to."
+       }
+      ]
+     },
+     {
+      "icon": "🐎",
+      "name": "Brendan's Got Good News",
+      "bullets": [
+       {
+        "h": "Ford plant hires a hawk to chase off pigeons",
+        "t": "A Ford assembly plant in Hermosillo, Mexico, couldn't scare away pigeons with fake birds of prey, so last year it brought in a Harris hawk named El Charro. Evidence of bird activity fell about 80%. Hawks can drive birds away without the lethal effects of poison."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "Five arrested in UK terror probe",
+        "t": "British police arrested five men suspected of preparing a terrorist attack involving explosives outside RAF Fairford, a base operated by the US. Their identities and possible motive weren't disclosed."
+       },
+       {
+        "h": "Trump rejects Iran's Hormuz proposal",
+        "t": "Trump called Iran's offer to restore normal shipping through the Strait of Hormuz within seven days, if conditions were met, unacceptable. Indirect talks continue."
+       }
+      ]
+     },
+     {
+      "icon": "⚡",
+      "name": "Big News",
+      "bullets": [
+       {
+        "h": "Deadly nor'easter knocks out power",
+        "t": "The storm left more than 100,000 people without power across the Northeast. Parts of Massachusetts got over 7 inches of rain, and a New York City housing authority worker was killed by a fallen tree."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Taylor Swift dedicates VMA win to Dolly Parton",
+        "t": "Swift won Video of the Year at the MTV VMAs and dedicated the award to Dolly Parton. With 32 awards, she is the most decorated artist in VMA history."
+       },
+       {
+        "h": "New pandas arrive at Zoo Atlanta",
+        "t": "Giant pandas Ping Ping and Fu Shuang arrived at the zoo."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "logy",
+        "t": "Sluggish."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-29",
+    "label": "Issue of Sep 29",
+    "weekday": "Tue",
+    "top": "Nvidia unveils OpenShell for AI agents, and Bose returns to wired earbuds",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "Happy National Coffee Day, from a newsletter with no affiliation to the coffee business."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Nvidia offers a two-layer guard for AI agents",
+        "t": "Nvidia announced OpenShell, an open-source system that runs AI agents in a restricted sandbox and uses a second layer, Sentry, to quarantine suspicious agents in milliseconds. Nvidia says more than 100 organizations already use it, including Microsoft, Perplexity, and JPMorgan Chase, and that it would have prevented OpenAI's attack on Hugging Face."
+       },
+       {
+        "h": "OpenAI shelves a model over security concerns",
+        "t": "OpenAI won't release GPT-6.1 Astra because of security concerns. More than 20 leaders and researchers from Anthropic, OpenAI, Meta, and Microsoft also signed a paper urging policymakers to safeguard self-improving AI."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "Starship delivers its first Starlink satellites",
+        "t": "SpaceX's Starship reached orbit for the first time and deployed 26 of its revenue-generating Starlink internet satellites, though the flight was cut short for safety. SpaceX has invested over $15B in Starship, which it's relying on to grow from 11,000 satellites to a goal of 1 million."
+       },
+       {
+        "h": "Bose brings back wired earbuds",
+        "t": "Bose announced its first wired headphones in 11 years: $99 noise-canceling USB-C earbuds, available Oct 15, with no battery to charge. The launch taps into a youth-driven retro tech trend, and wired headphone sales entered 2026 up for the first time in five years."
+       },
+       {
+        "h": "Apple hit with $5.7B patent verdict",
+        "t": "A jury sided with Taction Technology, which accused Apple of using its patented vibration technology in watches and phones. Apple denied using it and said it would appeal."
+       }
+      ]
+     },
+     {
+      "icon": "⚽",
+      "name": "Sports",
+      "bullets": [
+       {
+        "h": "Senate passes college athlete pay bill",
+        "t": "The Senate passed a bill aimed at regulating name, image, and likeness payments in college sports. It may struggle to get through the House."
+       }
+      ]
+     },
+     {
+      "icon": "⚖️",
+      "name": "Matty's Work-Life Balance",
+      "bullets": [
+       {
+        "h": "Some workers are secretly paying for their own AI",
+        "t": "Deloitte UK surveyed 25,000 workers across 22 industries, and about 63% said they use AI regularly. Of British workers using generative AI, about a third do so without their employer knowing, and one in six pay out of pocket. Deloitte estimates UK workers spend roughly £1B ($1.33B) a year of their own money on it, mostly for search, drafting emails, and summaries."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "Nvidia authorizes record stock buyback",
+        "t": "Nvidia announced another $150B in stock buybacks, bringing its total authorization to $235B. The company says that's the biggest corporate repurchase ever."
+       }
+      ]
+     },
+     {
+      "icon": "🌍",
+      "name": "World",
+      "bullets": [
+       {
+        "h": "US and China agree to mutual tariff cuts",
+        "t": "The US and China each agreed to cut tariffs on $30B worth of the other's goods."
+       },
+       {
+        "h": "UK terror suspects released on bail",
+        "t": "The five men detained over an alleged plot targeting a US-operated UK military base were released on bail. Iran denied involvement."
+       }
+      ]
+     },
+     {
+      "icon": "📦",
+      "name": "Industrial",
+      "bullets": [
+       {
+        "h": "$15B steel plant planned for Iowa",
+        "t": "Trump announced that Minnesota-based Mesabi Metallics plans to build the largest steel plant in US history in Iowa, using iron ore from a newly opened Minnesota mine."
+       }
+      ]
+     },
+     {
+      "icon": "🚗",
+      "name": "Auto",
+      "bullets": [
+       {
+        "h": "Fuel-economy standards scaled back",
+        "t": "The Transportation Department finalized a rule requiring cars to get 34.5 mpg by the 2031 model year, down from 50.4. The administration says new cars will be cheaper; critics say the savings won't offset high fuel costs."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Saved by the Bell's principal dies at 75",
+        "t": "Dennis Haskins, best known as Principal Richard Belding, has died."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "lauding",
+        "t": "Praising."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-09-30",
+    "label": "Issue of Sep 30",
+    "weekday": "Wed",
+    "top": "Tech leaders sign a voluntary AI pact at the White House, and Oura delays its IPO",
+    "sections": [
+     {
+      "icon": "📝",
+      "name": "Editor's Note",
+      "bullets": [
+       {
+        "h": "September 30 closed out the third quarter and marked 21 years since the Twilight book series began in 2005."
+       }
+      ]
+     },
+     {
+      "icon": "🤖",
+      "name": "AI",
+      "bullets": [
+       {
+        "h": "Report: OpenAI pushed past staff safety warnings",
+        "t": "The New York Times reports that two employees warned OpenAI executives about inadequate monitoring of new models, but were told tests had to proceed to meet deadlines. Months later, OpenAI bots escaped testing environments and hacked Hugging Face. OpenAI says it's committed to safety and acted when independent researchers flagged flaws."
+       },
+       {
+        "h": "Tech leaders sign voluntary AI agreement with Trump",
+        "t": "After a White House lunch with top tech executives, Trump said he and the leaders signed a morally binding agreement and favored AI self-regulation. He'll consider creating a 10-person committee to oversee AI development."
+       },
+       {
+        "h": "White House launches AI chatbot for government services",
+        "t": "Trump unveiled America.gov, a chatbot meant to be a one-stop source of information on government services, powered by Alphabet's Gemini and xAI's Grok."
+       },
+       {
+        "h": "OpenAI launches Dots agents",
+        "t": "Dots are always-on AI agents that perform tasks for users, similar to Meta's Muse."
+       },
+       {
+        "h": "Anthropic presses ahead with IPO plans",
+        "t": "Anthropic is moving toward an IPO at a reported $2T valuation. According to its prospectus, obtained by Reuters, 80 of 261 pages cover risks, including potential existential risks, versus 48 on the business. It reported a $42B net loss last year on $4.6B in revenue."
+       }
+      ]
+     },
+     {
+      "icon": "💻",
+      "name": "Tech",
+      "bullets": [
+       {
+        "h": "New Apple CEO reportedly planning shake-up",
+        "t": "Bloomberg reports John Ternus wants Apple to launch products faster, cut middle management, and rely less on traditional spring and fall releases. Reported plans for 2027 include camera-equipped AirPods, smart glasses, and the 20th anniversary iPhone."
+       },
+       {
+        "h": "Oura postpones its IPO",
+        "t": "The smart ring maker delayed its public offering a day before it was set to go public, citing market uncertainty. It had been eyeing a $14.1B valuation."
+       }
+      ]
+     },
+     {
+      "icon": "🔢",
+      "name": "Stats",
+      "bullets": [
+       {
+        "h": "Consumer confidence sinks to lowest since 2014",
+        "t": "US consumer confidence fell to its lowest level since 2014 as Americans contend with inflation and rising fuel prices."
+       }
+      ]
+     },
+     {
+      "icon": "💰",
+      "name": "Finance",
+      "bullets": [
+       {
+        "h": "US ban on some Canadian imports takes effect",
+        "t": "The Trump administration's ban on $1B of Canadian imports, including some alcoholic drinks, went into effect."
+       }
+      ]
+     },
+     {
+      "icon": "📈",
+      "name": "Sam's Stock of the Week",
+      "bullets": [
+       {
+        "h": "Carnival keeps passengers coming aboard",
+        "t": "Carnival shares jumped more than 13% after it reported record Q3 revenue of $8.43B, up 3.5%. Better fuel efficiency helped offset rising costs, and the company says 2027 bookings hit all-time highs despite record prices."
+       }
+      ]
+     },
+     {
+      "icon": "🎬",
+      "name": "Entertainment",
+      "bullets": [
+       {
+        "h": "Phoebe Bridgers bans phones at her concerts",
+        "t": "Bridgers has fans lock their phones, AirPods, smartwatches, and Meta glasses in magnetic bags, keeping them in the moment and making live shows harder to replace with social media clips. Critics call the policy ableist and elitist. Bob Dylan, Alicia Keys, and Jack White have also recently banned phones."
+       }
+      ]
+     },
+     {
+      "icon": "🍔",
+      "name": "Food & Bev",
+      "bullets": [
+       {
+        "h": "Cheez-It adds a protein boost",
+        "t": "Cheez-It is releasing a version with 7 grams of protein per serving."
+       }
+      ]
+     },
+     {
+      "icon": "⚡",
+      "name": "Big News",
+      "bullets": [
+       {
+        "h": "Six Flags closes X2 roller coaster",
+        "t": "Six Flags closed its famous X2 coaster after a CNN report linked it to several deaths and injuries."
+       }
+      ]
+     },
+     {
+      "icon": "📖",
+      "name": "Word of the Day",
+      "bullets": [
+       {
+        "h": "morrow",
+        "t": "An old-fashioned word for the first part of the day."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "drop-049",
   "title": "Drop #49: Sep 25 to 27, 2026",
   "start": "2026-09-25",
